@@ -1,0 +1,340 @@
+{
+ "simbol": "TEL",
+ "despre": "Cifrele scorului fundamental pe TEL (Transelectrica), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. A treia fișă din grupul energiei, după planul fișelor pe firme (un document de lucru privat, pasul 5), scrisă pe 20.11.2026: rândurile care cer alte rapoarte decât cele trei citite rămân în „necitite”, cu motivul. Paginile sunt ale fișierelor PDF. Transelectrica publică două seturi de situații consolidate, după OMFP 2844 (auditate, cu reevaluarea rețelei) și după IFRS-UE (amortizare mai mică, profit pe 9 luni 2026 684,1 față de 626,7 mil.); aici, OMFP 2844, ca formularele MF din istoric.",
+ "nume_in_stiri": [
+  "transelectrica",
+  "tel"
+ ],
+ "vecini": [
+  "TGN",
+  "EL"
+ ],
+ "baza": {
+  "11": "compania, ca emitent (licența ANRE)"
+ },
+ "perioade": {
+  "despre": "grupul, situațiile consolidate OMFP 2844 (filialele, Teletrans, Smart, Formenerg, OPCOM, sunt ale Transelectrica în întregime: tot profitul e al acționarilor TEL); veniturile = „Total venituri din exploatare” (cu piața de echilibrare, pe care firma o încasează și o plătește mai departe, fără profit); profitul din exploatare = „Rezultat din exploatare”; anii din raportul anual 2025, perioadele de 9 luni din rapoartele pe trimestrul III 2026 (cu 9 luni 2025 retratat în prezentare: rezultatul din exploatare 178,5, față de 181,0 publicat în 2025; profitul, același) și 2025",
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 413522000,
+   "venit": 6182158000,
+   "exploatare": 434962000
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 580108000,
+   "venit": 7903976000,
+   "exploatare": 575235000
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 187335000,
+   "venit": 4180198000,
+   "exploatare": 178453000
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 364499000,
+   "venit": 5615424000,
+   "exploatare": 328225000
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 626726000,
+   "venit": 4874273000,
+   "exploatare": 682157000
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 6705433000,
+  "active": 13998351000,
+  "active_sursa": "raportul trimestrial consolidat T3 2026 (bvb.ro, 12.11.2026), p. 132, „Total active”, coloana 30 septembrie 2026, mii lei"
+ },
+ "sursa_perioade": "grupul: raportul pe trimestrul III 2026, situațiile consolidate OMFP 2844 (bvb.ro, 12.11.2026), p. 157–159 (cu 9 luni 2025); raportul pe trimestrul III 2025, situațiile consolidate (bvb.ro, 13.11.2025), p. 155 (9 luni 2024); raportul anual 2025, situațiile consolidate OMFP 2844 (bvb.ro, 25.03.2026), p. 578–580",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”, 22.11.2026): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, grupul (situațiile consolidate OMFP 2844); trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Veniturile = suma celor patru rânduri „Venituri din exploatare” (transport, servicii de sistem, piața de echilibrare, alte venituri), ca „Total venituri din exploatare” din „perioade”; amortizarea, rândul „Amortizare” (nota 16); EBITDA = rezultatul din exploatare + amortizarea. Fiecare perioadă, din raportul cel mai nou care o are (anul trecut, din coloana de comparație a raportului de anul acesta), cu retratările lui: rezultatul din exploatare pe 2025, retratat în rapoartele din 2026 (3 luni 181,650 → 181,618 mil.; 6 luni 265,661 → 264,021; 9 luni 180,950 → 178,453), profitul net neschimbat. Anul 2025 întreg, din raportul anual (martie 2026), fără o comparație retratată încă: trimestrul IV 2025 = anul publicat în martie − 9 luni retratat în noiembrie.",
+  "baza": "grupul",
+  "pe_pagina": "Veniturile cuprind piața de echilibrare, bani pe care Transelectrica îi încasează și îi dă mai departe, fără profit (în 9 luni 2026: 2.220,9 din 4.874,3 mil.); de aceea marja pare mică. Rezultatul din exploatare pe 2025 e cel retratat în rapoartele din 2026 (profitul net, neschimbat).",
+  "cumulate": {
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 6182158000,
+    "exploatare": 434962000,
+    "amortizare": 274571000,
+    "profit": 413522000,
+    "sursa": "situațiile consolidate OMFP 2844 la 30 septembrie 2025 (publicate cu raportul pe trimestrul III 2025), p. 4, coloana 2024",
+    "pdf": "https://www.transelectrica.ro/documents/10179/20238932/Situatii_financiare_consolidate_9L_2025_OMFP_.pdf/8b8f6d34-3a75-40c8-9cd8-57ee18206961"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 7903976000,
+    "exploatare": 575235000,
+    "amortizare": 371792000,
+    "profit": 580108000,
+    "sursa": "situațiile consolidate OMFP 2844 pe 2025 (raportul anual 2025), p. 5, coloana 2024",
+    "pdf": "https://www.transelectrica.ro/documents/10179/21722492/6.+Situatii+financiare+consolidate+_TEL_OMFP_2025_23.03.pdf/bcec69a5-ca10-47fe-8c38-d1cc61d6876d"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 1412931000,
+    "exploatare": 181618000,
+    "amortizare": 96383000,
+    "profit": 153205000,
+    "sursa": "situațiile consolidate OMFP 2844 la 31 martie 2026 (publicate cu raportul pe trimestrul I 2026), p. 5, coloana 2025",
+    "pdf": "https://www.transelectrica.ro/documents/10179/22616687/Situatii_financiare_consolidate_Q1_2026_OMFP_.pdf/327c3a9d-6014-43cc-84ea-c86f9972ece8"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 2931301000,
+    "exploatare": 264021000,
+    "amortizare": 196971000,
+    "profit": 257565000,
+    "sursa": "situațiile consolidate OMFP 2844 la 30 iunie 2026 (publicate cu raportul pe semestrul I 2026), p. 5, coloana 2025",
+    "pdf": "https://www.transelectrica.ro/documents/10179/23486252/Situatii_financiare_consolidate_H1_2026_OMFP_.pdf/94ea72f8-a669-4092-bfc5-cd8c49f5f238"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 4180198000,
+    "exploatare": 178453000,
+    "amortizare": 299086000,
+    "profit": 187335000,
+    "sursa": "situațiile consolidate OMFP 2844 la 30 septembrie 2026 (publicate cu raportul pe trimestrul III 2026), p. 5, coloana 2025",
+    "pdf": "https://www.transelectrica.ro/documents/10179/25023482/Situatii_financiare_consolidate_Q3_2026_OMFP_.pdf/87af050b-190a-452a-b0e8-585d6af9685a"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 5615424000,
+    "exploatare": 328225000,
+    "amortizare": 402522000,
+    "profit": 364499000,
+    "sursa": "situațiile consolidate OMFP 2844 pe 2025 (raportul anual 2025), p. 5, coloana 2025",
+    "pdf": "https://www.transelectrica.ro/documents/10179/21722492/6.+Situatii+financiare+consolidate+_TEL_OMFP_2025_23.03.pdf/bcec69a5-ca10-47fe-8c38-d1cc61d6876d"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 1639492000,
+    "exploatare": 255250000,
+    "amortizare": 105215000,
+    "profit": 205663000,
+    "sursa": "situațiile consolidate OMFP 2844 la 31 martie 2026 (publicate cu raportul pe trimestrul I 2026), p. 5, coloana 2026",
+    "pdf": "https://www.transelectrica.ro/documents/10179/22616687/Situatii_financiare_consolidate_Q1_2026_OMFP_.pdf/327c3a9d-6014-43cc-84ea-c86f9972ece8"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 3296618000,
+    "exploatare": 438695000,
+    "amortizare": 210694000,
+    "profit": 366775000,
+    "sursa": "situațiile consolidate OMFP 2844 la 30 iunie 2026 (publicate cu raportul pe semestrul I 2026), p. 5, coloana 2026",
+    "pdf": "https://www.transelectrica.ro/documents/10179/23486252/Situatii_financiare_consolidate_H1_2026_OMFP_.pdf/94ea72f8-a669-4092-bfc5-cd8c49f5f238"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 4874273000,
+    "exploatare": 682157000,
+    "amortizare": 316527000,
+    "profit": 626726000,
+    "sursa": "situațiile consolidate OMFP 2844 la 30 septembrie 2026 (publicate cu raportul pe trimestrul III 2026), p. 5, coloana 2026",
+    "pdf": "https://www.transelectrica.ro/documents/10179/25023482/Situatii_financiare_consolidate_Q3_2026_OMFP_.pdf/87af050b-190a-452a-b0e8-585d6af9685a"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 73303142,
+  "sursa": "raportul pe trimestrul III 2026, p. 87–88 (capitalul social, 733.031.420 lei, în acțiuni de 10 lei); același număr pe toți cei 10 ani"
+ },
+ "istoric": {
+  "despre": "profitul și capitalurile pe ani, mil. lei, compania singură (formularele MF de pe bvb.ro, fundamentale.json); grupul diferă puțin (2025: 364,5 mil. profitul grupului, față de 359,8 al companiei)",
+  "ani": {
+   "2016": {
+    "profit": 272.4,
+    "capitaluri": 3107.7
+   },
+   "2017": {
+    "profit": 28.3,
+    "capitaluri": 2717.6
+   },
+   "2018": {
+    "profit": 81.3,
+    "capitaluri": 2809.0
+   },
+   "2019": {
+    "profit": 96.0,
+    "capitaluri": 3284.1
+   },
+   "2020": {
+    "profit": 145.0,
+    "capitaluri": 3395.5
+   },
+   "2021": {
+    "profit": 0.4,
+    "capitaluri": 3355.1
+   },
+   "2022": {
+    "profit": 514.6,
+    "capitaluri": 3868.5
+   },
+   "2023": {
+    "profit": 213.6,
+    "capitaluri": 5190.1
+   },
+   "2024": {
+    "profit": 585.9,
+    "capitaluri": 5815.0
+   },
+   "2025": {
+    "profit": 359.8,
+    "capitaluri": 5965.6
+   }
+  }
+ },
+ "randuri": {
+  "2": {
+   "sursa": "„Total venituri din exploatare”, aceleași situații ca la rândul 1 (cu piața de echilibrare, care urcă și coboară cu prețul energiei, fără profit); inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": 0,
+   "inainte_de_impozit": 352.1,
+   "ce": "profitul înainte de impozit minus banii din exploatare înainte de impozit și dobânzi, 2025: 352,1 − 925,6 (878,6 + 44,5 impozitul plătit + 2,5 dobânzile plătite) = −573,5, deci zero",
+   "sursa": "raportul anual 2025, situațiile consolidate OMFP 2844 (bvb.ro, 25.03.2026), p. 580 și 584",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "Deloitte Audit, opinie fără rezerve pe 2025 (situațiile consolidate), cu evidențierea faptului că sunt după OMFP 2844, nu după IFRS-UE; nicio retratare a profitului în ultimii 3 ani găsită în rapoartele citite",
+   "bine": true,
+   "sursa": "raportul anual 2025, situațiile consolidate OMFP 2844 (bvb.ro, 25.03.2026), raportul auditorului, p. 571",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": 203732000,
+   "buget_anterior": 153296000,
+   "sursa": "compania, bugetele inițiale aprobate de acționari (profitul net, rândul 26 al BVC): 203.732 mii lei pe 2026 (hotărârea AGOA din 22.05.2026; TEL-BVC-2026-rectificat-nota.pdf, transelectrica.ro, Anexa nr. 1, p. 11; rectificat pe 06.10.2026 la 238.649, care rămâne pe fișă ca informație: autorul, 30.11.2026, „inițial”) și 153.296 mii pe 2025 (TEL-BVC-2025-nota.pdf, nota nr. 8383/26.02.2025, Anexa 1, coloana „Propuneri 2025”)",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "11": {
+   "crestere": 10.35,
+   "ce": "tarifele de transport aprobate de ANRE pe 2026, față de 2025 (Ordinul 74/16.12.2025: extragerea din rețea, T_L, 33,03 → 36,45 lei/MWh; injecția, T_G, 3,29 → 3,63, +10,33%)",
+   "dupa": "tariful pe 2027, la ANRE în decembrie",
+   "sursa": "raportul pe trimestrul III 2026, p. 54",
+   "zi": "01.01.2026"
+  },
+  "12": {
+   "cifra": "linia de 400 kV Gutinaș–Smârdan (334 mil. lei investiți până la 30.09.2026): începută pe fonduri 2014–2020, mutată în a doua etapă, pe fonduri 2021–2027, de la 1 ianuarie 2025; firma scrie de „mari întârzieri” la liniile electrice, din lipsa terenurilor, dar termenul inițial și costul față de plan nu sunt în raport",
+   "bine": null,
+   "sursa": "raportul pe trimestrul III 2026, p. 32, 34 și 36",
+   "zi": "30.09.2026"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026"
+  },
+  "14": {
+   "baza": "compania singură (formularele MF)",
+   "sursa": "istoricul din fișierul firmei"
+  },
+  "15": {
+   "baza": "compania singură (formularele MF)",
+   "sursa": "istoricul din fișierul firmei"
+  },
+  "16": {
+   "datorii_nete": -1693.1,
+   "minoritari": 0,
+   "ebitda_12": 1251.9,
+   "sursa": "datoriile nete la 30.09.2026 = împrumuturile (1,0 + 2,7) + leasingul (44,7 + 13,0) − numerarul (1.754,5) = −1.693,1, adică numerar net; în numerar intră și banii schemei de sprijin pentru cogenerare și ai pieței de echilibrare, pe care firma îi administrează; EBITDA pe 12 luni = 730,7 (2025: 328,2 + 402,5 amortizarea) − 477,5 (9 luni 2025) + 998,7 (9 luni 2026); raportul pe trimestrul III 2026, situațiile consolidate OMFP 2844 (bvb.ro, 12.11.2026), p. 157–159 și 131, și raportul anual 2025, situațiile consolidate OMFP 2844 (bvb.ro, 25.03.2026), p. 580"
+  },
+  "17": {
+   "sursa": "vecinii: operatorii de rețele de pe BVB, transportul gazelor (TGN) și distribuția energiei electrice (EL)"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 342.9,
+   "ce": "pe 12 luni la 30.09.2026: 831,9 profitul din exploatare (328,2 − 178,5 + 682,2) / 2,4 dobânzi plătite (2,5 − 1,5 + 1,4); firma aproape nu are credite",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate OMFP 2844 (bvb.ro, 12.11.2026), p. 159 și 163; raportul anual 2025, situațiile consolidate OMFP 2844 (bvb.ro, 25.03.2026), p. 580 și 584",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 1.09,
+   "ce": "grupul, 30.09.2026: 7.292,9 / 6.705,4; cea mai mare parte sunt datoriile comerciale (5.203,2, mai ales piața de echilibrare și schema de cogenerare) și veniturile în avans (1.656,6), nu credite",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate OMFP 2844 (bvb.ro, 12.11.2026), p. 157–158",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 1.28,
+   "ce": "30.09.2026: 6.813,9 / 5.327,9",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate OMFP 2844 (bvb.ro, 12.11.2026), p. 157–158",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": 3.0,
+   "ce": "30.09.2026: 6,56 × 0,106 + 3,26 × 0,287 + 6,72 × 0,059 + 1,05 × 0,92 (rezultatul reportat, fără rezervele din profit)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate OMFP 2844 (bvb.ro, 12.11.2026), p. 157–158; profitul din exploatare pe 12 luni, ca la rândul 19",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "Moody’s, Baa3, perspectivă negativă, reconfirmat pe 16.03.2026 (ca ratingul țării)",
+   "bine": false,
+   "sursa": "raportul pe trimestrul III 2026, p. 24",
+   "zi": "16.03.2026"
+  },
+  "24": {
+   "valoare": 55.7,
+   "cifra": "55,7% în euro (creditul BEI, 2,0 din 3,6 mil. lei credite; restul, liniile filialelor, în lei), fără acoperire; suma e neînsemnată față de firmă",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate OMFP 2844 (bvb.ro, 12.11.2026), nota 9, p. 184",
+   "zi": "30.09.2026"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "numerar_liber": {
+    "2023": 231.1,
+    "2024": 139.0,
+    "2025": 140.0
+   },
+   "filiale": {
+    "2023": -0.24,
+    "2025": 3.75
+   },
+   "dividende_platite": 351.4,
+   "sursa": "compania singură: situațiile financiare separate 2024 și 2025 (transelectrica.ro, citite 21.11.2026), p. 8, numerarul net din exploatare − achizițiile de imobilizări corporale și necorporale (2023: 670,0 − 438,9; 2024: 813,3 − 674,3; 2025: 821,5 − 681,5); fără plăți către filiale; asociații: 2025, 3,75 (GECO Power Company, 25%); 2023, 0,24 încasați la ieșirea din Selene; auditul TGN/SNN, secțiunea H. Dividendele plătite, din fluxul de finanțare: 52,0 (2023) + 20,6 (2024), situațiile separate 2024, p. 8; 278,8 (2025), situațiile separate 2025, p. 8; total 351,4 (datoria 32, 30.11.2026)",
+   "zi": "2025"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile la 30.09.2026"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1"
+  },
+  "30": {
+   "cifra": "statul (58,69%, prin Secretariatul General al Guvernului): dividendul pe 2024, 279,3 mil. (3,81 lei pe acțiune, plătit în 2025), și pe 2025, 35,2 mil. (0,48 lei)",
+   "numerar_liber": {
+    "2024": 139.0,
+    "2025": 140.0
+   },
+   "filiale": {
+    "2025": 3.75
+   },
+   "sursa": "compania singură: situațiile financiare separate 2025 și 2024 (transelectrica.ro, citite 21.11.2026), p. 8, numerarul net din exploatare − achizițiile de imobilizări corporale și necorporale (2025: 821,5 − 681,5; 2024: 813,3 − 674,3); fără plăți către filiale; asociații: 2025, 3,75 (GECO Power Company, 25%); dividendul, „Info dividend” bvb.ro",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 6.44,
+   "cifra": "6,44% (persoanele fizice, 4.724.869 acțiuni; 30.09.2026)",
+   "sursa": "raportul pe trimestrul III 2026, p. 88",
+   "zi": "30.09.2026"
+  }
+ },
+ "de_refacut": {
+  "30": "numerarul liber e al grupului; regula cere compania singură (situațiile individuale 2024 și 2025)"
+ },
+ "necitite": {
+  "4": "banii din exploatare / profitul, numai 2 din 5 ani citiți (2024: 855,4 / 580,1 = 1,47; 2025: 878,6 / 364,5 = 2,41); 2021–2023, din rapoartele anuale 2022 și 2023, necitite",
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani (creanțe, cheltuieli generale); nefăcut încă",
+  "9": "bugetul TEL e făcut aproape fără profit (firmă reglementată: 2021, 70,2 mil. bugetat și 0,4 realizat; 2022, 0,4 bugetat și 514,6 realizat), deci raportul realizat / bugetat pe 2021–2025 (0,0057; 1.261,27; 2,39; 4,02; 2,35) nu măsoară prudența bugetului; cu cel mai mic, 2026 ar da 1,2 mil. (−99,7%, −3). Cifrele, în un document de lucru privat; necitit, hotărârea autorului (4.12.2026)",
+  "10": "actualizarea Moody’s din 16.03.2026 e pomenită în raport fără cifrele prognozei; de citit raportul agenției"
+ }
+}

@@ -1,0 +1,405 @@
+{
+ "simbol": "BVB",
+ "despre": "Cifrele scorului fundamental pe BVB (Bursa de Valori București S.A.: administrează piața reglementată și piața AeRO; câștigă din comisioanele pe tranzacții, din taxele firmelor listate și din datele de piață; grupul mai are Depozitarul Central, 69,04%, și CCP.RO Bucharest, 54,93%, casa de compensare autorizată pe 1.07.2026), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. Prima fișă din BET-XT după grupul BET, scrisă în două sesiuni: cifrele, cu paginile, în un document de lucru privat (4.12.2026); fișierul, testele și documentul, aici (4.12.2026). Paginile sunt ale fișierelor PDF (în română), în date/cache/documente-bvb/. Baza: grupul (tipul C în rezultate-la-zi.csv; profitul și capitalurile acționarilor BVB), compania singură la rândurile 8–9 (bugetul se aprobă numai pe ea), 26 și 30 (decizia din 19.11.2026). Niciun acționar nu poate avea peste 20% din voturi (Legea 126/2018). Ultimul raport: trimestrul III 2026 (16.11.2026, neauditat). Hotărârile autorului (4.12.2026): fără vecini (rândul 17 necitit); rândul 9 necitit, ca la TEL; rândul 7, 0 (retratarea din raportul anual 2024 a schimbat numai așezarea rândurilor).",
+ "nume_in_stiri": [
+  "bursa de valori bucuresti"
+ ],
+ "vecini": [],
+ "baza": {},
+ "perioade": {
+  "despre": "grupul, situațiile consolidate IFRS, lei; profitul = profitul atribuibil acționarilor BVB (fără interesele fără control: minoritarii iau partea lor din pierderea CCP.RO, −889.811 pe 9 luni 2026, deci profitul total al grupului, 27.858.332, e mai mic; T3 2026, p. 19); veniturile = „Venituri din servicii”, fără „Alte venituri” și fără veniturile financiare; profitul din exploatare = rândul firmei, înaintea dobânzilor și a câștigurilor financiare. Comparativele, din raportul cel mai nou care arată perioada. Pe 2024, cifrele auditate (preliminarul dădea 11.991.724, înaintea unor corecturi; un document de lucru privat, „Perioadele”)",
+  "2021-12-31": {
+   "luni": 12,
+   "profit": 6463671,
+   "venit": 45729969,
+   "exploatare": 2661218
+  },
+  "2022-12-31": {
+   "luni": 12,
+   "profit": 10627397,
+   "venit": 55374485,
+   "exploatare": 8788024
+  },
+  "2023-12-31": {
+   "luni": 12,
+   "profit": 24692890,
+   "venit": 81558039,
+   "exploatare": 23644626
+  },
+  "2024-03-31": {
+   "luni": 3,
+   "profit": 2937293,
+   "venit": 17194896,
+   "exploatare": 2250282
+  },
+  "2024-06-30": {
+   "luni": 6,
+   "profit": 8203422,
+   "venit": 38043847,
+   "exploatare": 7010261
+  },
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 10699898,
+   "venit": 56707969,
+   "exploatare": 9473527
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 13102255,
+   "venit": 76470308,
+   "exploatare": 10208657
+  },
+  "2025-03-31": {
+   "luni": 3,
+   "profit": 21492,
+   "venit": 16345757,
+   "exploatare": -1312415
+  },
+  "2025-06-30": {
+   "luni": 6,
+   "profit": 2766687,
+   "venit": 36963774,
+   "exploatare": -489959
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 8131804,
+   "venit": 59968618,
+   "exploatare": 3591925
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 11857512,
+   "venit": 83219665,
+   "exploatare": 5664389
+  },
+  "2026-03-31": {
+   "luni": 3,
+   "profit": 8006486,
+   "venit": 27989269,
+   "exploatare": 8239535
+  },
+  "2026-06-30": {
+   "luni": 6,
+   "profit": 14481474,
+   "venit": 54587724,
+   "exploatare": 13688228
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 28748143,
+   "venit": 92143193,
+   "exploatare": 29454492
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 182807657,
+  "active": 313175745,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 16.11.2026), p. 21–22, „Total active”, coloana 30 septembrie 2026 (antetul coloanei scrie din greșeală 30.06.2026; totalurile sunt ale lui 30.09.2026); capitalurile atribuibile acționarilor BVB, 182.807.657 (interesele fără control, 61.124.919, în afară)"
+ },
+ "sursa_perioade": "grupul: raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 16.11.2026), p. 19 (9 luni 2026 și 2025) și p. 21 (capitalurile); raportul pe semestrul I 2026 (bvb.ro, 12.08.2026), p. 18; raportul pe trimestrul I 2026 (bvb.ro, 13.05.2026), p. 17; rapoartele pe trimestrul I (retrimis 14.05.2025), semestrul I și trimestrul III 2025 (comparativele pe 2024: p. 17, 19, 18); raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Deloitte (bvb.ro, 27.03.2026), p. 177 (2025 și 2024); raportul anual 2023, p. 66 (2023); raportul anual 2022, p. 65 (2021 și 2022)",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, grupul (profitul atribuibil acționarilor BVB), cu aceleași definiții ca în `perioade`; amortizarea = rândul din fluxul de numerar (imobilizările corporale, necorporale și drepturile de folosință); EBITDA = profitul din exploatare + amortizarea (pe 12 luni la 30.09.2026, 45.269.356). Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Fiecare perioadă, din raportul cel mai nou care o arată.",
+  "baza": "grupul",
+  "cumulate": {
+   "2024-03-31": {
+    "luni": 3,
+    "venit": 17194896,
+    "exploatare": 2250282,
+    "amortizare": 2001063,
+    "profit": 2937293,
+    "sursa": "raportul pe trimestrul I 2025 (bvb.ro, 14.05.2025, retrimis cu erata), p. 17 și 24, coloana trei luni 2024, lei",
+    "pdf": "https://bvb.ro/infocont/infocont20/BVB_20250514185825_BVB-Raport-trimestrial-1Q2025-RO.pdf"
+   },
+   "2024-06-30": {
+    "luni": 6,
+    "venit": 38043847,
+    "exploatare": 7010261,
+    "amortizare": 3868421,
+    "profit": 8203422,
+    "sursa": "raportul pe semestrul I 2025 (bvb.ro, 12.08.2025), p. 19 și 27, coloana șase luni 2024, lei",
+    "pdf": "https://bvb.ro/infocont/infocont20/BVB_20250812184107_BVB-Raport-semestrial-S12025-RO.pdf"
+   },
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 56707969,
+    "exploatare": 9473527,
+    "amortizare": 5792052,
+    "profit": 10699898,
+    "sursa": "raportul pe trimestrul III 2025 (bvb.ro, 13.11.2025), p. 18 și 26, coloana nouă luni 2024, lei",
+    "pdf": "https://bvb.ro/infocont/infocont20/BVB_20251113180824_BVB-Raport-trimestrial-3Q2025-RO.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 76470308,
+    "exploatare": 10208657,
+    "amortizare": 8043732,
+    "profit": 13102255,
+    "sursa": "raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Deloitte (bvb.ro, 27.03.2026), p. 177 și 182, coloana 2024, lei",
+    "pdf": "https://bvb.ro/infocont/infocont20/BVB_20260327173700_BVB-Raport-Anual-2025.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 16345757,
+    "exploatare": -1312415,
+    "amortizare": 2955836,
+    "profit": 21492,
+    "sursa": "raportul pe trimestrul I 2026 (bvb.ro, 13.05.2026), p. 17 și 24, coloana trei luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont20/BVB_20260513192751_BVB-Raport-trimestrial-1Q2026-RO.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 36963774,
+    "exploatare": -489959,
+    "amortizare": 6168410,
+    "profit": 2766687,
+    "sursa": "raportul pe semestrul I 2026 (bvb.ro, 12.08.2026), p. 18 și 26, coloana șase luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont20/BVB_20260812183718_BVB-Raport-semestrial-S12026-RO.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 59968618,
+    "exploatare": 3591925,
+    "amortizare": 9514831,
+    "profit": 8131804,
+    "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 16.11.2026), p. 19 și 27, coloana nouă luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont20/BVB_20261116212109_BVB-Raport-trimestrial-T3-2026-RO.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 83219665,
+    "exploatare": 5664389,
+    "amortizare": 12896470,
+    "profit": 11857512,
+    "sursa": "raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Deloitte (bvb.ro, 27.03.2026), p. 177 și 182, coloana 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont20/BVB_20260327173700_BVB-Raport-Anual-2025.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 27989269,
+    "exploatare": 8239535,
+    "amortizare": 3406433,
+    "profit": 8006486,
+    "sursa": "raportul pe trimestrul I 2026 (bvb.ro, 13.05.2026), p. 17 și 24, coloana trei luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont20/BVB_20260513192751_BVB-Raport-trimestrial-1Q2026-RO.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 54587724,
+    "exploatare": 13688228,
+    "amortizare": 6822265,
+    "profit": 14481474,
+    "sursa": "raportul pe semestrul I 2026 (bvb.ro, 12.08.2026), p. 18 și 26, coloana șase luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont20/BVB_20260812183718_BVB-Raport-semestrial-S12026-RO.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 92143193,
+    "exploatare": 29454492,
+    "amortizare": 10360761,
+    "profit": 28748143,
+    "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 16.11.2026), p. 19 și 27, coloana nouă luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont20/BVB_20261116212109_BVB-Raport-trimestrial-T3-2026-RO.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 10195423,
+  "sursa": "buletinul lunar BVB (numar-actiuni.json); raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 16.11.2026), p. 29 și 37: 10.195.423 acțiuni de 10 lei, capitalul social 101.954.230 lei, după majorarea cu bani din mai 2026 (544.553 acțiuni la 29,30 lei) și acțiunile gratuite din profitul pe 2025 (796.700, 30.06.2026); acțiuni proprii 62.631 (0,61%)"
+ },
+ "istoric": {
+  "despre": "profitul atribuibil acționarilor BVB și capitalurile lor pe ani, mil. lei, grupul, din rapoartele anuale: 2016, raportul anual 2016, p. 120–121; 2017, raportul anual 2017, p. 57–58; 2018, raportul anual 2018, p. 120–121; 2019, raportul anual 2019, p. 56–57; 2020, raportul anual 2020, p. 64–65; 2021, raportul anual 2021, p. 67–68; 2022, raportul anual 2022, p. 65–66; 2023, raportul anual 2023, p. 66–67; 2024–2025, raportul anual 2025, p. 177–178 (2024 și în raportul anual 2024, p. 143–144). Profitul a fost pozitiv în toți anii",
+  "ani": {
+   "2016": {
+    "profit": 7.588276,
+    "capitaluri": 97.662519
+   },
+   "2017": {
+    "profit": 14.196684,
+    "capitaluri": 114.304777
+   },
+   "2018": {
+    "profit": 9.748422,
+    "capitaluri": 110.236007
+   },
+   "2019": {
+    "profit": 6.406121,
+    "capitaluri": 107.840393
+   },
+   "2020": {
+    "profit": 7.087458,
+    "capitaluri": 108.038005
+   },
+   "2021": {
+    "profit": 6.463671,
+    "capitaluri": 106.159225
+   },
+   "2022": {
+    "profit": 10.627397,
+    "capitaluri": 109.311976
+   },
+   "2023": {
+    "profit": 24.69289,
+    "capitaluri": 128.727851
+   },
+   "2024": {
+    "profit": 13.102255,
+    "capitaluri": 124.840537
+   },
+   "2025": {
+    "profit": 11.857512,
+    "capitaluri": 138.813344
+   }
+  }
+ },
+ "randuri": {
+  "1": {
+   "sursa": "aceleași situații ca în `perioade`; 12 luni la 30.09.2026 = 2025 + 9 luni 2026 − 9 luni 2025; la 30.09.2025 = 2024 + 9 luni 2025 − 9 luni 2024. Pe 9 luni față de 9 luni: +253,5%. Cauzele, după firmă (T3 2026, p. 3 și 9–11): tranzacțiile cu acțiuni s-au dublat (+104% pe 9 luni), ofertele publice (Electro-Alfa, oferta de preluare Biofarm) au adus peste 10 mil., capitalizarea mai mare a urcat taxele Depozitarului Central"
+  },
+  "2": {
+   "sursa": "rândul „Venituri din servicii”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": -7.65,
+   "inainte_de_impozit": 39.09,
+   "ce": "pe 12 luni la 30.09.2026: profitul înainte de impozit 39,09 (35,52 + 10,97 − 7,40) minus banii din exploatare înainte de impozit 46,73 (39,53 + 7,20 impozitul plătit) = −7,65: banii depășesc profitul. Fără fondul de garantare al clienților (+1,93 pe 12 luni), banii fac 44,81: tot peste",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 16.11.2026), p. 19 și 27; raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Deloitte (bvb.ro, 27.03.2026), p. 177 și 182",
+   "zi": "30.09.2026"
+  },
+  "4": {
+   "valori": [
+    1.74,
+    1.24,
+    1.05,
+    1.12,
+    1.59
+   ],
+   "ani": "2021–2025: 9,20 / 5,29; 12,94 / 10,43; 26,89 / 25,70; 13,16 / 11,76; 14,34 / 9,01 (profitul net al grupului, cu minoritarii)",
+   "sursa": "numerarul net din exploatare la profitul net, grupul: raportul anual 2022, p. 70; raportul anual 2023, p. 71; raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Deloitte (bvb.ro, 27.03.2026), p. 177 și 182; 5 din 5 peste 1",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "Deloitte Audit (2024–2025) și Mazars Romania (2021–2023): opinii fără rezerve, fără paragrafe de evidențiere. În raportul anual 2024, firma a „retratat voluntar” comparativele pe 2023 numai ca așezare (veniturile financiare pe mai multe rânduri, acțiunile proprii despărțite de beneficiile în acțiuni, leasingul despărțit de dobânzi); profitul și capitalurile, neschimbate. Hotărârea autorului (4.12.2026): 0, fiindcă cifrele care contează nu s-au schimbat; citită strict după cuvânt („situații retratate”), ar fi −1. Separat, −0,51 mil. la rezultatul reportat din schimbarea politicii pentru creanțele incerte, fără refacerea anilor trecuți",
+   "bine": true,
+   "sursa": "raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Deloitte (bvb.ro, 27.03.2026), p. 93 și 170 (opiniile); raportul anual 2024, p. 77, 135, 153–154 și 221 (OCR); raportul anual 2023, p. 142 și 149; raportul anual 2025, p. 105 (politica creanțelor)",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": 18112000,
+   "buget_anterior": 9770000,
+   "sursa": "compania singură (bugetul se aprobă numai pe ea), profitul net din planul de afaceri și bugetul individual aprobate de AGOA: 18.112 mii lei pe 2026 (BVB-BVC-2026.pdf, AGOA din 29/30.04.2026, punctul 6, 90,73% pentru; p. 15, cu profitul brut 20.451 mii, și p. 14, veniturile operaționale 50.813 mii) față de 9.770 mii pe 2025 (bugetul pe 2025, AGOA din 29/30.04.2025, p. 14). Niciun buget rectificat pe 2026",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "tarifele BVB (comisioanele, taxele de listare și de menținere) le stabilește firma, cu avizul ASF, dar nicio autoritate nu aprobă un venit pe o perioadă, ca la rețele: regula nu se aplică"
+  },
+  "12": {
+   "cifra": "proiectul CCP.RO (contrapartea centrală): adunarea din ianuarie 2019 a aprobat înființarea, „funcțională în a doua jumătate a anului 2020” (raportul anual 2018, p. 13 și 20); autorizată de ASF pe 1.07.2026, lansarea estimată în T4 2026 (T3 2026, p. 38–39): cel puțin 6 ani întârziere. BVB a pus în ea 80,22 mil., din care a depreciat 20,72 mil. (p. 16); pe 9 luni 2026, CCP.RO a pierdut 13,87 mil. (p. 33); adunarea din 8/11.01.2027 votează o nouă majorare, de până la 32,06 mil. Costul planificat în 2019, necitit: întârzierea singură trece pragul de 2 ani",
+   "bine": false,
+   "sursa": "raportul anual 2018, p. 13 și 20; raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 16.11.2026), p. 16, 33 și 38–39; convocatorul AGEA din 8/11.01.2027 (bvb.ro)",
+   "zi": "30.09.2026"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026"
+  },
+  "14": {
+   "sursa": "istoricul din fișierul firmei (2016–2025, grupul)"
+  },
+  "15": {
+   "sursa": "istoricul din fișierul firmei (2016–2025, grupul)"
+  },
+  "16": {
+   "datorii_nete": -55.03,
+   "minoritari": 61.12,
+   "ebitda_12": 45.27,
+   "sursa": "datoriile nete la 30.09.2026 = leasingul (16,74 pe termen lung + 2,42 curent = 19,16) − numerarul (21,94) − depozitele (52,25) = −55,03 (numerar net; fără depozitele și activele restricționate, fără cele 124,91 mil. titluri de stat și alte active financiare; cu ele, numerarul net ar fi ~180 mil. și EV/EBITDA ~15,9: tot −1). Banii grupului cuprind capitalul minim cerut de reglementare al filialelor. Interesele fără control, 61,12 (minoritarii Depozitarului și ai CCP.RO). EBITDA pe 12 luni = profitul din exploatare 31,53 (29,45 + 5,66 − 3,59) + amortizarea 13,74 (10,36 + 12,90 − 9,51) = 45,27. raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 16.11.2026), p. 19, 21–22 și 27; raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Deloitte (bvb.ro, 27.03.2026), p. 177 și 182"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16: numerar net, fără credite bancare",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 30.36,
+   "ce": "pe 12 luni la 30.09.2026: 31,53 profitul din exploatare / 1,04 dobânzile de leasing plătite (0,80 + 0,99 − 0,75); credite bancare, niciunul",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 16.11.2026), p. 28; raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Deloitte (bvb.ro, 27.03.2026), p. 183",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 0.28,
+   "ce": "30.09.2026: 69,24 datorii / 243,93 capitalurile totale (0,38 pe capitalurile acționarilor BVB); din datorii, 21,87 mil. sunt dividendele și cupoanele clienților ținute de Depozitar",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 16.11.2026), p. 17 și 21–22",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 4.03,
+   "ce": "30.09.2026: 211,09 active curente / 52,35 datorii curente (aceeași cifră ca a firmei, p. 40)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 16.11.2026), p. 21–22",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": 8.12,
+   "ce": "30.09.2026: 6,56 × 0,5069 + 3,26 × 0,1272 + 6,72 × 0,1007 + 1,05 × 3,5228 (capitalul de lucru 158,74, rezultatul reportat 39,84 și profitul din exploatare pe 12 luni 31,53, la activele totale 313,18; capitalurile totale la datoriile totale)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 16.11.2026), p. 21–22; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "fără rating de credit al firmei (căutat pe tot textul raportului anual 2025 și al raportului pe trimestrul III 2026: numai ratingul României)",
+   "bine": null,
+   "sursa": "raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Deloitte (bvb.ro, 27.03.2026), tot textul; raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 16.11.2026), tot textul",
+   "zi": "4.12.2026"
+  },
+  "24": {
+   "valoare": 0,
+   "cifra": "niciun credit bancar; singura datorie financiară e leasingul sediului, 19,16 mil. (moneda necitită; scrisorile de garanție pentru chirie sunt în euro, T3 2026, p. 38)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 16.11.2026), p. 22 și 38",
+   "zi": "30.09.2026"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "numerar_liber": {
+    "2023": 17.0,
+    "2024": 13.42,
+    "2025": 10.87
+   },
+   "filiale": {
+    "2023": 0.48,
+    "2024": 17.89,
+    "2025": 17.35
+   },
+   "dividende_platite": 22.7,
+   "sursa": "compania singură: numerarul net din exploatare − plățile pentru imobilizări corporale și necorporale: 2023, 22.187.818 − 5.186.006 (raportul anual 2023, p. 8 și 72); 2024, 17.859.263 − 4.434.978; 2025, 13.354.498 − 2.487.296 (raportul anual 2025, situațiile individuale, p. 106–107). Banii puși în filiale și asociați (CCP.RO, BIMx): 480.724 (2023); 17.403.400 + 483.579 (2024); 15.316.840 + 2.035.240 (2025). Dividendele plătite: 10.240.052 + 12.320.670 + 134.468 = 22.695.190. Pe 9 luni 2026, +29,99 mil. (32.470.613 − 2.431.830 − 50.000; T3 2026, p. 27–28)",
+   "zi": "2025"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile acționarilor BVB la 30.09.2026"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1, veniturile ca la rândul 2; marja urcă din volumele dublate și din ofertele publice (T3 2026, p. 3 și 9–11)"
+  },
+  "30": {
+   "cifra": "BVB n-are acționar majoritar: legea oprește orice acționar peste 20% din voturi (Legea 126/2018, art. 136); persoanele juridice au 78,79%, niciuna peste prag. Dividendul l-au hotărât adunările fără un acționar care să-l ceară: nimic în bani pe 2024 (profitul companiei, 1,19 mil., la rezerve) și pe 2025 (acțiuni gratuite din 7,97 mil.)",
+   "bine": true,
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 16.11.2026), p. 29–30 și 37; notele AGOA din 29/30.04.2025 și 29/30.04.2026 (bvb.ro)",
+   "zi": "30.09.2026"
+  },
+  "31": {
+   "valoare": 20.6,
+   "cifra": "20,60% (persoanele fizice, 30.09.2026: române 19,56%, străine 1,03%)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 16.11.2026), p. 37",
+   "zi": "30.09.2026"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "9": "cel mai mic raport realizat / bugetat din 2021–2025 e 2024 (0,094: 1,19 mil. realizat față de 12,58 bugetat), anul în care compania singură a depreciat CCP.RO cu 13,1 mil., o pierdere de valoare a filialei pe care grupul n-o vede (ceilalți ani: 0,775; 1,138; 1,212; 0,870); socotit, ar fi dat −3 (18,11 × 0,094 = 1,71 mil. față de 8,50 pe 2025: −79,9%), iar fără 2024, +3. Pe 9 luni 2026, compania a făcut deja 29,67 mil., 164% din bugetul pe tot anul. Necitit, ca la TEL: hotărârea autorului (4.12.2026; un document de lucru privat, „Bugetul”)",
+  "10": "fără rating, deci fără prognoza unei agenții; analiștii, necitiți",
+  "17": "BVB e singura bursă listată la București: nicio firmă listată nu face ce face ea, deci n-are vecini (hotărârea autorului, 4.12.2026); BRK (SSIF Broker), respins: profitul unui broker vine mult din portofoliul propriu"
+ }
+}

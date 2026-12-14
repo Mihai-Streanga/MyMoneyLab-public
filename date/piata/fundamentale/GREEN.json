@@ -1,0 +1,244 @@
+{
+ "simbol": "GREEN",
+ "despre": "Cifrele scorului fundamental pe GREEN (Green Tech International SA), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. Fișa BET-NG de după PE (planul fișelor pe firme, ordinea autorului, unde scrie „Green Group”: simbolul GREEN de pe bvb.ro e Green Tech International, energie geotermală și sere), scrisă pe 22.11.2026; cifrele, cu paginile, în un document de lucru privat Grupul peste tot, ca la EL și PE: compania-mamă are două treimi din active în acțiunile filialelor (428,1 din 634,7 mil. lei) și 2,0 din cele 10,75 mil. lei vânzări ale grupului pe 2025 (situațiile individuale 2025, p. 4–5); exploatarea din Călimănești e în filiala Geotherm Distribution. La bursă din 7.02.2025: istoricul pe ani (rândurile 14, 15) are un singur an, deci nicio mediană. Raportul pe trimestrul III 2026 nu apăruse pe bvb.ro pe 22.11.2026 (pe 2025, publicat pe 14.11.2025).",
+ "nume_in_stiri": [
+  "green tech"
+ ],
+ "vecini": [
+  "H2O",
+  "PE"
+ ],
+ "baza": {
+  "8": "grupul: bugetul aprobat de acționari e cel consolidat",
+  "9": "grupul: bugetul aprobat de acționari e cel consolidat",
+  "26": "grupul (banii vin din filiale)",
+  "30": "grupul, ca la rândul 26"
+ },
+ "perioade": {
+  "despre": "grupul, situațiile consolidate IFRS-UE, în lei; profitul atribuibil proprietarilor (fără interesele care nu controlează: −0,21 mil. pe semestrul I 2026 și pe 2025); veniturile = „Venituri din vânzare servicii” (fără „Alte venituri”: 4,1 mil. pe 2025); profitul din exploatare = „Rezultat din exploatare”",
+  "2024-06-30": {
+   "luni": 6,
+   "profit": 1447000,
+   "venit": 4524000,
+   "exploatare": 2353000
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 2428000,
+   "venit": 9935000,
+   "exploatare": 3469000
+  },
+  "2025-06-30": {
+   "luni": 6,
+   "profit": 578000,
+   "venit": 5348000,
+   "exploatare": 708000
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 740000,
+   "venit": 10753000,
+   "exploatare": 1483000
+  },
+  "2026-06-30": {
+   "luni": 6,
+   "profit": 1484000,
+   "venit": 7409000,
+   "exploatare": 1653000
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-06-30",
+  "lei": 670528000,
+  "active": 820740000,
+  "active_sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 28.08.2026), p. 8, „Total active”, coloana 30 iunie 2026, mii lei"
+ },
+ "sursa_perioade": "grupul: raportul pe semestrul I 2026, situațiile interimare consolidate IFRS-UE, neauditate (bvb.ro, 28.08.2026), p. 7 (semestrele I 2026 și 2025) și p. 12 (capitalurile atribuibile); raportul pe semestrul I 2025 (bvb.ro, 25.08.2025), p. 5 (semestrul I 2024); raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 27.03.2026, versiunea în română), p. 60 (2025 și 2024; profitul atribuibil pe 2024, 2.428 mii, și în situația capitalurilor, p. 62)",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”, 22.11.2026): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, grupul (situațiile consolidate IFRS-UE, în mii lei). Veniturile = „Venituri din vânzare servicii” (fără „Alte venituri”), ca în `perioade`; amortizarea = „Amortizări”; rezultatul din exploatare = „Rezultat din exploatare”; profitul = partea proprietarilor (fără interesele care nu controlează); EBITDA = rezultatul din exploatare + amortizările. Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Rapoartele pe trimestrele I și III dau în contul de profit numai profitul net întreg; partea proprietarilor, din situația modificărilor capitalurilor (p. 11 și 12). 3 luni 2025, din raportul pe semestrul I 2026: 6 luni 2025 (p. 7) − coloana „T2 2025” (p. 8) (raportul pe trimestrul I 2026, p. 7, dă rezultatul din exploatare pe 3 luni 2025 1.198 mii, cu 1 mii mai puțin, din rotunjire, și profitul numai întreg, 575 mii). Fără perioadele din 2024: firma s-a listat pe 7.02.2025 și n-a publicat trimestrul III 2024; raportul pe trimestrul III 2025 dă 9 luni 2024 numai cu profitul întreg (931 mii), nu partea proprietarilor. Paginile sunt ale fișierelor PDF.",
+  "baza": "grupul",
+  "pe_pagina": "Șase trimestre, nu opt: Green Tech s-a listat la bursă pe 7 februarie 2025 și n-a publicat rezultatele pe trimestrul III 2024, iar primele 9 luni din 2024 apar mai târziu numai cu profitul întreg, nu cu partea acționarilor firmei. Trimestrul III 2026, din raportul de pe bvb.ro din 24.11.2026. Scorul (rândurile 1, 2, 28 și 29) rămâne pe 12 luni la 30.06.2026: 12 luni la 30.09.2026 față de anul trecut ar cere 9 luni 2024 pe partea proprietarilor, pe care firma nu le-a publicat; P/E-ul de pe prima pagină trece pe 30.09.2026, din `rezultate-la-zi.csv`. Pe trimestrul III 2026 singur, raportul tipărește „Profit înainte de impozitare” 301 mii (p. 33); din rândurile de deasupra (−303 + 136 − 134) și din profitul net (−415 = −301 − 114) e −301.",
+  "cumulate": {
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 3412000,
+    "exploatare": 1199000,
+    "amortizare": 653000,
+    "profit": 459000,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 28.08.2026), p. 7, coloana 6 luni 2025 − coloana T2 2025 de la p. 8",
+    "pdf": "https://bvb.ro/infocont/infocont26/GREEN_20260828170745_RO-Green-Tech-International-Raport-S1-2026.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 5348000,
+    "exploatare": 708000,
+    "amortizare": 1314000,
+    "profit": 578000,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 28.08.2026), p. 7, coloana 30 iunie 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/GREEN_20260828170745_RO-Green-Tech-International-Raport-S1-2026.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 6440000,
+    "exploatare": 1477000,
+    "amortizare": 2006000,
+    "profit": 2200000,
+    "sursa": "raportul pe trimestrul III 2025, situațiile consolidate (bvb.ro, 14.11.2025), p. 5, coloana 30 septembrie 2025; profitul, partea proprietarilor, din situația capitalurilor, p. 11",
+    "pdf": "https://bvb.ro/infocont/infocont25/GREEN_20251114174627_RO-Green-Tech-International-Raport-T3-2025.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 10753000,
+    "exploatare": 1483000,
+    "amortizare": 2713000,
+    "profit": 740000,
+    "sursa": "raportul anual 2025, situațiile consolidate (bvb.ro, 27.03.2026), p. 60, coloana 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/GREEN_20260327170407_RO-Raport-Anual-2025-final-27-03-2026.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 5343000,
+    "exploatare": 1519000,
+    "amortizare": 655000,
+    "profit": 1579000,
+    "sursa": "raportul pe trimestrul I 2026, situațiile consolidate (bvb.ro, 29.05.2026), p. 7, coloana 31 martie 2026; profitul, partea proprietarilor, din situația capitalurilor, p. 12",
+    "pdf": "https://bvb.ro/infocont/infocont26/GREEN_20260529171409_RO-Green-Tech-International-Raport-T1-2026.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 7409000,
+    "exploatare": 1653000,
+    "amortizare": 1148000,
+    "profit": 1484000,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 28.08.2026), p. 7, coloana 30 iunie 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/GREEN_20260828170745_RO-Green-Tech-International-Raport-S1-2026.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 9088000,
+    "exploatare": 1350000,
+    "amortizare": 1732000,
+    "profit": 1069000,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 24.11.2026), p. 33, coloana 9 luni 2026, mii lei; profitul, partea proprietarilor („Atribuibil: Proprietarilor”, același rând și în situația capitalurilor, p. 11)",
+    "pdf": "https://bvb.ro/infocont/infocont26/GREEN_20261124172849_RO-Green-Tech-International-Raport-T3-2026.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 79921128,
+  "sursa": "raportul pe semestrul I 2026, situațiile interimare consolidate IFRS-UE, neauditate (bvb.ro, 28.08.2026), p. 3 (79.921.128 de acțiuni; 79.584 răscumpărate la stabilizarea de după listare, p. 20)"
+ },
+ "randuri": {
+  "2": {
+   "sursa": "„Venituri din vânzare servicii”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "7": {
+   "cifra": "Audit Consult Group, opinie fără rezerve pe 2025 și pe 2024 (situațiile consolidate), dar erori corectate în capitaluri: −43,9 mil. lei pe 2024 (impozitul amânat, neînregistrat înainte) și −0,06 mil. pe 2025; profitul companiei-mamă pe 2024 apare cu trei cifre (0,77 mil. în propunerea de repartizare, 0,24 în formularul MF, 2,43 în situațiile individuale pe 2025); fluxurile de numerar nu se adună (rândurile 3, 4 și 26)",
+   "bine": false,
+   "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 27.03.2026, versiunea în română), raportul auditorului, p. 99, și situația capitalurilor, p. 61–62; raportul auditorului pe 2024 (site-ul firmei, citit pe captură, p. 1); propunerea de repartizare a profitului pe 2024 (site-ul firmei, p. 2); formularul MF pe 2024 (bvb.ro); situațiile individuale 2025, p. 5",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": 1788000,
+   "buget_anterior": 4480000,
+   "sursa": "grupul, bugetele consolidate aprobate de acționari (profitul net, cu interesele care nu controlează): 1.788 mii lei pe 2026 (BVC 2026, site-ul firmei, publicat 29.04.2026, p. 4; aprobat de AGOA din 29.04.2026, raportul pe semestrul I 2026, p. 5) și 4.480 mii pe 2025 (BVC 2025, publicat 28.03.2025, p. 4; aprobat de AGA din 29.04.2025)",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "9": {
+   "realizat_pe_bugetat": [
+    0.1185
+   ],
+   "realizat_anterior": 531000,
+   "ani": "2025",
+   "sursa": "grupul, profitul net cu interesele care nu controlează, ca bugetul: 2025, 531 realizat (raportul anual 2025, p. 60) / 4.480 bugetat = 0,12; numai un an de buget public (la bursă din 2025); un an în plus ar putea doar coborî cel mai mic raport, deci punctul nu se schimbă",
+   "zi": "2025"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "GREEN vinde apă geotermală și căldură la beneficiari locali (Călimănești, Nădlac), pe contracte; resursa e concesionată, dar nu are un venit aprobat de autoritate (raportul pe semestrul I 2026, p. 10–11)"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe semestrul I 2026"
+  },
+  "16": {
+   "datorii_nete": 16.3,
+   "minoritari": 13.9,
+   "ebitda_12": 4.196,
+   "sursa": "31.12.2025, ultima zi cu împrumuturile scrise întregi: împrumuturile 12.573 (riscul de dobândă, p. 93; cele mai multe stau la „Alte datorii”, p. 59) + leasingul 2.554 + 1.303 − numerarul 154 = 16.276 mii lei; interesele care nu controlează, 13.936; EBITDA 2025 = profitul din exploatare 1.483 + amortizarea 2.713 = 4.196 mii; raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 27.03.2026, versiunea în română), p. 59–60 și 93. La 30.06.2026 împrumuturile nu sunt defalcate (rambursate 6.218, luate 3.051, p. 22)"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16",
+   "zi": "31.12.2025"
+  },
+  "19": {
+   "valoare": 4.24,
+   "ce": "2025: 1.483 profitul din exploatare / 350 cheltuielile cu dobânzile, mii lei (fluxul de numerar nu se adună)",
+   "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 27.03.2026, versiunea în română), p. 60 și nota 18, p. 92",
+   "zi": "2025"
+  },
+  "20": {
+   "valoare": 0.2,
+   "ce": "30.06.2026: (114.667 + 21.608) / 684.464 mii lei (capitalurile cu interesele care nu controlează); din datorii, 110.922 impozit amânat",
+   "sursa": "raportul pe semestrul I 2026, situațiile interimare consolidate IFRS-UE, neauditate (bvb.ro, 28.08.2026), p. 8–9",
+   "zi": "30.06.2026"
+  },
+  "21": {
+   "valoare": 0.62,
+   "ce": "30.06.2026: 13.487 / 21.608 mii lei",
+   "sursa": "raportul pe semestrul I 2026, situațiile interimare consolidate IFRS-UE, neauditate (bvb.ro, 28.08.2026), p. 8–9",
+   "zi": "30.06.2026"
+  },
+  "22": {
+   "valoare": 5.28,
+   "ce": "30.06.2026: 6,56 × (−8.121) + 3,26 × (10.190 + 1.484) + 6,72 × 2.428 la activele totale 820.740, + 1,05 × 684.464 / 136.275 (capitalul de lucru, rezultatul reportat cu profitul perioadei, profitul din exploatare pe 12 luni; capitalurile la datoriile totale), mii lei; aproape tot din ultimul termen: activele reevaluate",
+   "sursa": "raportul pe semestrul I 2026, situațiile interimare consolidate IFRS-UE, neauditate (bvb.ro, 28.08.2026), p. 7–9",
+   "zi": "30.06.2026"
+  },
+  "23": {
+   "cifra": "fără rating public (căutat „rating” în rapoartele 2024–2026)",
+   "bine": null,
+   "sursa": "rapoartele anuale 2024 și 2025, rapoartele pe 2026, căutat pe tot textul",
+   "zi": "22.11.2026"
+  },
+  "24": {
+   "valoare": 0,
+   "cifra": "0%: împrumuturile au dobânda BNR (12.569 din 12.573 mii lei, variabilă); „expunerea la tranzacții în monedă străină este nesemnificativă”",
+   "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 27.03.2026, versiunea în română), nota 20, p. 93",
+   "zi": "31.12.2025"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile atribuibile la 30.06.2026 (670.528 mii lei)"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1, veniturile ca la rândul 2"
+  },
+  "30": {
+   "cifra": "nimeni n-a cerut dividend: profitul companiei pe 2024 (0,77 mil.) și pe 2025 (2,05 mil.) merge la rezerva legală și la rezultatul reportat; acționarii mari, 30.06.2026: Henri Maillardet AG 35,83%, GEM Global Yield 28,23%, Alpeurope Investments 21,15%",
+   "bine": true,
+   "sursa": "propunerea de repartizare pe 2024, p. 2, și proiectul hotărârilor AGOA din 29.04.2026, hotărârea 3, p. 1 (site-ul firmei); acționarii, raportul pe semestrul I 2026, situațiile interimare consolidate IFRS-UE, neauditate (bvb.ro, 28.08.2026), p. 15",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 0.68,
+   "cifra": "0,68% (persoanele fizice, 545.199 de acțiuni; 30.06.2026)",
+   "sursa": "raportul pe semestrul I 2026, situațiile interimare consolidate IFRS-UE, neauditate (bvb.ro, 28.08.2026), p. 15",
+   "zi": "30.06.2026"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "3": "fluxul de numerar consolidat pe 2025 nu se adună: rândurile de exploatare dau circa −41,4 mil. lei, totalul scris e +32,8 mil. (raportul anual 2025, p. 63); pe 2024, „corectarea erorilor” (41,3 mil., impozitul amânat, fără bani) e trecută ca încasare; pe semestrul I 2026, rândurile dau 1,55 mil., totalul scris 7,8 (p. 14)",
+  "4": "aceleași fluxuri de numerar ca la rândul 3; și numai 2023–2025 publicate",
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "10": "fără rating, deci fără prognoza unei agenții; analiștii, necitiți",
+  "12": "cel mai mare proiect, serele hidroponice cu încălzire geotermală (Lovrin, 19 ha): „prima seră de 20 ha operațională din 2026” (raportul pe semestrul I 2025, p. 9–10, și pe semestrul I 2026, p. 11), dar la 30.06.2026 încă fără autorizație de construire (p. 6); întârzierea de 2 ani nu se poate stabili înainte de 2028; termoficarea București (circa 200 mil. euro), încă fără finanțare",
+  "26": "dividende plătite de grup pe 2023–2025: numai 0,2 mil. lei în 2024 (raportul anual 2024, p. 39); numerarul liber nu se poate socoti: fluxurile de numerar nu se adună (rândul 3)",
+  "27": "fără dividend: nicio plată în „Info dividend” bvb.ro; profitul pe 2024 și pe 2025 a mers la rezerve și rezultat reportat",
+  "14": "un singur an la bursă (de la 7.02.2025), deci nicio mediană: pe 2025, P/E 1.544,4 (capitalizarea la 30.12.2025, 14,30 × 79.921.128 = 1.142,9 mil. lei, la profitul atribuibil 0,740 mil.; raportul anual 2025, p. 60); pe un profit aproape zero, comparația ar da +2 fără temei",
+  "15": "un singur an la bursă, deci nicio mediană: pe 2025, P/BV 1,71 (1.142,9 / 669,3 mil. lei capitalurile atribuibile; raportul anual 2025, p. 61); acum 1,55, adică 0,91 ×, ar da 0"
+ }
+}

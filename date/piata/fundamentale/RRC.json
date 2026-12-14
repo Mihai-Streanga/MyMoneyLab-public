@@ -1,0 +1,348 @@
+{
+ "simbol": "RRC",
+ "despre": "Cifrele scorului fundamental pe RRC (Rompetrol Rafinare), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. Grupul are moneda funcțională dolarul: toate perioadele trecute în lei la același curs, 4,6010 (cursul raportului pe semestrul I 2026), ca o creștere să nu fie mișcarea cursului. Fișa scrisă pe 21.11.2026 după cifrele citite cu paginile în un document de lucru privat; rândurile necitite rămân în „necitite”, cu motivul.",
+ "nume_in_stiri": [
+  "rompetrol rafinare",
+  "rrc"
+ ],
+ "vecini": [
+  "SNP"
+ ],
+ "baza": {
+  "11": "compania, ca emitent (prețuri libere: nicio autoritate nu-i aprobă venitul)"
+ },
+ "perioade": {
+  "despre": "grupul, partea acționarilor RRC (fără interesele fără control); veniturile = „Cifra de afaceri din contractele cu clienții”; profitul din exploatare = „Profitul operațional”; sumele în USD din situațiile consolidate, × 4,6010; semestrele, anii și, de la 23.11.2026, perioadele de 9 luni (raportul pe trimestrul III 2025, p. 15: 9 luni 2025 și 9 luni 2024), ca la celelalte firme: grupul publică și trimestrele I și III (hotărârea autorului, 23.11.2026: P/E pe RRC se actualizează la fiecare raport pe trimestru, ca la celelalte)",
+  "2024-06-30": {
+   "luni": 6,
+   "profit": -346580631,
+   "venit": 7285592115,
+   "exploatare": -105517958
+  },
+  "2024-09-30": {
+   "luni": 9,
+   "profit": -312229556,
+   "venit": 12356054073,
+   "exploatare": 87643809
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": -317418518,
+   "venit": 17137920800,
+   "exploatare": 92690472
+  },
+  "2025-06-30": {
+   "luni": 6,
+   "profit": -253862057,
+   "venit": 9513617292,
+   "exploatare": 113892376
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": -161635877,
+   "venit": 14831287428,
+   "exploatare": 381745200
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 75273750,
+   "venit": 20263517928,
+   "exploatare": 710569376
+  },
+  "2026-06-30": {
+   "luni": 6,
+   "profit": 168077364,
+   "venit": 11565161912,
+   "exploatare": 285851664
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 834073002,
+   "venit": 19533206130,
+   "exploatare": 1114820538
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 1346766329,
+  "active": 14476190447,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile interimare consolidate (bvb.ro, 27.11.2026), p. 12, „TOTAL ACTIVE”, coloana în USD la 30 septembrie 2026 (3.146.313.942 USD) × 4,6010"
+ },
+ "sursa_perioade": "grupul: raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 14.08.2026), p. 19–20 (semestrele I 2026 și 2025; anul 2025 trecut și el la 4,6010); raportul anual 2025, situațiile consolidate (rompetrol-rafinare.kmginternational.com, fișierul 4191), p. 523 (anii 2024 și 2025, în USD); raportul pe semestrul I 2025, situațiile consolidate (fișierul 3871), semestrul I 2024; USD × 4,6010; perioadele de 9 luni 2025 și 2024: raportul pe trimestrul III 2025, situațiile consolidate (bvb.ro, 27.11.2025), p. 15, aceleași cifre ca în `pe_trimestre`; perioada de 9 luni 2026: raportul pe trimestrul III 2026, situațiile interimare consolidate (bvb.ro, 27.11.2026), p. 13",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”, 23.11.2026): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, grupul (situațiile consolidate, în USD), cu aceleași definiții ca în `perioade`: veniturile = „Cifra de afaceri din contractele cu clienții”; rezultatul din exploatare = „Profitul operațional” (în unele rapoarte, „afectat de amortizare”); profitul = „Interese majoritare”, partea acționarilor RRC; amortizarea = „Deprecierea și amortizarea imobilizărilor corporale și necorporale” + „Depreciere pentru drepturile de utilizare a activelor”, din fluxurile de numerar; EBITDA = rezultatul din exploatare + amortizarea; USD × 4,6010 (cursul raportului pe semestrul I 2026, ca în `perioade`), rotunjit la leu. Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Fiecare perioadă, din raportul cel mai nou de pe bvb.ro care o are; cele care sunt și în `perioade` (semestrele, anii), cu aceleași cifre. Paginile sunt ale fișierelor PDF.",
+  "baza": "grupul",
+  "pe_pagina": "Grupul Rompetrol Rafinare, toate cifrele trecute din dolari în lei la același curs, 4,6010, ca o creștere să nu fie mișcarea cursului; coloana în lei tipărită de firmă folosește cursul de la data fiecărui raport și dă alte cifre. Raportul pe trimestrul III 2026, pe bvb.ro din 27.11.2026. EBITDA de aici (rezultatul din exploatare + cele două rânduri de amortizare, ca pe fișă) nu e cea tipărită de firmă, care adună și alte ajustări: pe trimestrul III 2025, 97,4 mil. USD la firmă, 90,2 aici (raportul pe trimestrul III 2025, p. 9); pe 9 luni 2026, 347,3 mil. USD la firmă, 335,1 aici (raportul pe trimestrul III 2026, p. 1).",
+  "cumulate": {
+   "2024-06-30": {
+    "luni": 6,
+    "venit": 7285592115,
+    "exploatare": -105517958,
+    "amortizare": 313966788,
+    "profit": -346580631,
+    "sursa": "raportul pe semestrul I 2025, situațiile interimare consolidate (bvb.ro, 14.08.2025), p. 84, coloana „30 iunie 2024”, USD × 4,6010 (amortizarea: fluxurile de numerar, p. 86, cele două rânduri de depreciere și amortizare)",
+    "pdf": "https://bvb.ro/infocont/infocont25/RRC_20250814125008_RRC-Rap-Sem-1-2025-RO.pdf"
+   },
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 12356054073,
+    "exploatare": 87643809,
+    "amortizare": 490210246,
+    "profit": -312229556,
+    "sursa": "raportul pe trimestrul III 2025, situațiile interimare consolidate (bvb.ro, 27.11.2025), p. 15, coloana „30 septembrie 2024”, USD × 4,6010 (amortizarea: fluxurile de numerar, p. 17, cele două rânduri de depreciere și amortizare)",
+    "pdf": "https://bvb.ro/infocont/infocont25/RRC_20251127144500_RRC---Raport-Trim-3-2025-Consolidat-Individual-RO.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 17137920800,
+    "exploatare": 92690472,
+    "amortizare": 697701184,
+    "profit": -317418518,
+    "sursa": "raportul anual 2025, situațiile consolidate (bvb.ro, 28.03.2026), p. 523, coloana „31 decembrie 2024”, USD × 4,6010 (amortizarea: fluxurile de numerar, p. 525, cele două rânduri de depreciere și amortizare)",
+    "pdf": "https://bvb.ro/infocont/infocont26/RRC_20260328012014_I---RRC-Raport-financial-anual-2025-pdf-RO.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 4580424599,
+    "exploatare": -36136843,
+    "amortizare": 152232574,
+    "profit": -175427453,
+    "sursa": "raportul pe trimestrul I 2026, situațiile interimare consolidate (bvb.ro, 29.05.2026), p. 14, coloana „31 martie 2025”, USD × 4,6010 (amortizarea: fluxurile de numerar, p. 16, cele două rânduri de depreciere și amortizare)",
+    "pdf": "https://bvb.ro/infocont/infocont26/RRC_20260529141324_RRC---Raport-trim-1-2026-Consolidat-individual.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 9513617292,
+    "exploatare": 113892376,
+    "amortizare": 302538120,
+    "profit": -253862057,
+    "sursa": "raportul pe semestrul I 2026, situațiile interimare consolidate (bvb.ro, 14.08.2026), p. 20, coloana „30 iunie 2025”, USD × 4,6010 (amortizarea: fluxurile de numerar, p. 22, cele două rânduri de depreciere și amortizare)",
+    "pdf": "https://bvb.ro/infocont/infocont26/RRC_20260814151907_RRC-Rap-Sem-1-2026-RO.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 14831287428,
+    "exploatare": 381745200,
+    "amortizare": 449869989,
+    "profit": -161635877,
+    "sursa": "raportul pe trimestrul III 2025, situațiile interimare consolidate (bvb.ro, 27.11.2025), p. 15, coloana „30 septembrie 2025”, USD × 4,6010 (amortizarea: fluxurile de numerar, p. 17, cele două rânduri de depreciere și amortizare)",
+    "pdf": "https://bvb.ro/infocont/infocont25/RRC_20251127144500_RRC---Raport-Trim-3-2025-Consolidat-Individual-RO.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 20263517928,
+    "exploatare": 710569376,
+    "amortizare": 583400630,
+    "profit": 75273750,
+    "sursa": "raportul anual 2025, situațiile consolidate (bvb.ro, 28.03.2026), p. 523, coloana „31 decembrie 2025”, USD × 4,6010 (amortizarea: fluxurile de numerar, p. 525, cele două rânduri de depreciere și amortizare)",
+    "pdf": "https://bvb.ro/infocont/infocont26/RRC_20260328012014_I---RRC-Raport-financial-anual-2025-pdf-RO.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 4476905081,
+    "exploatare": 46453730,
+    "amortizare": 138357467,
+    "profit": 1707905,
+    "sursa": "raportul pe trimestrul I 2026, situațiile interimare consolidate (bvb.ro, 29.05.2026), p. 14, coloana „31 martie 2026”, USD × 4,6010 (amortizarea: fluxurile de numerar, p. 16, cele două rânduri de depreciere și amortizare)",
+    "pdf": "https://bvb.ro/infocont/infocont26/RRC_20260529141324_RRC---Raport-trim-1-2026-Consolidat-individual.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 11565161912,
+    "exploatare": 285851664,
+    "amortizare": 268832390,
+    "profit": 168077364,
+    "sursa": "raportul pe semestrul I 2026, situațiile interimare consolidate (bvb.ro, 14.08.2026), p. 20, coloana „30 iunie 2026”, USD × 4,6010 (amortizarea: fluxurile de numerar, p. 22, cele două rânduri de depreciere și amortizare)",
+    "pdf": "https://bvb.ro/infocont/infocont26/RRC_20260814151907_RRC-Rap-Sem-1-2026-RO.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 19533206130,
+    "exploatare": 1114820538,
+    "amortizare": 427189636,
+    "profit": 834073002,
+    "sursa": "raportul pe trimestrul III 2026, situațiile interimare consolidate (bvb.ro, 27.11.2026), p. 13, coloana „30 septembrie 2026”, USD × 4,6010 (amortizarea: fluxurile de numerar, p. 15, cele două rânduri de depreciere și amortizare)",
+    "pdf": "https://bvb.ro/infocont/infocont26/RRC_20261127134219_RRC---Raport-trim-3-2026.pdf"
+   }
+  }
+ },
+ "trimestre_despre": "Hotărârea autorului, 23.11.2026 („da”): P/E pe RRC se actualizează la fiecare raport pe trimestru, ca la celelalte firme, pe grup. Înainte (21.11.2026, varianta A) P/E rămânea pe ultimul semestru sau an, pe premisa greșită că la trimestrele I și III RRC publică numai compania singură; rapoartele „Consolidat-Individual” de pe bvb.ro au și situațiile grupului (trimestrul I 2026, contul de profit consolidat, p. 14). Cheia „trimestre”: „numai compania” a ieșit.",
+ "actiuni": {
+  "bucati": 26559205726,
+  "sursa": "raportul anual 2025, nota 28, p. 250 (acțiunile de azi; „diluat”, cu împrumutul hibrid convertit: 74.126.448.244); prețurile ajustate le aduc pe toți anii la acest număr"
+ },
+ "istoric": {
+  "despre": "profitul și capitalurile pe ani, mil. lei, compania singură (formularele MF de pe bvb.ro, fundamentale.json); grupul diferă mult (2025: 75,3 mil. profitul grupului, la 4,6010, față de 268,7 al companiei); P/E se socotește numai pe anii cu profit (4 din 10)",
+  "ani": {
+   "2016": {
+    "profit": 70.0,
+    "capitaluri": 1326.9
+   },
+   "2017": {
+    "profit": 418.3,
+    "capitaluri": 2579.5
+   },
+   "2018": {
+    "profit": -230.2,
+    "capitaluri": 2340.2
+   },
+   "2019": {
+    "profit": -352.7,
+    "capitaluri": 1968.0
+   },
+   "2020": {
+    "profit": -645.8,
+    "capitaluri": 1335.6
+   },
+   "2021": {
+    "profit": -451.0,
+    "capitaluri": 2331.8
+   },
+   "2022": {
+    "profit": 666.3,
+    "capitaluri": 2920.0
+   },
+   "2023": {
+    "profit": -550.4,
+    "capitaluri": 1962.6
+   },
+   "2024": {
+    "profit": -470.8,
+    "capitaluri": 1483.9
+   },
+   "2025": {
+    "profit": 268.7,
+    "capitaluri": 1824.6
+   }
+  }
+ },
+ "randuri": {
+  "2": {
+   "sursa": "„Venituri”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": 0,
+   "inainte_de_impozit": 174.3,
+   "ce": "profitul înainte de impozit minus banii din exploatare înainte de impozit, 2025: 37,9 − 160,6 mil. USD (148,1 din exploatare + 12,5 impozitul plătit) = −122,7, deci zero; în lei, 174,3 − 739,0",
+   "sursa": "raportul anual 2025, situațiile consolidate (rompetrol-rafinare.kmginternational.com, fișierul 4191), p. 525",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "PricewaterhouseCoopers, opinie fără rezerve pe 2025 (situațiile consolidate); nicio retratare găsită în rapoartele citite",
+   "bine": true,
+   "sursa": "raportul anual 2025, raportul auditorului, p. 635",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": -231655749,
+   "buget_anterior": -110046718,
+   "sursa": "compania singură, bugetele aprobate de acționari: profitul net −50.349 mii USD pe 2026 (BVC 2026, fișierul 4128, p. 31) și −23.918 pe 2025 (BVC 2025, fișierul 3734, p. 30); în lei la 4,6010, ca perioadele (bugetul pe 2026 e făcut la 4,40, p. 4); creșterea pe o pierdere, cu semnul păstrat (crestere_pct)",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "RRC vinde carburanții la preț liber: nu are venit aprobat de autoritate"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe semestrul I 2026 (grupul; la fiecare raport pe trimestru, hotărârea autorului din 23.11.2026, `trimestre_despre`)"
+  },
+  "14": {
+   "baza": "compania singură (formularele MF)",
+   "sursa": "istoricul din fișierul firmei"
+  },
+  "15": {
+   "baza": "compania singură (formularele MF)",
+   "sursa": "istoricul din fișierul firmei"
+  },
+  "16": {
+   "datorii_nete": 3174.3,
+   "minoritari": 112.9,
+   "ebitda_12": 2004.4,
+   "sursa": "datoriile nete la 30.09.2026 = băncile (1.270,3 pe termen lung + 223,3 pe termen scurt) + leasingul (1.332,6 + 55,8) + cash poolingul net cu KMG Rompetrol (3.770,0 de dat − 2.775,7 de primit) − numerarul (701,9) = 3.174,3; împrumutul hibrid, în capitaluri, neadunat; EBITDA pe 12 luni = profitul din exploatare 1.443,6 (313,8 mil. USD: 154,4 + 242,3 − 83,0) + amortizarea 560,7 (121,9 mil. USD: 2025 126,8, RA 2025 p. 525; 9 luni 2026 92,8 și 9 luni 2025 97,8, p. 15); raportul pe trimestrul III 2026, situațiile interimare consolidate (bvb.ro, 27.11.2026), p. 12, 13, 15, 29 (nota 11), 34 (nota 17); raportul anual 2025, situațiile consolidate (rompetrol-rafinare.kmginternational.com, fișierul 4191), p. 523, 525"
+  },
+  "17": {
+   "sursa": "vecinii: rafinăriile de pe BVB (SNP, singura alta)"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 1.88,
+   "ce": "pe 12 luni la 30.06.2026: profitul din exploatare 191,8 / dobânzile și comisioanele bancare plătite 102,2 mil. USD (97,0 + 55,6 − 50,5)",
+   "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 14.08.2026), p. 22; raportul anual 2025, situațiile consolidate (rompetrol-rafinare.kmginternational.com, fișierul 4191), p. 525",
+   "zi": "30.06.2026"
+  },
+  "20": {
+   "valoare": 13.26,
+   "ce": "grupul, 30.06.2026: datoriile 11.470,6 (3.480,0 pe termen lung + 7.990,6 curente) / capitalurile 865,1 (cu interesele fără control; cu împrumutul hibrid înăuntru)",
+   "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 14.08.2026), p. 19",
+   "zi": "30.06.2026"
+  },
+  "21": {
+   "valoare": 0.76,
+   "ce": "30.06.2026: 6.071,3 / 7.990,6",
+   "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 14.08.2026), p. 19",
+   "zi": "30.06.2026"
+  },
+  "22": {
+   "valoare": -2.06,
+   "ce": "30.06.2026: 6,56 × (−0,156) + 3,26 × (−0,490; rezultatul reportat −6.216,8 + al perioadei 168,1, pe activele 12.335,7) + 6,72 × 0,072 (882,5 pe 12 luni / 12.335,7) + 1,05 × 0,075 (865,1 / 11.470,6)",
+   "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 14.08.2026), p. 19; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.06.2026"
+  },
+  "23": {
+   "cifra": "fără rating public (în raportul anual 2025, „rating” apare numai la clienți și la riscurile de mediu)",
+   "bine": null,
+   "sursa": "raportul anual 2025, căutat pe tot textul",
+   "zi": "21.11.2026"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "numerar_liber": {
+    "2023": 4.7,
+    "2024": -392.6,
+    "2025": -148.6
+   },
+   "filiale": {
+    "2023": 0,
+    "2024": 0,
+    "2025": 0
+   },
+   "dividende_platite": 0,
+   "sursa": "compania singură: numerarul din exploatare − plățile pentru imobilizări corporale și necorporale (2023: 242,7 − 237,5 − 0,4, situațiile individuale pe 2024, Excelul 3807; 2024: 282,5 − 673,5 − 1,7 și 2025: 27,0 − 174,4 − 1,2, situațiile individuale pe 2025, Excelul 4182, cu cash poolingul mutat la finanțare); filialele și asociații: niciun aport sau împrumut (cash poolingul e la KMG Rompetrol SRL, soră, nu filială); fără dividende plătite",
+   "zi": "2025"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile la 30.09.2026, partea RRC, cu împrumutul hibrid înăuntru (fără el, −3.527,0)"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1"
+  },
+  "30": {
+   "cifra": "nimeni n-a cerut dividend: profitul companiei pe 2025, 268,7 mil., merge la rezerva legală (14,7) și la acoperirea pierderilor vechi (254,0); acționarii: KMG International 48,11%, statul 44,70%",
+   "bine": true,
+   "sursa": "nota la punctul 4 al AGOA, repartizarea profitului pe 2025 (fișierul 4138), p. 1; acționarii, raportul anual 2025, p. 92",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 0.59,
+   "cifra": "0,59% (persoanele fizice, 156.639.332 de acțiuni; raportul anual 2025)",
+   "sursa": "raportul anual 2025, p. 92",
+   "zi": "31.12.2025"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "4": "banii din exploatare / profitul pe 5 ani: cu pierderi în 3 din ultimii 5 ani (compania singură, formularele MF: 2021, 2023, 2024), raportul n-are sens pe un profit negativ; grupul pe 5 ani, necitit",
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "9": "bugetele companiei sunt pierderi (2022 −54,8; 2023 +0,9; 2024 −39,8; 2025 −23,9; 2026 −50,3 mil. USD): raportul realizat / bugetat n-are sens pe o pierdere bugetată",
+  "10": "fără rating, deci fără prognoza unei agenții; analiștii, necitiți",
+  "12": "cel mai mare proiect din ultimii 10 ani: costul și termenul față de plan, necitite",
+  "24": "creditele pe monede: grupul are moneda funcțională dolarul și veniturile legate de dolar (raportul pe semestrul I 2026, p. 12), dar compania singură a pierdut 226,7 mil. lei din curs pe semestrul I 2026; partea fără acoperire, necitită",
+  "27": "fără dividend (pierderile reportate se acoperă întâi); nicio plată în „Info dividend” bvb.ro"
+ }
+}

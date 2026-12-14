@@ -1,0 +1,318 @@
+2026-11-15T15:33:39  seara: nu e zi de bursă
+2026-11-15T15:33:39  intrazi: nu e zi de bursă
+2026-11-16T10:30:00  intrazi: 99 din 99 titluri în 2026-11-16.csv
+2026-11-16T12:00:00  intrazi: 99 din 99 titluri în 2026-11-16.csv
+2026-11-16T13:30:00  intrazi: 99 din 99 titluri în 2026-11-16.csv
+2026-11-16T15:00:00  intrazi: 99 din 99 titluri în 2026-11-16.csv
+2026-11-16T16:30:00  intrazi: 99 din 99 titluri în 2026-11-16.csv
+2026-11-16T18:30:00  bugete: 283 știri citite; semnalate: SNN 16.11.2026 18:00 (text): Convocare AGA O & E 23 (24).12.2026
+2026-11-16T18:30:00  cursuri BNR: 2026 până la 2026-11-16
+2026-11-16T18:30:00  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 156310 de zile, 2016-11-17 – 2026-11-16, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-11-16T18:30:00  prețuri: rândul zilei lipsește la TLV; se reia la următoarea oră a sarcinii
+2026-11-16T19:15:00  bugete: 284 știri citite; semnalate: niciunul
+2026-11-16T19:15:00  cursuri BNR: fișierul avea deja ziua
+2026-11-16T19:15:00  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 156394 de zile, 2016-11-17 – 2026-11-16, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-11-16T22:15:00  bugete: 285 știri citite; semnalate: niciunul
+2026-11-16T22:15:00  cursuri BNR: fișierul avea deja ziua
+2026-11-16T22:15:00  prețuri: ziua era deja adusă
+2026-11-17T10:30:00  intrazi: 99 din 99 titluri în 2026-11-17.csv
+2026-11-17T12:00:00  intrazi: 99 din 99 titluri în 2026-11-17.csv
+2026-11-17T13:30:00  intrazi: 99 din 99 titluri în 2026-11-17.csv
+2026-11-17T15:00:01  intrazi: 99 din 99 titluri în 2026-11-17.csv
+2026-11-17T16:30:01  intrazi: 99 din 99 titluri în 2026-11-17.csv
+2026-11-17T18:30:01  bugete: 332 știri citite; semnalate: PREH 17.11.2026 14:29 (text): Hotarari AGA O & E 17.11.2026
+2026-11-17T18:30:01  cursuri BNR: 2026 până la 2026-11-17
+2026-11-17T18:30:01  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 156346 de zile, 2016-11-18 – 2026-11-17, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1081 (până la 2021-03-24); INFINITY 1751 (până la 2023-12-06); LION 1613 (până la 2023-05-10); LONG 1970 (până la 2024-10-16); MFC 853 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 157 (până la 2017-07-10); TRANSI 1301 (până la 2022-03-09)
+2026-11-17T18:30:01  prețuri: rândul zilei lipsește la TLV; se reia la următoarea oră a sarcinii
+2026-11-17T19:15:00  bugete: 334 știri citite; semnalate: niciunul
+2026-11-17T19:15:00  cursuri BNR: fișierul avea deja ziua
+2026-11-17T19:15:00  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 156430 de zile, 2016-11-18 – 2026-11-17, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1081 (până la 2021-03-24); INFINITY 1751 (până la 2023-12-06); LION 1613 (până la 2023-05-10); LONG 1970 (până la 2024-10-16); MFC 853 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 157 (până la 2017-07-10); TRANSI 1301 (până la 2022-03-09)
+2026-11-17T22:15:01  bugete: 334 știri citite; semnalate: niciunul
+2026-11-17T22:15:01  cursuri BNR: fișierul avea deja ziua
+2026-11-17T22:15:01  prețuri: ziua era deja adusă
+2026-11-18T18:30:00  bugete: 374 știri citite; semnalate: niciunul
+2026-11-18T18:30:00  cursuri BNR: 2026 până la 2026-11-18
+2026-11-18T18:30:00  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 156478 de zile, 2016-11-19 – 2026-11-18, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-11-18T18:30:00  prețuri: rândul zilei lipsește la TLV; se reia la următoarea oră a sarcinii
+2026-11-18T19:15:00  bugete: 375 știri citite; semnalate: niciunul
+2026-11-18T19:15:00  cursuri BNR: fișierul avea deja ziua
+2026-11-18T19:15:00  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 156563 de zile, 2016-11-19 – 2026-11-18, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-11-18T20:00:00  bugete: 377 știri citite; semnalate: niciunul
+2026-11-18T20:00:00  cursuri BNR: fișierul avea deja ziua
+2026-11-18T20:00:00  prețuri: ziua era deja adusă
+2026-11-18T22:15:00  bugete: 377 știri citite; semnalate: niciunul
+2026-11-18T22:15:00  cursuri BNR: fișierul avea deja ziua
+2026-11-18T22:15:00  prețuri: ziua era deja adusă
+2026-11-19T19:15:00  bugete: 381 știri citite; semnalate: niciunul
+2026-11-19T19:15:00  cursuri BNR: 2026 până la 2026-11-19
+2026-11-19T19:15:00  serii macro: citite deja azi
+2026-11-19T19:15:00  știri macro: citite deja azi
+2026-11-19T19:15:00  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 156644 de zile, 2016-11-20 – 2026-11-19, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-11-19T20:00:00  bugete: 381 știri citite; semnalate: niciunul
+2026-11-19T20:00:00  cursuri BNR: fișierul avea deja ziua
+2026-11-19T20:00:00  serii macro: citite deja azi
+2026-11-19T20:00:00  știri macro: citite deja azi
+2026-11-19T20:00:00  prețuri: ziua era deja adusă
+2026-11-19T22:15:00  bugete: 381 știri citite; semnalate: niciunul
+2026-11-19T22:15:00  cursuri BNR: fișierul avea deja ziua
+2026-11-19T22:15:00  serii macro: citite deja azi
+2026-11-19T22:15:00  știri macro: citite deja azi
+2026-11-19T22:15:00  prețuri: ziua era deja adusă
+2026-11-20T19:15:00  bugete: 422 știri citite; semnalate: niciunul
+2026-11-20T19:15:00  cursuri BNR: 2026 până la 2026-11-20
+2026-11-20T19:15:00  serii macro: citite deja azi
+2026-11-20T19:15:00  știri macro: 11 mesaje „La Prima Oră” în 14 zile; 1 zile noi
+2026-11-20T19:15:00  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 156726 de zile, 2016-11-21 – 2026-11-20, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-11-20T20:00:00  bugete: 423 știri citite; semnalate: niciunul
+2026-11-20T20:00:00  cursuri BNR: fișierul avea deja ziua
+2026-11-20T20:00:00  serii macro: citite deja azi
+2026-11-20T20:00:00  știri macro: citite deja azi
+2026-11-20T20:00:00  prețuri: ziua era deja adusă
+2026-11-20T22:15:01  bugete: 424 știri citite; semnalate: niciunul
+2026-11-20T22:15:01  cursuri BNR: fișierul avea deja ziua
+2026-11-20T22:15:01  serii macro: citite deja azi
+2026-11-20T22:15:01  știri macro: citite deja azi
+2026-11-20T22:15:01  calendare bvb.ro: citite deja azi
+2026-11-20T22:15:01  prețuri: ziua era deja adusă
+2026-11-23T19:15:01  bugete: 337 știri citite; semnalate: niciunul
+2026-11-23T19:15:01  cursuri BNR: 2026 până la 2026-11-23
+2026-11-23T19:15:01  serii macro: 10 din 10 aduse
+2026-11-23T19:15:01  știri macro: 13 mesaje „La Prima Oră” în 14 zile; 1 zile noi
+2026-11-23T19:15:01  calendare bvb.ro: citite deja azi
+2026-11-23T19:15:01  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 156809 de zile, 2016-11-24 – 2026-11-23, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-11-23T20:00:01  bugete: 337 știri citite; semnalate: niciunul
+2026-11-23T20:00:01  cursuri BNR: fișierul avea deja ziua
+2026-11-23T20:00:01  serii macro: citite deja azi
+2026-11-23T20:00:01  știri macro: citite deja azi
+2026-11-23T20:00:01  calendare bvb.ro: citite deja azi
+2026-11-23T20:00:01  prețuri: ziua era deja adusă
+2026-11-23T22:15:01  bugete: 337 știri citite; semnalate: niciunul
+2026-11-23T22:15:01  cursuri BNR: fișierul avea deja ziua
+2026-11-23T22:15:01  serii macro: citite deja azi
+2026-11-23T22:15:01  știri macro: citite deja azi
+2026-11-23T22:15:01  calendare bvb.ro: citite deja azi
+2026-11-23T22:15:01  prețuri: ziua era deja adusă
+2026-11-24T19:15:00  bugete: 390 știri citite; semnalate: niciunul
+2026-11-24T19:15:00  cursuri BNR: 2026 până la 2026-11-24
+2026-11-24T19:15:00  serii macro: 10 din 10 aduse
+2026-11-24T19:15:00  știri macro: 14 mesaje „La Prima Oră” în 14 zile; 1 zile noi
+2026-11-24T19:15:00  calendare bvb.ro: citite deja azi
+2026-11-24T19:15:00  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 156894 de zile, 2016-11-25 – 2026-11-24, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-11-24T20:00:00  bugete: 390 știri citite; semnalate: niciunul
+2026-11-24T20:00:00  cursuri BNR: fișierul avea deja ziua
+2026-11-24T20:00:00  serii macro: citite deja azi
+2026-11-24T20:00:00  știri macro: citite deja azi
+2026-11-24T20:00:00  calendare bvb.ro: citite deja azi
+2026-11-24T20:00:00  prețuri: ziua era deja adusă
+2026-11-25T06:52:39  seara: înainte de 18:15, nedescărcat
+2026-11-25T19:15:00  bugete: 444 știri citite; semnalate: niciunul
+2026-11-25T19:15:00  cursuri BNR: 2026 până la 2026-11-25
+2026-11-25T19:15:00  serii macro: 10 din 10 aduse
+2026-11-25T19:15:00  știri macro: 16 mesaje „La Prima Oră” în 14 zile; 1 zile noi
+2026-11-25T19:15:00  calendare bvb.ro: citite deja azi
+2026-11-25T19:15:00  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 156974 de zile, 2016-11-26 – 2026-11-25, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-11-25T20:00:00  bugete: 444 știri citite; semnalate: niciunul
+2026-11-25T20:00:00  cursuri BNR: fișierul avea deja ziua
+2026-11-25T20:00:00  serii macro: citite deja azi
+2026-11-25T20:00:00  știri macro: citite deja azi
+2026-11-25T20:00:00  calendare bvb.ro: citite deja azi
+2026-11-25T20:00:00  prețuri: ziua era deja adusă
+2026-11-25T22:15:00  bugete: 444 știri citite; semnalate: niciunul
+2026-11-25T22:15:00  cursuri BNR: fișierul avea deja ziua
+2026-11-25T22:15:00  serii macro: citite deja azi
+2026-11-25T22:15:00  știri macro: citite deja azi
+2026-11-25T22:15:00  calendare bvb.ro: citite deja azi
+2026-11-25T22:15:00  prețuri: ziua era deja adusă
+2026-11-26T19:15:00  bugete: 436 știri citite; semnalate: niciunul
+2026-11-26T19:15:00  cursuri BNR: 2026 până la 2026-11-26
+2026-11-26T19:15:00  serii macro: 10 din 10 aduse
+2026-11-26T19:15:00  știri macro: 18 mesaje „La Prima Oră” în 14 zile; 1 zile noi
+2026-11-26T19:15:00  calendare bvb.ro: citite deja azi
+2026-11-26T19:15:00  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 157059 de zile, 2016-11-27 – 2026-11-26, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-11-26T20:00:00  bugete: 436 știri citite; semnalate: niciunul
+2026-11-26T20:00:00  cursuri BNR: fișierul avea deja ziua
+2026-11-26T20:00:00  serii macro: citite deja azi
+2026-11-26T20:00:00  știri macro: citite deja azi
+2026-11-26T20:00:00  calendare bvb.ro: citite deja azi
+2026-11-26T20:00:00  prețuri: ziua era deja adusă
+2026-11-27T00:06:16  seara: înainte de 18:15, nedescărcat
+2026-11-27T19:15:00  bugete: 478 știri citite; semnalate: niciunul
+2026-11-27T19:15:00  cursuri BNR: 2026 până la 2026-11-27
+2026-11-27T19:15:00  serii macro: 10 din 10 aduse
+2026-11-27T19:15:00  știri macro: 20 mesaje „La Prima Oră” în 14 zile; 1 zile noi
+2026-11-27T19:15:00  calendare bvb.ro: citite deja azi
+2026-11-27T19:15:00  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 157143 de zile, 2016-11-28 – 2026-11-27, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-11-27T19:15:00  jurnalul forecasturilor: cod 1: AttributeError: '_io.StringIO' object has no attribute 'reconfigure'
+2026-11-27T20:00:00  bugete: 478 știri citite; semnalate: niciunul
+2026-11-27T20:00:00  cursuri BNR: fișierul avea deja ziua
+2026-11-27T20:00:00  serii macro: citite deja azi
+2026-11-27T20:00:00  știri macro: citite deja azi
+2026-11-27T20:00:00  calendare bvb.ro: citite deja azi
+2026-11-27T20:00:00  prețuri: ziua era deja adusă
+2026-11-27T20:00:00  jurnalul forecasturilor: cod 1: AttributeError: '_io.StringIO' object has no attribute 'reconfigure'
+2026-11-27T22:15:00  bugete: 479 știri citite; semnalate: niciunul
+2026-11-27T22:15:00  cursuri BNR: fișierul avea deja ziua
+2026-11-27T22:15:00  serii macro: citite deja azi
+2026-11-27T22:15:00  știri macro: citite deja azi
+2026-11-27T22:15:00  calendare bvb.ro: citite deja azi
+2026-11-27T22:15:00  prețuri: ziua era deja adusă
+2026-11-27T22:15:00  jurnalul forecasturilor: cod 1: AttributeError: '_io.StringIO' object has no attribute 'reconfigure'
+2026-11-30T19:15:01  seara: nu e zi de bursă
+2026-11-30T20:00:01  seara: nu e zi de bursă
+2026-11-30T22:15:01  seara: nu e zi de bursă
+2026-12-01T19:30:58  seara: nu e zi de bursă
+2026-12-01T20:00:00  seara: nu e zi de bursă
+2026-12-01T22:15:00  seara: nu e zi de bursă
+2026-12-02T19:15:00  bugete: 381 știri citite; semnalate: OIL 02.12.2026 10:41 (text): Completare Convocare AGAO 16(17).12.2026
+2026-12-02T19:15:00  cursuri BNR: 2026 până la 2026-12-02
+2026-12-02T19:15:00  serii macro: 10 din 10 aduse
+2026-12-02T19:15:00  știri macro: 16 mesaje „La Prima Oră” în 14 zile; 1 zile noi
+2026-12-02T19:15:00  calendare bvb.ro: citite deja azi
+2026-12-02T19:15:00  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 157230 de zile, 2016-12-03 – 2026-12-02, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-12-02T20:00:00  bugete: 381 știri citite; semnalate: niciunul
+2026-12-02T20:00:00  cursuri BNR: fișierul avea deja ziua
+2026-12-02T20:00:00  serii macro: citite deja azi
+2026-12-02T20:00:00  știri macro: citite deja azi
+2026-12-02T20:00:00  calendare bvb.ro: citite deja azi
+2026-12-02T20:00:00  prețuri: ziua era deja adusă
+2026-12-02T22:15:00  bugete: 381 știri citite; semnalate: niciunul
+2026-12-02T22:15:00  cursuri BNR: fișierul avea deja ziua
+2026-12-02T22:15:00  serii macro: citite deja azi
+2026-12-02T22:15:00  știri macro: citite deja azi
+2026-12-02T22:15:00  calendare bvb.ro: citite deja azi
+2026-12-02T22:15:00  prețuri: ziua era deja adusă
+2026-12-03T19:15:00  bugete: 371 știri citite; semnalate: SNN 03.12.2026 18:12 (text): Completare Convocare AGAO 23(24).12.2026
+2026-12-03T19:15:00  cursuri BNR: 2026 până la 2026-12-03
+2026-12-03T19:15:00  serii macro: 10 din 10 aduse
+2026-12-03T19:15:00  știri macro: 16 mesaje „La Prima Oră” în 14 zile; 1 zile noi
+2026-12-03T19:15:00  calendare bvb.ro: citite deja azi
+2026-12-03T19:15:00  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 157315 de zile, 2016-12-04 – 2026-12-03, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-12-03T20:00:00  bugete: 371 știri citite; semnalate: niciunul
+2026-12-03T20:00:00  cursuri BNR: fișierul avea deja ziua
+2026-12-03T20:00:00  serii macro: citite deja azi
+2026-12-03T20:00:00  știri macro: citite deja azi
+2026-12-03T20:00:00  calendare bvb.ro: citite deja azi
+2026-12-03T20:00:00  prețuri: ziua era deja adusă
+2026-12-03T22:15:00  bugete: 371 știri citite; semnalate: niciunul
+2026-12-03T22:15:00  cursuri BNR: fișierul avea deja ziua
+2026-12-03T22:15:00  serii macro: citite deja azi
+2026-12-03T22:15:00  știri macro: citite deja azi
+2026-12-03T22:15:00  calendare bvb.ro: citite deja azi
+2026-12-03T22:15:00  prețuri: ziua era deja adusă
+2026-12-04T19:15:01  bugete: 356 știri citite; semnalate: niciunul
+2026-12-04T19:15:01  cursuri BNR: 2026 până la 2026-12-04
+2026-12-04T19:15:01  serii macro: 10 din 10 aduse
+2026-12-04T19:15:01  știri macro: 16 mesaje „La Prima Oră” în 14 zile; 1 zile noi
+2026-12-04T19:15:01  calendare bvb.ro: citite deja azi
+2026-12-04T19:15:01  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 157402 de zile, 2016-12-05 – 2026-12-04, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-12-04T20:00:01  bugete: 356 știri citite; semnalate: niciunul
+2026-12-04T20:00:01  cursuri BNR: fișierul avea deja ziua
+2026-12-04T20:00:01  serii macro: citite deja azi
+2026-12-04T20:00:01  știri macro: citite deja azi
+2026-12-04T20:00:01  calendare bvb.ro: citite deja azi
+2026-12-04T20:00:01  prețuri: ziua era deja adusă
+2026-12-04T22:15:01  bugete: 356 știri citite; semnalate: niciunul
+2026-12-04T22:15:01  cursuri BNR: fișierul avea deja ziua
+2026-12-04T22:15:01  serii macro: citite deja azi
+2026-12-04T22:15:01  știri macro: citite deja azi
+2026-12-04T22:15:01  calendare bvb.ro: citite deja azi
+2026-12-04T22:15:01  prețuri: ziua era deja adusă
+2026-12-07T19:15:00  bugete: nu merge: RemoteDisconnected: Remote end closed connection without response
+2026-12-07T19:15:00  cursuri BNR: 2026 până la 2026-12-07
+2026-12-07T19:15:00  serii macro: 9 din 10 aduse; nu merge: bce: HTTPError: HTTP Error 503: Service Temporarily Unavailable
+2026-12-07T19:15:00  știri macro: 16 mesaje „La Prima Oră” în 14 zile; 1 zile noi
+2026-12-07T19:15:00  calendare bvb.ro: citite deja azi
+2026-12-07T19:15:00  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 157486 de zile, 2016-12-08 – 2026-12-07, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-12-07T20:00:01  bugete: 197 știri citite; semnalate: niciunul
+2026-12-07T20:00:01  cursuri BNR: fișierul avea deja ziua
+2026-12-07T20:00:01  serii macro: 9 din 10 aduse; nu merge: bce: HTTPError: HTTP Error 503: Service Temporarily Unavailable
+2026-12-07T20:00:01  știri macro: citite deja azi
+2026-12-07T20:00:01  calendare bvb.ro: citite deja azi
+2026-12-07T20:00:01  prețuri: ziua era deja adusă
+2026-12-07T22:15:00  bugete: 197 știri citite; semnalate: niciunul
+2026-12-07T22:15:00  cursuri BNR: fișierul avea deja ziua
+2026-12-07T22:15:00  serii macro: 10 din 10 aduse
+2026-12-07T22:15:00  știri macro: citite deja azi
+2026-12-07T22:15:00  calendare bvb.ro: citite deja azi
+2026-12-07T22:15:00  prețuri: ziua era deja adusă
+2026-12-08T19:15:01  bugete: 220 știri citite; semnalate: niciunul
+2026-12-08T19:15:01  cursuri BNR: fișierul avea deja ziua
+2026-12-08T19:15:01  serii macro: 10 din 10 aduse
+2026-12-08T19:15:01  știri macro: 16 mesaje „La Prima Oră” în 14 zile; 1 zile noi
+2026-12-08T19:15:01  calendare bvb.ro: citite deja azi
+2026-12-08T19:15:01  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 157572 de zile, 2016-12-09 – 2026-12-08, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-12-08T20:00:00  bugete: 220 știri citite; semnalate: niciunul
+2026-12-08T20:00:00  cursuri BNR: fișierul avea deja ziua
+2026-12-08T20:00:00  serii macro: citite deja azi
+2026-12-08T20:00:00  știri macro: citite deja azi
+2026-12-08T20:00:00  calendare bvb.ro: citite deja azi
+2026-12-08T20:00:00  prețuri: ziua era deja adusă
+2026-12-08T22:15:00  bugete: 220 știri citite; semnalate: niciunul
+2026-12-08T22:15:00  cursuri BNR: fișierul avea deja ziua
+2026-12-08T22:15:00  serii macro: citite deja azi
+2026-12-08T22:15:00  știri macro: citite deja azi
+2026-12-08T22:15:00  calendare bvb.ro: citite deja azi
+2026-12-08T22:15:00  prețuri: ziua era deja adusă
+2026-12-09T19:15:01  bugete: 249 știri citite; semnalate: niciunul
+2026-12-09T19:15:01  cursuri BNR: 2026 până la 2026-12-09
+2026-12-09T19:15:01  serii macro: 10 din 10 aduse
+2026-12-09T19:15:01  știri macro: 15 mesaje „La Prima Oră” în 14 zile; 1 zile noi
+2026-12-09T19:15:01  calendare bvb.ro: citite deja azi
+2026-12-09T19:15:01  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 157653 de zile, 2016-12-10 – 2026-12-09, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-12-09T19:15:01  așteptări SUA: 4 din 4 citite
+2026-12-09T20:00:00  bugete: 249 știri citite; semnalate: niciunul
+2026-12-09T20:00:00  cursuri BNR: fișierul avea deja ziua
+2026-12-09T20:00:00  serii macro: citite deja azi
+2026-12-09T20:00:00  știri macro: citite deja azi
+2026-12-09T20:00:00  calendare bvb.ro: citite deja azi
+2026-12-09T20:00:00  prețuri: ziua era deja adusă
+2026-12-09T20:00:00  așteptări SUA: 4 din 4 citite
+2026-12-09T22:15:00  bugete: 249 știri citite; semnalate: niciunul
+2026-12-09T22:15:00  cursuri BNR: fișierul avea deja ziua
+2026-12-09T22:15:00  serii macro: citite deja azi
+2026-12-09T22:15:00  știri macro: citite deja azi
+2026-12-09T22:15:00  calendare bvb.ro: citite deja azi
+2026-12-09T22:15:00  prețuri: ziua era deja adusă
+2026-12-09T22:15:00  așteptări SUA: 4 din 4 citite
+2026-12-10T19:15:01  bugete: 283 știri citite; semnalate: niciunul
+2026-12-10T19:15:01  cursuri BNR: 2026 până la 2026-12-10
+2026-12-10T19:15:01  serii macro: 10 din 10 aduse
+2026-12-10T19:15:01  știri macro: 15 mesaje „La Prima Oră” în 14 zile; 1 zile noi
+2026-12-10T19:15:01  calendare bvb.ro: citite deja azi
+2026-12-10T19:15:01  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 157734 de zile, 2016-12-11 – 2026-12-10, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-12-10T19:15:01  așteptări SUA: 4 din 4 citite
+2026-12-10T20:00:01  bugete: 283 știri citite; semnalate: niciunul
+2026-12-10T20:00:01  cursuri BNR: fișierul avea deja ziua
+2026-12-10T20:00:01  serii macro: citite deja azi
+2026-12-10T20:00:01  știri macro: citite deja azi
+2026-12-10T20:00:01  calendare bvb.ro: citite deja azi
+2026-12-10T20:00:01  prețuri: ziua era deja adusă
+2026-12-10T20:00:01  așteptări SUA: 4 din 4 citite
+2026-12-10T22:15:01  bugete: 283 știri citite; semnalate: niciunul
+2026-12-10T22:15:01  cursuri BNR: fișierul avea deja ziua
+2026-12-10T22:15:01  serii macro: citite deja azi
+2026-12-10T22:15:01  știri macro: citite deja azi
+2026-12-10T22:15:01  calendare bvb.ro: citite deja azi
+2026-12-10T22:15:01  prețuri: ziua era deja adusă
+2026-12-10T22:15:01  așteptări SUA: 4 din 4 citite
+2026-12-11T19:15:01  bugete: 323 știri citite; semnalate: niciunul
+2026-12-11T19:15:01  cursuri BNR: 2026 până la 2026-12-11
+2026-12-11T19:15:01  serii macro: 10 din 10 aduse
+2026-12-11T19:15:01  știri macro: 15 mesaje „La Prima Oră” în 14 zile; 1 zile noi
+2026-12-11T19:15:01  calendare bvb.ro: citite deja azi
+2026-12-11T19:15:01  prețuri: cod 0: istoric acțiuni: 99 din 99 titluri scrise, 157815 de zile, 2016-12-12 – 2026-12-11, în date\piata\bvb\actiuni | zile numai în seria ajustată, înainte de prima zi neajustată (altă denumire): CRC 464 (până la 2022-01-12); EVER 1082 (până la 2021-03-24); INFINITY 1752 (până la 2023-12-06); LION 1614 (până la 2023-05-10); LONG 1971 (până la 2024-10-16); MFC 854 (până la 2026-02-18); NC 900 (până la 2026-07-22); PBK 158 (până la 2017-07-10); TRANSI 1302 (până la 2022-03-09)
+2026-12-11T19:15:01  așteptări SUA: 4 din 4 citite
+2026-12-11T20:00:01  bugete: 323 știri citite; semnalate: niciunul
+2026-12-11T20:00:01  cursuri BNR: fișierul avea deja ziua
+2026-12-11T20:00:01  serii macro: citite deja azi
+2026-12-11T20:00:01  știri macro: citite deja azi
+2026-12-11T20:00:01  calendare bvb.ro: citite deja azi
+2026-12-11T20:00:01  prețuri: ziua era deja adusă
+2026-12-11T20:00:01  așteptări SUA: 4 din 4 citite
+2026-12-11T22:15:01  bugete: 323 știri citite; semnalate: niciunul
+2026-12-11T22:15:01  cursuri BNR: fișierul avea deja ziua
+2026-12-11T22:15:01  serii macro: citite deja azi
+2026-12-11T22:15:01  știri macro: citite deja azi
+2026-12-11T22:15:01  calendare bvb.ro: citite deja azi
+2026-12-11T22:15:01  prețuri: ziua era deja adusă
+2026-12-11T22:15:01  așteptări SUA: 4 din 4 citite

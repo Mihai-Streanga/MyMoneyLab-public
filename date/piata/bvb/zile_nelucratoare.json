@@ -1,0 +1,88 @@
+{
+  "sursa": "https://m.bvb.ro/tradingandstatistics/tradingsessionschedule",
+  "citit": "2026-12-10",
+  "text": "Bursa de Valori Bucuresti nu tranzactioneaza sambetele, duminicile si in urmatoarele zile *: 2026 1 ianuarie - 2 ianuarie Anul nou 6 ianuarie Boboteaza 7 ianuarie Ioan Botezatorul 10 aprilie Vinerea Mare 13 aprilie Pastele Ortodox 1 mai Ziua Muncii 1 iunie Rusaliile 30 noiembrie Sf. Andrei 1 decembrie Ziua Nationala a Romaniei 24 decembrie Nu se realizeaza tranzactii - Decizie a Bursei de Valori Bucuresti 25 decembrie Sarbatorile de Craciun 31 decembrie Nu se realizeaza tranzactii - Decizie a Bursei de Valori Bucuresti 2027 1 ianuarie - 2 ianuarie Anul nou 6 ianuarie Boboteaza 7 ianuarie Ioan Botezatorul 30 aprilie Vinerea Mare 3 mai Pastele Ortodox 1 iunie Ziua Copilului 21 iunie Rusaliile 30 noiembrie Sf. Andrei 1 decembrie Ziua Nationala a Romaniei * pot fi adaugate noi zile",
+  "ani": {
+    "2025": [
+      "2025-01-01",
+      "2025-01-02",
+      "2025-01-06",
+      "2025-01-07",
+      "2025-01-24",
+      "2025-04-18",
+      "2025-04-21",
+      "2025-05-01",
+      "2025-06-09",
+      "2025-08-15",
+      "2025-12-01",
+      "2025-12-24",
+      "2025-12-25",
+      "2025-12-26",
+      "2025-12-31"
+    ],
+    "2026": [
+      "2026-01-01",
+      "2026-01-02",
+      "2026-01-06",
+      "2026-01-07",
+      "2026-04-10",
+      "2026-04-13",
+      "2026-05-01",
+      "2026-06-01",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-31"
+    ],
+    "2027": [
+      "2027-01-01",
+      "2027-01-06",
+      "2027-01-07",
+      "2027-04-30",
+      "2027-05-03",
+      "2027-06-01",
+      "2027-06-21",
+      "2027-11-30",
+      "2027-12-01"
+    ]
+  },
+  "surse_ani": {
+    "2025": {
+      "sursa": "https://web.archive.org/web/20251210130524/https://m.bvb.ro/TradingAndStatistics/TradingSessionSchedule (pagina BVB, copia arhivei web din 10.12.2025; pagina de azi dă numai 2026)",
+      "citit": "2026-11-11",
+      "text": "Bursa de Valori Bucuresti nu tranzactioneaza sambetele, duminicile si in urmatoarele zile *:   2025 1 ianuarie - 2 ianuarie Anul nou 6 ianuarie Boboteaza 7 ianuarie Ioan Botezatorul 24 ianuarie Ziua Unirii Principatelor Romane 18 aprilie Vinerea Mare 21 aprilie Pastele Ortodox 1 mai Ziua Muncii 9 iunie Rusaliile 15 august Adormirea Maicii Domnului 1 decembrie Ziua Nationala a Romaniei 24 decembrie Nu se realizeaza tranzactii - Decizie a Bursei de Valori Bucuresti 25 decembrie - 26 decembrie Sarbatorile de Craciun 31 decembrie Nu se realizeaza tranzactii - Decizie a Bursei de Valori Bucuresti * pot fi adaugate noi zile",
+      "verificat": "API-ul brokerului, 11.11.2026: DailyValues cu simbolul gol pe fiecare zi de luni–vineri din 2025; zilele fără niciun rând sunt exact aceste 15"
+    }
+  },
+  "euro": {
+    "nota": "Instrumentele tranzacționate și decontate în euro (Fidelis în euro, datoria 21) au, pe lângă zilele de mai sus, și zilele în care TARGET2 e închis: nu se tranzacționează și nu se decontează. `zile_bursa.incarca(moneda=\"EUR\")` le adaugă.",
+    "ani": {
+      "2025": [
+        "2025-01-01",
+        "2025-04-18",
+        "2025-04-21",
+        "2025-05-01",
+        "2025-12-25",
+        "2025-12-26"
+      ],
+      "2026": [
+        "2026-01-01",
+        "2026-04-03",
+        "2026-04-06",
+        "2026-05-01",
+        "2026-12-25"
+      ],
+      "2027": [
+        "2027-01-01",
+        "2027-03-26",
+        "2027-03-29"
+      ]
+    },
+    "surse": {
+      "2025": "pagina BVB „Orar de tranzactionare” (aceeași adresă; copia din 10.12.2025 și pagina din 11.11.2026, la fel): Nu se vor efectua in cadrul BVB operatiuni cu instrumentele financiare pentru care tranzactionarea si decontarea este in Euro in urmatoarele date: 01.01.2025, 18.04.2025, 21.04.2025, 01.05.2025, 25.12.2025, 26.12.2025.",
+      "2026": "pagina BVB n-are încă lista pe 2026 (11.11.2026). Zilele TARGET2, de pe https://www.ecb.europa.eu/paym/target/t2/html/index.en.html, citit 11.11.2026: „For euro settlement, T2 is also closed on: 1 January (New Year's Day), Good Friday, Easter Monday, 1 May (Labour Day), 25 December (Christmas Day), 26 December (Boxing Day)”; Paștele 2026 = 5 aprilie (26 decembrie, sâmbătă). Verificat pe API, 11.11.2026: pe 3 și 6 aprilie 2026, zero emisiuni Fidelis în euro în DailyValues, iar în lei 42 și 49",
+      "2027": "pagina BVB dă tot numai lista euro pe 2025 (10.12.2026). Zilele TARGET2, de pe https://www.ecb.europa.eu/paym/target/t2/html/index.en.html, citit 10.12.2026, la fel ca pe 11.11.2026: „For euro settlement, T2 is also closed on: 1 January (New Year's Day), Good Friday, Easter Monday, 1 May (Labour Day), 25 December (Christmas Day), 26 December (Boxing Day)”; Paștele 2027 = 28 martie (1 mai, 25 și 26 decembrie, sâmbătă și duminică). Pe 2027, ca pe 2026, numai zilele de luni până vineri; 2 ianuarie 2027 (sâmbătă) iese din lista BVB."
+    }
+  }
+}

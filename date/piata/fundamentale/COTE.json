@@ -1,0 +1,364 @@
+{
+ "simbol": "COTE",
+ "despre": "Cifrele scorului fundamental pe COTE (Conpet SA, transportul țițeiului prin conducte), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. Fișa BET-NG de după GREEN (planul fișelor pe firme, ordinea autorului), scrisă pe 22.11.2026; cifrele, cu paginile, în un document de lucru privat Paginile sunt ale fișierelor PDF. Conpet n-are filiale („Societatea nu are deschise filiale în țară sau în străinătate”, raportul pe trimestrul III 2026, situațiile interimare IFRS, neauditate (bvb.ro, 12.11.2026), p. 42): situațiile sunt ale companiei singure, deci grupul și compania sunt același lucru, peste tot. În capitaluri stă „cota de modernizare” (472,6 mil. lei la 30.09.2026, p. 19): bani strânși prin tarif, legal numai pentru investițiile în conductele statului (HG 168/1998), nu pentru dividende.",
+ "nume_in_stiri": [
+  "conpet"
+ ],
+ "vecini": [
+  "TGN",
+  "TEL"
+ ],
+ "baza": {
+  "1": "compania singură (Conpet n-are filiale)",
+  "2": "compania singură (Conpet n-are filiale)",
+  "3": "compania singură (Conpet n-are filiale)",
+  "4": "compania singură (Conpet n-are filiale)",
+  "13": "compania singură (Conpet n-are filiale)",
+  "14": "compania singură (Conpet n-are filiale)",
+  "15": "compania singură (Conpet n-are filiale)",
+  "16": "compania singură (Conpet n-are filiale)",
+  "18": "compania singură (Conpet n-are filiale)",
+  "19": "compania singură (Conpet n-are filiale)",
+  "20": "compania singură (Conpet n-are filiale)",
+  "21": "compania singură (Conpet n-are filiale)",
+  "22": "compania singură (Conpet n-are filiale)",
+  "24": "compania singură (Conpet n-are filiale)",
+  "28": "compania singură (Conpet n-are filiale)",
+  "29": "compania singură (Conpet n-are filiale)",
+  "11": "compania, ca emitent (tarifele de transport aprobate de ANRMPSG)"
+ },
+ "perioade": {
+  "despre": "compania singură (fără filiale), situațiile IFRS, în lei; veniturile = „Venituri din contracte” (cifra de afaceri, fără „Alte venituri”, din care 90% e cota de modernizare reluată la venituri); profitul din exploatare = „Profit din exploatare”",
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 40118412,
+   "venit": 401772459,
+   "exploatare": 43310595
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 49323047,
+   "venit": 533618409,
+   "exploatare": 49485597
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 47947294,
+   "venit": 422065870,
+   "exploatare": 50741981
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 53760116,
+   "venit": 545540445,
+   "exploatare": 53859091
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 33084308,
+   "venit": 363451204,
+   "exploatare": 33716396
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 681173314,
+  "active": 814745538,
+  "active_sursa": "raportul pe trimestrul III 2026 (bvb.ro, 12.11.2026), p. 3, „TOTAL ACTIVE”, coloana 30 septembrie 2026"
+ },
+ "sursa_perioade": "raportul pe trimestrul III 2026, situațiile interimare IFRS, neauditate (bvb.ro, 12.11.2026), p. 4 (9 luni 2026 și 2025) și p. 3 (capitalurile); raportul pe trimestrul III 2025 (bvb.ro, 13.11.2025), p. 68 (9 luni 2024); raportul anual 2025, situațiile financiare IFRS (bvb.ro, 26.03.2026), p. 461 (2025 și 2024)",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”, 22.11.2026): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, compania singură (Conpet nu are filiale; situațiile IFRS). Veniturile = „Venituri din contracte” (fără „Alte venituri”), ca în `perioade`; amortizarea = „Ajustări de valoare privind imobilizările, mai puțin ajustări aferente drepturilor de utilizare rezultate din contracte de leasing” (fără drepturile de utilizare, ca în EBITDA-ul firmei: raportul pe trimestrul I 2026, p. 8, 22.321 mii = 500 + 21.821); rezultatul din exploatare = „Profit din exploatare”; profitul = „Profitul exercițiului”; EBITDA = rezultatul din exploatare + amortizarea. Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Fiecare perioadă, din raportul cel mai nou care o are (anul trecut, din coloana de comparație); nicio retratare între rapoarte. Rapoartele nu tipăresc coloane pe un singur trimestru. Paginile sunt ale fișierelor PDF.",
+  "baza": "compania singură",
+  "pe_pagina": "",
+  "cumulate": {
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 401772459,
+    "exploatare": 43310595,
+    "amortizare": 59019201,
+    "profit": 40118412,
+    "sursa": "raportul pe trimestrul III 2025, situațiile interimare (bvb.ro, 13.11.2025), p. 68, coloana 30 septembrie 2024",
+    "pdf": "https://bvb.ro/infocont/infocont25/COTE_20251113180734_1-Raport-administratori-Sit-Fin-trim-3-2025-BVB-RO.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 533618409,
+    "exploatare": 49485597,
+    "amortizare": 79156049,
+    "profit": 49323047,
+    "sursa": "raportul anual 2025, situațiile financiare IFRS (bvb.ro, 26.03.2026), p. 461, coloana 31 decembrie 2024",
+    "pdf": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Raport-anual-Sit-Fin-2025-BVB-RO.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 134898321,
+    "exploatare": 11113269,
+    "amortizare": 20514669,
+    "profit": 11687894,
+    "sursa": "raportul pe trimestrul I 2026, situațiile interimare (bvb.ro, 14.05.2026), p. 56, coloana 31 martie 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/COTE_20260514172622_1-Raport-administratori-Sit-Fin-trim-I-2026-BVB-RO.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 271346261,
+    "exploatare": 22613890,
+    "amortizare": 41317657,
+    "profit": 22568368,
+    "sursa": "raportul pe semestrul I 2026, situațiile interimare (bvb.ro, 13.08.2026), p. 4, coloana 30 iunie 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/COTE_20260813175957_COTE-13-08-2026---Raport-Sem-1-2026-ASF-si-BVB-RO.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 422065870,
+    "exploatare": 50741981,
+    "amortizare": 63225113,
+    "profit": 47947294,
+    "sursa": "raportul pe trimestrul III 2026, situațiile interimare (bvb.ro, 12.11.2026), p. 4, coloana 30 septembrie 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/COTE_20261112181226_1-Raport-administratori-Sit-Fin-trim-3-2026-ASF-si-BVB.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 545540445,
+    "exploatare": 53859091,
+    "amortizare": 85954799,
+    "profit": 53760116,
+    "sursa": "raportul anual 2025, situațiile financiare IFRS (bvb.ro, 26.03.2026), p. 461, coloana 31 decembrie 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Raport-anual-Sit-Fin-2025-BVB-RO.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 112210538,
+    "exploatare": 499849,
+    "amortizare": 21820798,
+    "profit": 2208754,
+    "sursa": "raportul pe trimestrul I 2026, situațiile interimare (bvb.ro, 14.05.2026), p. 56, coloana 31 martie 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/COTE_20260514172622_1-Raport-administratori-Sit-Fin-trim-I-2026-BVB-RO.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 235061830,
+    "exploatare": 10751269,
+    "amortizare": 44248150,
+    "profit": 12345793,
+    "sursa": "raportul pe semestrul I 2026, situațiile interimare (bvb.ro, 13.08.2026), p. 4, coloana 30 iunie 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/COTE_20260813175957_COTE-13-08-2026---Raport-Sem-1-2026-ASF-si-BVB-RO.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 363451204,
+    "exploatare": 33716396,
+    "amortizare": 66976037,
+    "profit": 33084308,
+    "sursa": "raportul pe trimestrul III 2026, situațiile interimare (bvb.ro, 12.11.2026), p. 4, coloana 30 septembrie 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/COTE_20261112181226_1-Raport-administratori-Sit-Fin-trim-3-2026-ASF-si-BVB.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 8657528,
+  "sursa": "raportul pe trimestrul III 2026, situațiile interimare IFRS, neauditate (bvb.ro, 12.11.2026), p. 18 și 23 (8.657.528 acțiuni, la începutul și la sfârșitul perioadei)"
+ },
+ "istoric": {
+  "despre": "profitul și capitalurile pe ani, mil. lei, compania singură (formularele MF de pe bvb.ro, fundamentale.json, adăugate cu `fundamentale_mf --adauga COTE` pe 22.11.2026: 10 formulare, 2016–2025, 30 de cifre egale an cu an); aceleași cifre ca în rapoartele anuale (2025: 53,76 profitul, 716,90 capitalurile, raportul anual 2025, situațiile financiare IFRS (bvb.ro, 26.03.2026), p. 461–462)",
+  "ani": {
+   "2016": {
+    "profit": 71.5466,
+    "capitaluri": 795.7126
+   },
+   "2017": {
+    "profit": 74.3878,
+    "capitaluri": 658.3999
+   },
+   "2018": {
+    "profit": 60.676,
+    "capitaluri": 661.5524
+   },
+   "2019": {
+    "profit": 58.8767,
+    "capitaluri": 653.8104
+   },
+   "2020": {
+    "profit": 60.8468,
+    "capitaluri": 657.0106
+   },
+   "2021": {
+    "profit": 51.9288,
+    "capitaluri": 667.9091
+   },
+   "2022": {
+    "profit": 61.6636,
+    "capitaluri": 684.0961
+   },
+   "2023": {
+    "profit": 61.6165,
+    "capitaluri": 730.2949
+   },
+   "2024": {
+    "profit": 49.323,
+    "capitaluri": 730.6933
+   },
+   "2025": {
+    "profit": 53.7601,
+    "capitaluri": 716.9039
+   }
+  }
+ },
+ "randuri": {
+  "2": {
+   "sursa": "„Venituri din contracte”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": 0,
+   "inainte_de_impozit": 61.0409,
+   "ce": "profitul înainte de impozit minus banii din exploatare înainte de impozit și dobânzi, 2025: 61,04 − 79,44 (69,87 + 9,37 impozitul plătit + 0,20 dobânzile plătite) = −18,40, deci zero; și fără dobânzile încasate (7,20), banii din exploatare (72,24) întrec profitul",
+   "sursa": "raportul anual 2025, situațiile financiare IFRS (bvb.ro, 26.03.2026), p. 461 și 464 (fluxul de numerar, metoda directă)",
+   "zi": "2025"
+  },
+  "4": {
+   "valori": [
+    1.34,
+    1.89,
+    1.41,
+    2.15,
+    1.3
+   ],
+   "ani": "2021–2025: 69,4 / 51,9; 116,5 / 61,7; 86,6 / 61,6; 106,0 / 49,3; 69,9 / 53,8",
+   "sursa": "numerarul net din exploatare, fiecare an din cel mai nou raport anual care îl arată: 2021, raportul anual 2022 (bvb.ro, 28.04.2023), p. 265; 2022, raportul anual 2023 (bvb.ro, 26.04.2024), p. 315; 2023, raportul anual 2024 (bvb.ro, 30.04.2025), p. 456 (86,6; în raportul anual 2023, 88,3: 1,6 mil. mutate de la dividendele plătite, fără efect pe total); 2024–2025, raportul anual 2025, situațiile financiare IFRS (bvb.ro, 26.03.2026), p. 464; profitul, formularele MF (istoricul de mai sus)",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "PKF Finconta, opinie fără rezerve pe 2025, 2024 și 2023; nicio retratare a profitului sau a capitalurilor găsită (singura schimbare, 1,6 mil. mutate în fluxul de numerar pe 2023, între exploatare și dividendele plătite)",
+   "bine": true,
+   "sursa": "raportul anual 2025, situațiile financiare IFRS (bvb.ro, 26.03.2026), p. 532; raportul anual 2024 (bvb.ro, 30.04.2025), p. 518; raportul anual 2023 (bvb.ro, 26.04.2024), p. 375",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": 28648000,
+   "buget_anterior": 44271000,
+   "sursa": "compania, bugetele inițiale aprobate de acționari (profitul net, rândul 26 al BVC): 28.648 mii lei pe 2026 (AGOA din 28.05.2026, anexa la hotărârea nr. 3, site-ul firmei, p. 2; aprobarea, raportul pe trimestrul III 2026, situațiile interimare IFRS, neauditate (bvb.ro, 12.11.2026), p. 84) și 44.271 mii pe 2025 (AGOA din 08.04.2025, BVC-2025.pdf, site-ul firmei, p. 2; aceeași cifră și după rectificare, raportul anual 2025, situațiile financiare IFRS (bvb.ro, 26.03.2026), p. 13 și 77). Bugetul pe 2026 e făcut după oprirea rafinăriei Petrotel Lukoil (sancțiunile SUA, din 1.12.2025)",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "9": {
+   "realizat_pe_bugetat": [
+    1.0529,
+    1.239,
+    1.2853,
+    1.2062,
+    1.2143
+   ],
+   "realizat_anterior": 53760000,
+   "ani": "2021–2025",
+   "sursa": "compania, profitul net realizat (formularele MF) / bugetat (BVC inițial, site-ul firmei, fiecare p. 2, imagini citite pe captură): 2021, 51.929 / 49.318 (AGOA 29.04.2021); 2022, 61.664 / 49.771 (AGOA 25.02.2022); 2023, 61.617 / 47.939 (AGOA 17.02.2023); 2024, 49.323 / 40.890 (AGOA 28.02.2024); 2025, 53.760 / 44.271 (AGOA 08.04.2025). Firma și-a depășit bugetul în fiecare an",
+   "zi": "2021–2025"
+  },
+  "11": {
+   "crestere": 6.51,
+   "ce": "tariful de transport pe subsistemul țară (77% din veniturile din transport pe 9 luni 2026), aprobat de ANRMPSG: 146,00 → 155,50 lei/tonă de la 07.05.2026 (Ordinul 164/30.04.2026, față de 99/2025); pe subsistemul import, tarifele au urcat cu 45–47% la rafinăriile din Ploiești și Arpechim (ex.: 45,35 → 66,59 lei/tonă), neschimbate la Petromidia, după ce cantitățile din import au scăzut cu 53%",
+   "dupa": "tariful următor, la ANRMPSG, fără dată anunțată",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare IFRS, neauditate (bvb.ro, 12.11.2026), p. 23–24",
+   "zi": "07.05.2026"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026"
+  },
+  "14": {
+   "baza": "compania singură (formularele MF)",
+   "sursa": "istoricul din fișierul firmei (2016–2025, compania)"
+  },
+  "15": {
+   "baza": "compania singură (formularele MF)",
+   "sursa": "istoricul din fișierul firmei (2016–2025, compania); capitalurile cuprind cota de modernizare (472,6 mil. la 30.09.2026), bani pentru conductele statului, nu ai acționarilor"
+  },
+  "16": {
+   "datorii_nete": -127.5,
+   "minoritari": 0,
+   "ebitda_12": 128.8,
+   "sursa": "datoriile nete la 30.09.2026 = leasingul (3,6; p. 20) − numerarul (131,2; p. 3) = −127,5, adică numerar net (din el, 52,4 e cota de modernizare, legat de investiții; p. 7); fără credite. EBITDA pe 12 luni = profitul din exploatare 36,8 (53,9 − 50,7 + 33,7) + amortizarea 91,9 (88,1 − 64,9 + 68,7, cu drepturile de utilizare); EBITDA cuprinde reluarea cotei de modernizare la venituri (circa 72 mil. pe an, fără bani). raportul pe trimestrul III 2026, situațiile interimare IFRS, neauditate (bvb.ro, 12.11.2026), p. 3–4, și raportul anual 2025, situațiile financiare IFRS (bvb.ro, 26.03.2026), p. 461"
+  },
+  "17": {
+   "sursa": "vecinii: transportul reglementat de la BVB, gazele prin conducte (TGN) și electricitatea (TEL)"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 150.8,
+   "ce": "pe 12 luni la 30.09.2026: 36,8 profitul din exploatare / 0,24 dobânzi plătite (0,20 − 0,16 + 0,20, numai la leasing); firma n-are credite",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare IFRS, neauditate (bvb.ro, 12.11.2026), p. 4 și 7; raportul anual 2025, situațiile financiare IFRS (bvb.ro, 26.03.2026), p. 461 și 464",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 0.2,
+   "ce": "30.09.2026: 133,6 / 681,2; mai ales datorii comerciale și față de angajați",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare IFRS, neauditate (bvb.ro, 12.11.2026), p. 3",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 2.06,
+   "ce": "30.09.2026: 198,7 / 96,3",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare IFRS, neauditate (bvb.ro, 12.11.2026), p. 3",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": 6.83,
+   "ce": "30.09.2026: 6,56 × 0,126 + 3,26 × 0,107 + 6,72 × 0,045 + 1,05 × 5,10 (capitalul de lucru 102,4, rezultatul reportat, al perioadei și rezervele legale 87,0, fără cota de modernizare și reevaluare, profitul din exploatare pe 12 luni 36,8, la activele totale 814,7; capitalurile la datoriile totale)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare IFRS, neauditate (bvb.ro, 12.11.2026), p. 3; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "fără rating public (căutat pe tot textul raportului anual 2025 și al celui pe trimestrul III 2026)",
+   "bine": null,
+   "sursa": "raportul anual 2025, situațiile financiare IFRS (bvb.ro, 26.03.2026) și raportul pe trimestrul III 2026, situațiile interimare IFRS, neauditate (bvb.ro, 12.11.2026)",
+   "zi": "22.11.2026"
+  },
+  "24": {
+   "valoare": 0,
+   "cifra": "0%: fără credite; singura datorie financiară, leasingul (3,6 mil.)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare IFRS, neauditate (bvb.ro, 12.11.2026), p. 3 și 20",
+   "zi": "30.09.2026"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "numerar_liber": {
+    "2023": 40.5,
+    "2024": 88.1,
+    "2025": 52.4
+   },
+   "dividende_platite": 171.4,
+   "sursa": "compania singură: numerarul net din exploatare − plățile pentru imobilizări + încasările din cota de modernizare (strânsă prin tarif și cheltuită numai pe investiții, deci intră alături de ele): 2025, 69,87 − 73,88 + 56,46 și 2024, 106,02 − 85,40 + 67,44 (raportul anual 2025, situațiile financiare IFRS (bvb.ro, 26.03.2026), p. 464); 2023, 86,62 − 104,21 + 58,08 (raportul anual 2024 (bvb.ro, 30.04.2025), p. 456). Fără cota, numerarul liber ar fi -17,6, +20,6, -4,0 (2023–2025), adică −1,0 pe 3 ani. Dividendele plătite: 57,66 (2023) + 56,89 (2024) + 56,83 (2025), aceleași pagini. Fără filiale",
+   "zi": "2025"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile la 30.09.2026"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1"
+  },
+  "30": {
+   "cifra": "Statul român, prin Ministerul Energiei (58,72%): dividendul din profitul pe 2025, 46,42 mil. (5,36 lei pe acțiune, 86,35% din profit, AGOA din 29.04.2026), și pe 2024, 58,55 mil. (46,33 din profit plus 12,22 din rezerve și rezultatul reportat); politica firmei: 85–100% din profitul net",
+   "numerar_liber": {
+    "2024": 88.1,
+    "2025": 52.4
+   },
+   "sursa": "numerarul liber, ca la rândul 26; acționarii, raportul pe trimestrul III 2026, situațiile interimare IFRS, neauditate (bvb.ro, 12.11.2026), p. 9; dividendul pe 2025, p. 80, și raportul pe semestrul I 2026 (bvb.ro, 13.08.2026), p. 114; pe 2024, raportul anual 2025, situațiile financiare IFRS (bvb.ro, 26.03.2026), p. 462",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 20.62,
+   "cifra": "20,62% (1.785.704 acțiuni la persoane fizice; 30.09.2026)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare IFRS, neauditate (bvb.ro, 12.11.2026), p. 9",
+   "zi": "30.09.2026"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "10": "fără rating, deci fără prognoza unei agenții; analiștii, necitiți",
+  "12": "niciun proiect mare cu plan și cost publicate: investițiile sunt multe înlocuiri de conducte și stații, plătite mai ales din cota de modernizare (172,1 mil. în anul de vârf, 2022; raportul anual 2023, p. 315); cel mai nou, parcurile fotovoltaice Moreni și Poiana Lacului, încă la evaluarea finanțării (raportul anual 2025, p. 158)"
+ }
+}

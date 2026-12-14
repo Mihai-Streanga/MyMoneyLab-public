@@ -1,0 +1,343 @@
+{
+ "simbol": "SNP",
+ "despre": "Cifrele scorului fundamental pe SNP (OMV Petrom), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. Fișa BET-NG de după EL (planul fișelor pe firme, ordinea autorului), scrisă pe 22.11.2026; cifrele, cu paginile, în un document de lucru privat Paginile sunt ale fișierelor PDF. Rapoartele pe trimestre („Noutăți pentru investitori”) au situațiile consolidate IFRS-UE simplificate (IAS 34); raportul anual are și situațiile individuale. OMV Petrom SA nu e un holding: producția, rafinăria și benzinăriile din țară sunt în compania-mamă, deci istoricul și numerarul liber se iau pe compania singură, ca la SNN și H2O (2025: profitul companiei 3.067,6 mil., al grupului 3.058,0).",
+ "nume_in_stiri": [
+  "petrom",
+  "snp"
+ ],
+ "vecini": [
+  "SNG",
+  "RRC"
+ ],
+ "baza": {
+  "11": "compania, ca emitent (prețuri libere: țițeiul, carburanții și cea mai mare parte a gazelor se vând la prețul pieței; plafonările temporare sunt scrise la rândul 11)"
+ },
+ "perioade": {
+  "despre": "grupul, situațiile consolidate IFRS-UE, profitul atribuibil acționarilor societății-mamă (interesul minoritar e neînsemnat: 0,16 mil. pe 9 luni 2026); veniturile = „Venituri din vânzări” (fără „Alte venituri de exploatare”); profitul din exploatare = „Rezultat din exploatare” (raportat, cu elementele speciale; nu „CCA excluzând elementele speciale”, cifra pe care o pune firma în față); anii din raportul anual 2025 (2024 neretratat: aceleași cifre ca în raportul anual 2024), perioadele de 9 luni din rapoartele pe trimestrul III 2026 și 2025",
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 3926500000,
+   "venit": 26684950000,
+   "exploatare": 4536410000
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 4189700000,
+   "venit": 35764690000,
+   "exploatare": 4855030000
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 3433120000,
+   "venit": 26836020000,
+   "exploatare": 3342460000
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 3058030000,
+   "venit": 36591870000,
+   "exploatare": 2755850000
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 4057240000,
+   "venit": 35164810000,
+   "exploatare": 5283470000
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 38667300000,
+  "active": 63936420000,
+  "active_sursa": "raportul pe trimestrul III 2026 (bvb.ro, 29.10.2026), p. 21, „Total active”, coloana 30 septembrie 2026, mil. lei"
+ },
+ "sursa_perioade": "grupul: raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 29.10.2026), p. 20 (cu 9 luni 2025, aceleași cifre ca în raportul pe trimestrul III 2025); raportul pe trimestrul III 2025 (bvb.ro, 29.10.2025), p. 19 (9 luni 2024); raportul anual 2025, situațiile consolidate (bvb.ro, 19.03.2026), p. 230 (2025 și 2024)",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”, 22.11.2026): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, grupul (situațiile consolidate IFRS-UE, în mil. lei cu două zecimale în rapoarte); trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Veniturile = „Venituri din vânzări” (fără „Alte venituri de exploatare”), ca în „perioade”; amortizarea, rândul firmei „Amortizare, ajustări de depreciere a activelor imobilizate și reversări” (OMV Petrom nu dă amortizarea singură în situația veniturilor); profitul = „din care atribuibil acționarilor societății-mamă”; EBITDA = rezultatul din exploatare + rândul de mai sus. Trimestrele, din rapoartele trimestriale „Noutăți pentru investitori” (perioada cumulată și, anul trecut, coloana de comparație), anii din raportul anual 2025; nicio retratare între rapoarte. Proba: trimestrul II socotit (6 luni − 3 luni) e coloana „T2” tipărită în raportul pe semestrul I 2026. Paginile sunt ale fișierelor PDF.",
+  "baza": "grupul",
+  "pe_pagina": "Amortizarea cuprinde și ajustările de depreciere ale activelor (rândul firmei, nedespărțit), deci EBITDA e „rezultatul din exploatare înainte de amortizare și ajustări de depreciere”, cum îl raportează OMV Petrom.",
+  "cumulate": {
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 26684950000,
+    "exploatare": 4536410000,
+    "amortizare": 2586590000,
+    "profit": 3926500000,
+    "sursa": "raportul pe trimestrul III 2025, „Noutăți pentru investitori”, situațiile consolidate (bvb.ro, 29.10.2025), p. 19, coloana 1-9/24",
+    "pdf": "https://bvb.ro/infocont/infocont25/SNP_20251029073526_OMV-Petrom-Noutati-Investitori-T3-2025.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 35764690000,
+    "exploatare": 4855030000,
+    "amortizare": 4142700000,
+    "profit": 4189700000,
+    "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 19.03.2026), p. 230, coloana 2024",
+    "pdf": "https://bvb.ro/infocont/infocont26/SNP_20260319112137_Rapoarte-2025.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 8953300000,
+    "exploatare": 1242170000,
+    "amortizare": 843060000,
+    "profit": 1069590000,
+    "sursa": "raportul pe trimestrul I 2026, „Noutăți pentru investitori”, situațiile consolidate (bvb.ro, 30.04.2026), p. 18, coloana T1/25",
+    "pdf": "https://bvb.ro/infocont/infocont26/SNP_20260430073304_OMV-Petrom-Noutati-Investitori-T1-2026.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 17026850000,
+    "exploatare": 2196240000,
+    "amortizare": 1613510000,
+    "profit": 2088170000,
+    "sursa": "raportul pe semestrul I 2026, „Noutăți pentru investitori”, situațiile consolidate (bvb.ro, 31.07.2026), p. 22, coloana 1-6/25",
+    "pdf": "https://bvb.ro/infocont/infocont26/SNP_20260731073532_OMV-Petrom-Noutati-Investitori-T2-2026.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 26836020000,
+    "exploatare": 3342460000,
+    "amortizare": 2723320000,
+    "profit": 3433120000,
+    "sursa": "raportul pe trimestrul III 2026, „Noutăți pentru investitori”, situațiile consolidate (bvb.ro, 29.10.2026), p. 20, coloana 1-9/25",
+    "pdf": "https://bvb.ro/infocont/infocont26/SNP_20261029074453_OMV-Petrom-Noutati-Investitori-T3-2026.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 36591870000,
+    "exploatare": 2755850000,
+    "amortizare": 4286100000,
+    "profit": 3058030000,
+    "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 19.03.2026), p. 230, coloana 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/SNP_20260319112137_Rapoarte-2025.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 9574280000,
+    "exploatare": 1343490000,
+    "amortizare": 867930000,
+    "profit": 1028080000,
+    "sursa": "raportul pe trimestrul I 2026, „Noutăți pentru investitori”, situațiile consolidate (bvb.ro, 30.04.2026), p. 18, coloana T1/26",
+    "pdf": "https://bvb.ro/infocont/infocont26/SNP_20260430073304_OMV-Petrom-Noutati-Investitori-T1-2026.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 21313900000,
+    "exploatare": 2495590000,
+    "amortizare": 1747690000,
+    "profit": 1801590000,
+    "sursa": "raportul pe semestrul I 2026, „Noutăți pentru investitori”, situațiile consolidate (bvb.ro, 31.07.2026), p. 22, coloana 1-6/26",
+    "pdf": "https://bvb.ro/infocont/infocont26/SNP_20260731073532_OMV-Petrom-Noutati-Investitori-T2-2026.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 35164810000,
+    "exploatare": 5283470000,
+    "amortizare": 2653410000,
+    "profit": 4057240000,
+    "sursa": "raportul pe trimestrul III 2026, „Noutăți pentru investitori”, situațiile consolidate (bvb.ro, 29.10.2026), p. 20, coloana 1-9/26",
+    "pdf": "https://bvb.ro/infocont/infocont26/SNP_20261029074453_OMV-Petrom-Noutati-Investitori-T3-2026.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 62311667058,
+  "sursa": "raportul anual 2025, nota 13 la situațiile consolidate, p. 276 (62.311.667.058 acțiuni la 31.12.2025 și 2024), și hotărârea AGOA din 06.11.2026 (bvb.ro), p. 2 (același număr); acțiunile proprii, 204.776 (raportul pe trimestrul III 2026, p. 27), nu se scad"
+ },
+ "istoric": {
+  "despre": "profitul și capitalurile pe ani, mil. lei, compania singură (formularele MF de pe bvb.ro, fundamentale.json, adăugate cu `fundamentale_mf --adauga SNP` pe 22.11.2026: 10 formulare, 2016–2025, 36 de cifre egale an cu an); grupul diferă puțin (2025: 3.058,0 mil. profitul grupului, față de 3.067,6 al companiei)",
+  "ani": {
+   "2016": {
+    "profit": 907.9,
+    "capitaluri": 26000.8
+   },
+   "2017": {
+    "profit": 2399.9,
+    "capitaluri": 27560.1
+   },
+   "2018": {
+    "profit": 3879.7,
+    "capitaluri": 30313.6
+   },
+   "2019": {
+    "profit": 3563.6,
+    "capitaluri": 32351.0
+   },
+   "2020": {
+    "profit": 1381.6,
+    "capitaluri": 32012.9
+   },
+   "2021": {
+    "profit": 2688.4,
+    "capitaluri": 32869.7
+   },
+   "2022": {
+    "profit": 10287.6,
+    "capitaluri": 39143.6
+   },
+   "2023": {
+    "profit": 3944.1,
+    "capitaluri": 37930.4
+   },
+   "2024": {
+    "profit": 4143.9,
+    "capitaluri": 37621.1
+   },
+   "2025": {
+    "profit": 3067.6,
+    "capitaluri": 36669.1
+   }
+  }
+ },
+ "randuri": {
+  "2": {
+   "sursa": "„Venituri din vânzări”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": 0,
+   "inainte_de_impozit": 3565.8,
+   "ce": "profitul înainte de impozit minus banii din exploatare înainte de impozit și dobânzi, 2025: 3.565,8 − 9.833,7 (9.000,4 + 775,4 impozitul plătit + 57,9 dobânzile plătite) = −6.268,0, deci zero; și fără dobânzile încasate (1.207,7), banii din exploatare (8.626,0) întrec profitul",
+   "sursa": "raportul anual 2025, situațiile consolidate (bvb.ro, 19.03.2026), p. 233",
+   "zi": "2025"
+  },
+  "4": {
+   "valori": [
+    2.44,
+    1.1,
+    2.51,
+    1.54,
+    2.94
+   ],
+   "ani": "2021–2025, grupul: 6.997,0 / 2.864,3; 11.336,6 / 10.300,9; 10.113,9 / 4.030,2; 6.464,9 / 4.189,7; 9.000,4 / 3.058,0",
+   "sursa": "fluxul de numerar din exploatare și profitul atribuibil, situațiile consolidate, fiecare an din cel mai nou raport anual care îl arată: 2021, raportul anual 2022 (bvb.ro, 26.04.2023), p. 95 și 91; 2022, raportul anual 2023 (bvb.ro, 24.04.2024), p. 96 și 92; 2023, raportul anual 2024 (bvb.ro, 24.04.2025), p. 273 și 269; 2024–2025, raportul anual 2025, p. 233 și 230",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "KPMG Audit, opinie fără rezerve pe 2025, 2024 și 2023 (situațiile consolidate); singura retratare găsită, în raportul anual 2023, privește bilanțul la 31.12.2022 (certificatele de CO2 și provizioanele lor arătate separat, nu compensate: +983,9 mil. la active și la datorii), o schimbare voluntară de prezentare, fără efect pe profit, capitaluri sau numerar, și pe un an din afara ultimilor 3",
+   "bine": true,
+   "sursa": "raportul anual 2025, raportul auditorului, p. 496 (pagină-imagine, citită pe captură); raportul anual 2024 (bvb.ro, 24.04.2025), p. 520; raportul anual 2023 (bvb.ro, 24.04.2024), p. 338; retratarea, raportul anual 2023, p. 53 și 263",
+   "zi": "2025"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "SNP n-are venit aprobat de autoritate: țițeiul, carburanții și gazele se vând la prețul pieței. Statul a intervenit temporar: marjele la benzină și motorină, plafonate la nivelul din 2025 (OUG 19/2026, aprilie–iunie 2026, și din nou august–octombrie 2026, cu propunere de prelungire până la 31.01.2027), taxa de solidaritate pe vânzările de carburanți (1,5–11,9%, din august 2026), gazele pentru casnici la preț reglementat până la sfârșitul trimestrului I 2027 (0,2 TWh vândute așa în trimestrul III 2026, față de 2,6 în trimestrul III 2025) (raportul pe trimestrul III 2026, p. 7, 10, 12 și 19)"
+  },
+  "12": {
+   "cifra": "Neptun Deep (Marea Neagră, 50% OMV Petrom, operator, și 50% Romgaz; decizia de investiție din iunie 2023; până la 2 mld. euro partea OMV Petrom): în lucru, „conform planului”, cu prima producție de gaze în prima jumătate a lui 2027, cum s-a planificat; costul față de plan, nepublicat; același proiect ca la SNG",
+   "bine": null,
+   "sursa": "raportul anual 2023 (bvb.ro, 24.04.2024), p. 31; raportul anual 2025, p. 21 și 27; raportul pe trimestrul III 2026, p. 3",
+   "zi": "29.10.2026"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026"
+  },
+  "14": {
+   "baza": "compania singură (formularele MF)",
+   "sursa": "istoricul din fișierul firmei (2016–2025, compania)"
+  },
+  "15": {
+   "baza": "compania singură (formularele MF)",
+   "sursa": "istoricul din fișierul firmei (2016–2025, compania)"
+  },
+  "16": {
+   "datorii_nete": -2781.7,
+   "minoritari": 0.6,
+   "ebitda_12": 8913.1,
+   "sursa": "datoriile nete la 30.09.2026 = împrumuturile (11,2) + leasingul (881,8 + 616,5) − numerarul (4.291,1) = −2.781,7, adică numerar net (alte active financiare pe termen scurt, 2.817,2, cu titlurile de stat, neadunate, ca la SNN); EBITDA pe 12 luni = profitul din exploatare 4.696,9 (2.755,9 − 3.342,5 + 5.283,5) + amortizarea și deprecierile 4.216,2 (4.286,1 − 2.723,3 + 2.653,4); raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 29.10.2026), p. 20–21, și raportul anual 2025, situațiile consolidate (bvb.ro, 19.03.2026), p. 230"
+  },
+  "17": {
+   "sursa": "vecinii: petrolul și gazele de pe BVB, producția de gaze (SNG) și rafinarea (RRC); aceiași vecini care îl au pe SNP"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 57.7,
+   "ce": "pe 12 luni la 30.09.2026: 4.696,9 profitul din exploatare / 81,4 dobânzi plătite (57,9 − 36,1 + 59,6); firma aproape nu are credite (11,2 mil.), iar cheltuiala cu dobânzile din contul de profit (679,5 pe 9 luni 2026) e mai ales actualizarea provizioanelor de dezafectare, fără plată",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 29.10.2026), p. 20 și 23; raportul anual 2025, situațiile consolidate (bvb.ro, 19.03.2026), p. 230 și 233",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 0.65,
+   "ce": "grupul, 30.09.2026: 25.268,5 / 38.667,9; cea mai mare parte sunt provizioanele de dezafectare a sondelor și instalațiilor (10.531,0 pe termen lung) și datoriile comerciale (5.517,3), nu credite (credite și leasing, 1.509,5)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 29.10.2026), p. 21",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 1.3,
+   "ce": "30.09.2026: 16.058,7 / 12.336,9",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 29.10.2026), p. 21",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": 4.13,
+   "ce": "30.09.2026: 6,56 × 0,058 + 3,26 × 0,505 + 6,72 × 0,073 + 1,05 × 1,53 (capitalul de lucru 3.721,8, rezultatul reportat și rezervele similare 32.273,8 și profitul din exploatare pe 12 luni 4.696,9, la activele totale 63.936,4; capitalurile la datoriile totale)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 29.10.2026), p. 21–22; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "fără rating public (în raportul anual 2025 și în raportul pe trimestrul III 2026, ratingurile apar numai la băncile la care ține banii: cel puțin BBB-)",
+   "bine": null,
+   "sursa": "raportul anual 2025, p. 316, și raportul pe trimestrul III 2026, căutat pe tot textul",
+   "zi": "22.11.2026"
+  },
+  "24": {
+   "valoare": 0,
+   "cifra": "0%: singurele credite sunt 31,7 mil. lei la 31.12.2025 (11,2 la 30.09.2026), din contractul de cash pooling în lei (limita, 250 mil. lei); expunerea netă la euro și la dolar, mică (−254,2 și −576,2 mil., mai ales leasing și datorii comerciale; un leu cu 10% mai slab ar fi schimbat profitul cu 25,4 și 57,6 mil.)",
+   "sursa": "raportul anual 2025, situațiile consolidate (bvb.ro, 19.03.2026), nota 15, p. 281, și riscul valutar, p. 314–315",
+   "zi": "31.12.2025"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "numerar_liber": {
+    "2023": 6067.9,
+    "2024": 137.2,
+    "2025": 2176.8
+   },
+   "filiale": {
+    "2023": -25.67,
+    "2024": 831.02,
+    "2025": 570.83
+   },
+   "dividende_platite": 13436.9,
+   "sursa": "compania singură: numerarul net din exploatare − plățile pentru imobilizări necorporale și corporale (2025: 8.477,5 − 6.300,7 și 2024: 5.702,6 − 5.565,4, situațiile individuale din raportul anual 2025, p. 405; 2023: 10.440,7 − 4.372,8, situațiile individuale din raportul anual 2024, bvb.ro, 24.04.2025, p. 428); filialele și asocierile: 2025, 111,6 filiale cumpărate + 105,1 asocieri în participație + 354,2 împrumuturi nete date părților afiliate (raportul anual 2025, nota 29, p. 470–471); 2024, 403,4 + 292,9 + 42,1 alte participații + 92,7 împrumuturi nete (aceeași notă); 2023, 23,5 (cont escrow pentru firmele de energie regenerabilă cumpărate în 2024) + 0,6 (capital la Petrom Exploration & Production) − 49,8 împrumuturi întoarse (raportul anual 2024, nota 30, p. 494); titlurile de stat cumpărate (539,1 în 2025) nu intră; dividendele plătite: 5.101,5 (2023) + 4.410,3 (2024) + 3.925,1 (2025), p. 405 și p. 428. Dividendele întrec numerarul liber pe 3 ani cu 6.431,2 mil.: plătite și din numerarul strâns înainte (12.950,2 la 31.12.2022, 6.726,1 la 31.12.2025)",
+   "zi": "2025"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile la 30.09.2026"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1"
+  },
+  "30": {
+   "cifra": "OMV Aktiengesellschaft (51,157%; statul român, prin Ministerul Energiei, 20,698%): dividendul pe 2024, 4.012,9 mil. (0,0444 lei pe acțiune, plătit în 2025, plus 0,02 lei dividend special, cu data ex 10.11.2025), și pe 2025, 3.601,6 mil. (0,0578 lei pe acțiune, plătit în 2026)",
+   "numerar_liber": {
+    "2024": 137.2,
+    "2025": 2176.8
+   },
+   "filiale": {
+    "2024": 831.02,
+    "2025": 570.83
+   },
+   "sursa": "numerarul liber și filialele, ca la rândul 26; acționarii, raportul anual 2025, p. 234; dividendul, „Info dividend” bvb.ro, și situația modificărilor capitalurilor, raportul pe trimestrul III 2026, p. 22 (3.601,6 dividende distribuite pe 9 luni 2026)",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 3.8,
+   "cifra": "3,8% (aproximativ 496.000 de persoane fizice, 13,5% din acțiunile libere la tranzacționare, adică 3,8% din capital; 31.12.2025)",
+   "sursa": "raportul anual 2025, p. 13",
+   "zi": "31.12.2025"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "8": "bugetul pe 2026 e în agregatorul brokerului (2.840 mil. profit, `bugete-2026.csv`), dar bugetul pe 2025, cu aceeași bază, necitit; SNP nu e firmă de stat, iar AGOA din 06.11.2026 a aprobat numai bugetul de investiții actualizat",
+  "9": "bugetele și realizatul pe 2021–2025, necitite",
+  "10": "fără rating, deci fără prognoza unei agenții; analiștii, necitiți. Firma își dă singură mediul de piață pe 2026 (Brent peste 95 de dolari pe baril, marja de rafinare peste 20; raportul pe trimestrul III 2026, p. 12), nu profitul"
+ }
+}

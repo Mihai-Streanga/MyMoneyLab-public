@@ -1,0 +1,317 @@
+{
+ "simbol": "H2O",
+ "despre": "Cifrele scorului fundamental pe H2O (Hidroelectrica), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. Fișa BET-NG de după RRC (planul fișelor pe firme, ordinea autorului), scrisă pe 21.11.2026; cifrele, cu paginile, în un document de lucru privat Paginile sunt ale fișierelor PDF. Raportul anual 2025 are două seturi de situații consolidate, IFRS-UE și OMFP 2844 (diferența: „patrimoniul public”, 45,3 mil., la capitaluri în OMFP 2844, la venituri în avans în IFRS-UE; profitul, veniturile și profitul din exploatare, aceleași); aici, IFRS-UE, ca rapoartele trimestriale (IAS 34).",
+ "nume_in_stiri": [
+  "hidroelectrica",
+  "h2o"
+ ],
+ "vecini": [
+  "SNN",
+  "EL"
+ ],
+ "baza": {
+  "11": "compania, ca emitent (prețuri libere: vinde pe piața angro și la consumatori, la prețuri negociate)"
+ },
+ "perioade": {
+  "despre": "grupul, situațiile consolidate IFRS-UE (filialele, Hidroserv, Crucea Wind Farm, Hidroelectrica Wind Services, sunt ale Hidroelectrica în întregime: fără interese fără control, tot profitul e al acționarilor H2O); veniturile = „Venituri” (fără „Alte venituri”); profitul din exploatare = „Profit din exploatare”; anii din raportul anual 2025, perioadele de 9 luni din rapoartele pe trimestrul III 2026 și 2025",
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 3531991000,
+   "venit": 7199919000,
+   "exploatare": 3988898000
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 4127916000,
+   "venit": 9122709000,
+   "exploatare": 4588029000
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 2313987000,
+   "venit": 6697815000,
+   "exploatare": 2581056000
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 3369694000,
+   "venit": 9619010000,
+   "exploatare": 3719039000
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 3107703000,
+   "venit": 8600899000,
+   "exploatare": 3473309000
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 20982197000,
+  "active": 25840581000,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 16.11.2026), p. 60, „Total active”, coloana 30 septembrie 2026, mii lei"
+ },
+ "sursa_perioade": "grupul: raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE (bvb.ro, 16.11.2026), p. 60 și 62 (cu 9 luni 2025); raportul pe trimestrul III 2025, situațiile consolidate (bvb.ro, 14.11.2025), p. 52 (9 luni 2024); raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 26.03.2026), p. 308",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”, 22.11.2026): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, grupul (situațiile consolidate IFRS-UE, în mii lei în rapoarte); trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Veniturile = „Venituri” (fără „Alte venituri”), ca în „perioade”; amortizarea, rândul „Amortizarea imobilizărilor corporale și necorporale”; profitul = „Profit net” (fără interese fără control); EBITDA = profitul din exploatare + amortizarea. Fiecare perioadă, din raportul cel mai nou care o are (anul trecut, din coloana de comparație a raportului de anul acesta); nicio retratare între rapoarte (9 luni 2025 e același în rapoartele pe trimestrul III 2025 și 2026). Paginile sunt ale fișierelor PDF.",
+  "baza": "grupul",
+  "pe_pagina": "",
+  "cumulate": {
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 7199919000,
+    "exploatare": 3988898000,
+    "amortizare": 673744000,
+    "profit": 3531991000,
+    "sursa": "raportul pe trimestrul III 2025, situațiile consolidate IFRS-UE (bvb.ro, 14.11.2025), p. 52, coloana 2024",
+    "pdf": "https://bvb.ro/infocont/infocont25/H2O_20251114142657_H2O-RO-Raport-T3-2025-merged.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 9122709000,
+    "exploatare": 4588029000,
+    "amortizare": 904968000,
+    "profit": 4127916000,
+    "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 26.03.2026), p. 308, coloana 2024",
+    "pdf": "https://bvb.ro/infocont/infocont26/H2O_20260326221940_H2O-RO-Raport-FY-2025-merged.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 1868174000,
+    "exploatare": 643123000,
+    "amortizare": 219582000,
+    "profit": 589224000,
+    "sursa": "raportul pe trimestrul I 2026, situațiile consolidate IFRS-UE (bvb.ro, 14.05.2026), p. 39, coloana 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/H2O_20260514191051_H2O-RO-Raport-T1-2026.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 4315368000,
+    "exploatare": 1751118000,
+    "amortizare": 440081000,
+    "profit": 1587439000,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate IFRS-UE (bvb.ro, 11.08.2026), p. 50, coloana 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/H2O_20260811190809_H2O-RO-Raport-S1-2026-combined.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 6697815000,
+    "exploatare": 2581056000,
+    "amortizare": 660888000,
+    "profit": 2313987000,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE (bvb.ro, 16.11.2026), p. 62, coloana 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/H2O_20261116182031_H2O-RO-Raport-T3-2026-combined.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 9619010000,
+    "exploatare": 3719039000,
+    "amortizare": 882879000,
+    "profit": 3369694000,
+    "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 26.03.2026), p. 308, coloana 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/H2O_20260326221940_H2O-RO-Raport-FY-2025-merged.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 3128965000,
+    "exploatare": 1480096000,
+    "amortizare": 220396000,
+    "profit": 1307288000,
+    "sursa": "raportul pe trimestrul I 2026, situațiile consolidate IFRS-UE (bvb.ro, 14.05.2026), p. 39, coloana 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/H2O_20260514191051_H2O-RO-Raport-T1-2026.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 6046751000,
+    "exploatare": 2893387000,
+    "amortizare": 441348000,
+    "profit": 2571052000,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate IFRS-UE (bvb.ro, 11.08.2026), p. 50, coloana 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/H2O_20260811190809_H2O-RO-Raport-S1-2026-combined.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 8600899000,
+    "exploatare": 3473309000,
+    "amortizare": 662952000,
+    "profit": 3107703000,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE (bvb.ro, 16.11.2026), p. 62, coloana 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/H2O_20261116182031_H2O-RO-Raport-T3-2026-combined.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 449802567,
+  "sursa": "raportul pe trimestrul III 2026, p. 17 (structura acționariatului la 30.09.2026, Depozitarul Central)"
+ },
+ "istoric": {
+  "despre": "profitul și capitalurile pe ani, mil. lei, compania singură (formularele MF de pe bvb.ro, fundamentale.json); numai 2023–2025: H2O e la bursă din 12.07.2023, deci formularele și prețurile încep atunci, iar mediana e pe 3 ani, nu pe 10; grupul diferă puțin (2025: 3.369,7 mil. profitul grupului, față de 3.337,5 al companiei)",
+  "ani": {
+   "2023": {
+    "profit": 6352.3,
+    "capitaluri": 25037.0
+   },
+   "2024": {
+    "profit": 4071.6,
+    "capitaluri": 22816.4
+   },
+   "2025": {
+    "profit": 3337.5,
+    "capitaluri": 22110.6
+   }
+  }
+ },
+ "randuri": {
+  "2": {
+   "sursa": "„Venituri”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": 0,
+   "inainte_de_impozit": 3958.4,
+   "ce": "profitul înainte de impozit minus banii generați din exploatare (înainte de dobânzi și impozit), 2025: 3.958,4 − 4.844,1 = −885,6, deci zero",
+   "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 26.03.2026), p. 308 și 311",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "Ernst & Young Assurance Services, opinie fără rezerve pe 2025 (situațiile consolidate IFRS-UE), cu evidențierea faptului că există și un set după OMFP 2844; 2024, KPMG Audit, opinie fără rezerve; nicio retratare a profitului găsită în rapoartele citite",
+   "bine": true,
+   "sursa": "raportul anual 2025, raportul auditorului, p. 387–388",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": 3596594000,
+   "buget_anterior": 3556470000,
+   "sursa": "compania, bugetele inițiale aprobate de acționari (profitul net, rândul 26 al BVC): 3.596.594 mii lei pe 2026 (AGOA din 29.05.2026; H2O-BVC-2026-rectificat-anexe.pdf, hidroelectrica.ro, Anexa 1, coloana „Aprobat 2026”; rectificat pe 23.10.2026 la 3.004.305, care rămâne pe fișă ca informație: autorul, 30.11.2026, „inițial”) și 3.556.470 mii pe 2025 (H2O-BVC-2025-rectificat-anexe.pdf, coloana „Aprobat an curent 2025”; rectificat pe 31.10.2025 la 3.008.375)",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "9": {
+   "realizat_pe_bugetat": [
+    2.6921,
+    1.5118,
+    1.7342,
+    0.8413,
+    0.9384
+   ],
+   "realizat_anterior": 3337500000,
+   "ani": "2021–2025",
+   "sursa": "compania, profitul net realizat / bugetat (BVC inițial, rândul 26, `date/piata/bugete/H2O-BVC-«an»-*.pdf`): 2021, 3.019,5 / 1.121,6 (HG nr. 476/21.04.2021); 2022, 4.394,4 / 2.906,8 (HG din martie 2022, în nota către AGOA); 2021 și 2022 realizat, dinaintea listării, din raportul anual 2023 (bvb.ro, 30.04.2024), p. 104; 2023, 6.352,3 / 3.663 (bugetul numai în milioane: același raport, p. 133); 2024, 4.071,6 / 4.839,4 (nota rectificării din 28.05.2024; rectificat: 4.150,2); 2025, 3.337,5 / 3.556,5 (rectificat: 3.008,4). Realizatul pe 2023–2025, din formularele MF",
+   "zi": "2021–2025"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "H2O vinde energia pe piața angro și la consumatori, la prețuri negociate; plafonarea prețurilor s-a încheiat la 30.06.2025 (raportul pe trimestrul III 2026, p. 69): nu are venit aprobat de autoritate"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026"
+  },
+  "14": {
+   "baza": "compania singură (formularele MF)",
+   "sursa": "istoricul din fișierul firmei (3 ani, de la listare)"
+  },
+  "15": {
+   "baza": "compania singură (formularele MF)",
+   "sursa": "istoricul din fișierul firmei (3 ani, de la listare)"
+  },
+  "16": {
+   "datorii_nete": -3504.6,
+   "minoritari": 0,
+   "ebitda_12": 5496.2,
+   "sursa": "datoriile nete la 30.09.2026 = împrumuturile bancare (49,0 + 98,2) + leasingul (55,7 + 10,9) − numerarul (1.393,9) − depozitele (2.324,6) = −3.504,6, adică numerar net (numerarul restricționat, 105,2, neadunat), ca la SNG și SNN; EBITDA pe 12 luni = profitul din exploatare 4.611,3 (3.719,0 − 2.581,1 + 3.473,3) + amortizarea 884,9 (882,9 − 660,9 + 663,0); raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE (bvb.ro, 16.11.2026), p. 60–62, și raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 26.03.2026), p. 308"
+  },
+  "17": {
+   "sursa": "vecinii: firmele de energie electrică de pe BVB, producția (SNN) și distribuția cu furnizarea (EL); aceiași vecini pe care SNN îl are pe H2O"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 482.96,
+   "ce": "pe 12 luni la 30.09.2026: 4.611,3 profitul din exploatare / 9,5 dobânzi plătite (12,2 − 9,7 + 7,0); firma aproape nu are credite",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE (bvb.ro, 16.11.2026), p. 62 și 66; raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 26.03.2026), p. 308 și 311",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 0.23,
+   "ce": "grupul, 30.09.2026: 4.858,4 / 20.982,2; cea mai mare parte sunt impozitul amânat (1.372,7), datoriile comerciale (1.212,2) și provizioanele (1.126,0), nu credite (147,3)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE (bvb.ro, 16.11.2026), p. 60–61",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 3.03,
+   "ce": "30.09.2026: 5.854,2 / 1.935,0",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE (bvb.ro, 16.11.2026), p. 60–61",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": 7.19,
+   "ce": "30.09.2026: 6,56 × 0,152 + 3,26 × 0,143 + 6,72 × 0,178 + 1,05 × 4,32 (capitalul de lucru 3.919,2, rezultatul reportat 3.693,4 și profitul din exploatare pe 12 luni 4.611,3, la activele totale 25.840,6; capitalurile la datoriile totale)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE (bvb.ro, 16.11.2026), p. 60–61; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "fără rating public (în raportul anual 2025 și în raportul pe trimestrul III 2026, „rating” apare numai la sustenabilitate, ESG)",
+   "bine": null,
+   "sursa": "raportul anual 2025 și raportul pe trimestrul III 2026, căutat pe tot textul",
+   "zi": "21.11.2026"
+  },
+  "24": {
+   "valoare": 100,
+   "cifra": "100% în euro (singurul credit, BRD, 130 mil. euro din 2021, pentru parcul eolian Crucea, scadent în 2028, la EURIBOR 3 luni), fără acoperire („nu utilizează instrumente derivate sau de hedging”); suma e neînsemnată față de firmă (147,3 mil. lei la 30.09.2026, față de 3.718,5 numerar și depozite)",
+   "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE, nota 24, p. 368, și riscul valutar, p. 377; soldul, raportul pe trimestrul III 2026, p. 60–61",
+   "zi": "30.09.2026"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "numerar_liber": {
+    "2023": 5223.0,
+    "2024": 6053.7,
+    "2025": 3577.0
+   },
+   "filiale": {
+    "2023": 0,
+    "2024": 244.65,
+    "2025": 0
+   },
+   "dividende_platite": 14673.0,
+   "sursa": "compania singură: numerarul net din exploatare − plățile pentru imobilizări corporale și necorporale (2025: 4.058,0 − 463,5 − 17,6 și 2024: 6.334,7 − 280,7 − 0,3, situațiile individuale din raportul anual 2025, p. 405; 2023: 5.407,4 − 183,2 − 1,2, situațiile individuale din raportul anual 2024, bvb.ro, 30.04.2025, p. 438); filialele: aportul la capitalul filialelor, 244,65 în 2024 (p. 405); dividendele plătite: 4.349,4 (2023) + 6.287,1 (2024) + 4.036,5 (2025), p. 406 și p. 439 din raportul anual 2024. Dividendele întrec numerarul liber pe 3 ani cu 64,0 mil.: plătite și din numerarul strâns înainte",
+   "zi": "2025"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile la 30.09.2026"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1"
+  },
+  "30": {
+   "cifra": "statul (80,06%, prin Ministerul Energiei): dividendul pe 2024, 4.043,2 mil. (8,988897 lei pe acțiune, plătit în 2025), și pe 2025, 4.305,3 mil. (7,348365 lei + 2,223197 dividendul special din rezultatul reportat, plătite în 2026)",
+   "numerar_liber": {
+    "2024": 6053.7,
+    "2025": 3577.0
+   },
+   "filiale": {
+    "2024": 244.65,
+    "2025": 0
+   },
+   "sursa": "numerarul liber și filialele, ca la rândul 26; acționarii, raportul pe trimestrul III 2026, p. 17; dividendul, „Info dividend” bvb.ro",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 2.85,
+   "cifra": "2,85% (persoanele fizice, 12.808.533 de acțiuni; 30.09.2026)",
+   "sursa": "raportul pe trimestrul III 2026, p. 17",
+   "zi": "30.09.2026"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "4": "banii din exploatare / profitul, 4 din 5 ani citiți (2022: 4.233,9 / 4.461,2 = 0,95; 2023: 5.424,6 / 6.365,3 = 0,85; 2024: 6.352,9 / 4.127,9 = 1,54; 2025: 4.300,2 / 3.369,7 = 1,28): 2021 hotărăște între 0 și −1; e în raportul anual 2022, dinaintea listării, necitit",
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "10": "fără rating, deci fără prognoza unei agenții; analiștii, necitiți",
+  "12": "cel mai mare proiect din ultimii 10 ani, neales; proiectele hidro în curs (AHE Pașcani, Răstolița) au întârzieri spuse de firmă, fără termenul și costul inițial (raportul pe trimestrul III 2026, p. 26)",
+  "27": "din date, numai 3 ani de dividend (2023–2025, de la listare); regula cere ultimul an și cei 3 dinainte, iar 2022, dinaintea listării, nu e în „Info dividend” bvb.ro. Ca informație, din raportul anual 2023 (bvb.ro, 30.04.2024, p. 43): 2022, 4.349,4 mil. (3.914,4 din profit + 435,0 special), deci 4.305,3 pe 2025 față de 4.895,1 media 2022–2024, −12,05%; netrecut în scor, fiindcă rândul se socotește numai din date (autorul, 21.11.2026)"
+ }
+}

@@ -1,0 +1,36 @@
+# Testele care cer fișiere păstrate în depozitul privat: aici se sar, fiecare cu motivul lui (`tests/__init__.py`,
+# `load_tests`). Un nume de aici care nu mai e în suită oprește rularea, ca lista să nu rămână în urmă.
+
+[[teste]]
+id = "tests.test_analize.Lista.test_simbolurile_cu_analiza_gata"
+motiv = "privat: cere analizele scrise ale celorlalte firme; copia are numai TLV"
+[[teste]]
+id = "tests.test_analize.Convertorul.test_numai_simbolurile_cu_document"
+motiv = "privat: cere analiza scrisă TGN; copia are numai TLV"
+[[teste]]
+id = "tests.test_analize.PaginaCompaniei.test_analiza_pe_sectiuni_inchise"
+motiv = "privat: cere analiza scrisă TGN; copia are numai TLV"
+[[teste]]
+id = "tests.test_analize.PaginaCompaniei.test_primul_ecran"
+motiv = "privat: cere analiza scrisă TGN; copia are numai TLV"
+[[teste]]
+id = "tests.test_macro_titlu.TestPagina.test_tabelul_intra_in_analiza_tgn"
+motiv = "privat: cere analiza scrisă TGN; copia are numai TLV"
+[[teste]]
+id = "tests.test_manual.FreeFloat.test_cifrele_pe_tgn"
+motiv = "privat: cere analiza scrisă TGN; copia are numai TLV"
+[[teste]]
+id = "tests.test_inventar_firme.Inventarul.test_tgn_are_tot"
+motiv = "privat: cere analiza scrisă TGN; copia are numai TLV"
+[[teste]]
+id = "tests.test_pret_publicare.Restul.test_publicarile_p9_au_ora_si_sansa"
+motiv = "privat: cere jurnalul forecasturilor (date/jurnal/), care nu intră în copie"
+[[teste]]
+id = "tests.test_contract_module.Contract.test_harta_are_un_rand_pe_fiecare_modul"
+motiv = "privat: cere harta modulelor din documentul de arhitectură privat; copia are docs/ARCHITECTURE.md"
+[[teste]]
+id = "tests.test_pagina.Pornirea.test_taburile_numai_ale_paginii"
+motiv = "privat: cheamă o unealtă de lucru a depozitului privat (închiderea aplicației)"
+[[teste]]
+id = "tests.test_curata_cache.Curatenia.test_ce_se_pastreaza_fara_data_e_citit_de_cod"
+motiv = "privat: caută în uneltele de lucru ale depozitului privat cine citește fiecare fișier păstrat"

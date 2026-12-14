@@ -1,0 +1,14 @@
+{
+  "citit": "2026-11-02",
+  "nota": "Perioadele de subscriere, din presă (citite prin căutare; comunicatele Ministerului Finanțelor, necitite). Dobânzile și ziua listării nu sunt aici: sunt în bvb/emisiuni.json, din paginile BVB.",
+  "editii": [
+    {"subscriere": ["2026-04-14", "2026-04-21"], "sursa": "https://www.capital.ro/noua-editie-fidelis-va-avea-loc-in-perioada-14-21-aprilie-2026-ministerul-finantelor-anunta-dobanzi-neimpozabile-de-pana-la-760.html"},
+    {"subscriere": ["2026-05-08", "2026-05-15"], "sursa": "https://economedia.ro/finantele-lanseaza-fidelis-de-mai.html"},
+    {"subscriere": ["2026-06-15", "2026-06-22"], "sursa": "https://www.economica.net/fidelis-iunie-2026-o-noua-editie-pentru-titlurile-de-stat-din-programul-fidelis-15-22-iunie-ce-dobanzi-sunt_950402.html/amp"},
+    {"subscriere": ["2026-07-03", "2026-07-10"], "sursa": "https://www.bzi.ro/o-noua-editie-fidelis-incepe-pe-3-iulie-statul-ofera-dobanzi-de-pana-la-755-in-lei-si-620-in-euro-5564659"},
+    {"subscriere": ["2026-08-07", "2026-08-14"], "sursa": "https://bvb.ro/info/Anunturi/Anunt_Fidelis XXXIX_7.08.2026.pdf"},
+    {"subscriere": ["2026-09-04", "2026-09-11"], "sursa": "https://www.digi24.ro/stiri/economie/fidelis-revine-in-septembrie-cu-dobanzi-de-pana-la-750-cine-poate-beneficia-de-conditii-speciale-3930309"},
+    {"subscriere": ["2026-10-02", "2026-10-09"], "sursa": "https://www.zf.ro/burse-fonduri-mutuale/ministerul-finantelor-majoreaza-dobanzile-la-titlurile-de-stat-fidelis-in-editia-din-octombrie-pana-la-7-75-pe-an-in-lei-si-6-6-in-euro-peste-randamentele-din-septembrie-23250898"},
+    {"subscriere": ["2026-11-06", "2026-11-13"], "sursa": "https://www.zf.ro/burse-fonduri-mutuale/ministerul-finantelor-lanseaza-intre-6-si-13-noiembrie-a-xi-a-editie-fidelis-din-2026-cu-dobanzi-neschimbate-fata-de-octombrie-pana-la-7-75-in-lei-si-6-6-in-euro-23271106"}
+  ]
+}

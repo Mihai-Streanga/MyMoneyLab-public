@@ -1,0 +1,433 @@
+{
+ "simbol": "ATB",
+ "despre": "Cifrele scorului fundamental pe ATB (Antibiotice S.A., Iași: medicamente generice, antiinfecțioase, cardiovasculare, dermatologice și sterile; exportul, aproape jumătate din vânzări), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. A șaptea și ultima fișă din grupul BET (după DIGI, ONE, CFH, AQ, TTS și EAI), scrisă în două sesiuni: cifrele, cu paginile, în un document de lucru privat (4.12.2026); fișierul, testele și documentul, aici (4.12.2026). Paginile sunt ale fișierelor PDF (versiunile în română), în date/cache/documente-atb/. Baza: compania singură pe toate rândurile (ATB raportează numai individual, IFRS, în lei; tipul I în rezultate-la-zi.csv, ca la COTE). Statul are majoritatea: Ministerul Sănătății, 53,02%. Ultimul raport: trimestrul III 2026 (26.11.2026, neauditat). Hotărârea autorului (4.12.2026): bugetul pe 2026 e cel rectificat de AGOA din 29.10.2026 (profitul net 11 mii lei), la rândurile 8–9 și la P/E FWD; cel inițial (61,3 mil.) rămâne în bugete-emitenti.csv, pentru zilele de dinaintea rectificării.",
+ "nume_in_stiri": [
+  "antibiotice",
+  "atb"
+ ],
+ "vecini": [
+  "RPH"
+ ],
+ "baza": {
+  "1": "compania singură (ATB n-are situații consolidate)",
+  "2": "compania singură (ATB n-are situații consolidate)",
+  "3": "compania singură (ATB n-are situații consolidate)",
+  "4": "compania singură (ATB n-are situații consolidate)",
+  "13": "compania singură (ATB n-are situații consolidate)",
+  "14": "compania singură (ATB n-are situații consolidate)",
+  "15": "compania singură (ATB n-are situații consolidate)",
+  "16": "compania singură (ATB n-are situații consolidate)",
+  "18": "compania singură (ATB n-are situații consolidate)",
+  "19": "compania singură (ATB n-are situații consolidate)",
+  "20": "compania singură (ATB n-are situații consolidate)",
+  "21": "compania singură (ATB n-are situații consolidate)",
+  "22": "compania singură (ATB n-are situații consolidate)",
+  "24": "compania singură (ATB n-are situații consolidate)",
+  "28": "compania singură (ATB n-are situații consolidate)",
+  "29": "compania singură (ATB n-are situații consolidate)"
+ },
+ "perioade": {
+  "despre": "compania singură (ATB raportează numai individual, fără filiale consolidate), situațiile IFRS (OMFP 2844/2016), lei; veniturile = „Venituri din contractele cu clienții (cifra de afaceri)”, fără alte venituri din exploatare și fără veniturile financiare; profitul din exploatare = rândul firmei, înaintea rezultatului financiar. Situațiile din rapoartele 2024–2026 sunt scanate: citite cu OCR și verificate pe sume și pe comparativele raportului următor (un document de lucru privat, „Ce nu acoperă”). Comparativele, din raportul cel mai nou care arată perioada. 2021 e pe formatul vechi al contului de profit (cheltuielile pe natură; „vânzările”), deci nu se compară rând cu rând cu anii noi; 2022, retratat în raportul anual 2023 (profitul inițial 38.513.427; rândul 7)",
+  "2021-12-31": {
+   "luni": 12,
+   "profit": 29939404,
+   "venit": 366209065,
+   "exploatare": 34034628
+  },
+  "2022-12-31": {
+   "luni": 12,
+   "profit": 51472037,
+   "venit": 483724186,
+   "exploatare": 69910877
+  },
+  "2023-12-31": {
+   "luni": 12,
+   "profit": 81088596,
+   "venit": 600780825,
+   "exploatare": 96533232
+  },
+  "2024-03-31": {
+   "luni": 3,
+   "profit": 37314718,
+   "venit": 182846610,
+   "exploatare": 39810512
+  },
+  "2024-06-30": {
+   "luni": 6,
+   "profit": 74194030,
+   "venit": 350850074,
+   "exploatare": 79584035
+  },
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 87936528,
+   "venit": 506052026,
+   "exploatare": 96146130
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 102202828,
+   "venit": 675010971,
+   "exploatare": 107388318
+  },
+  "2025-03-31": {
+   "luni": 3,
+   "profit": 32642247,
+   "venit": 161117259,
+   "exploatare": 36292220
+  },
+  "2025-06-30": {
+   "luni": 6,
+   "profit": 59123795,
+   "venit": 333740008,
+   "exploatare": 75142735
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 42637222,
+   "venit": 468355688,
+   "exploatare": 60751720
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 51769472,
+   "venit": 645275929,
+   "exploatare": 71033281
+  },
+  "2026-03-31": {
+   "luni": 3,
+   "profit": 12563513,
+   "venit": 136533313,
+   "exploatare": 13754127
+  },
+  "2026-06-30": {
+   "luni": 6,
+   "profit": 15486690,
+   "venit": 299128061,
+   "exploatare": 30797001
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 246298,
+   "venit": 444239131,
+   "exploatare": 17967357
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 904834020,
+  "active": 1493342903,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile financiare individuale interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 44, „Total active”, coloana 30 septembrie 2026; capitalurile proprii, 904.834.020 (p. 44)"
+ },
+ "sursa_perioade": "compania: raportul pe trimestrul III 2026, situațiile financiare individuale interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 43 (9 luni 2026 și 2025) și p. 44 (capitalurile); raportul pe semestrul I 2026 (bvb.ro, 17.08.2026), p. 19 și 41; raportul pe trimestrul I 2026 (bvb.ro, 27.05.2026), p. 17–18 și 38; rapoartele pe trimestrul I, semestrul I și trimestrul III 2025 (comparativele pe 2024: p. 28, 28, 33); raportul anual 2025, situațiile financiare individuale IFRS, auditate de Deloitte (bvb.ro, 26.03.2026), p. 310 (2025 și 2024); raportul anual 2024, p. 345 (2023); raportul anual 2023, p. 55 (2022 retratat); raportul anual 2021, p. 38 (2021)",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, compania singură (ATB n-are situații consolidate), cu aceleași definiții ca în `perioade`; amortizarea = amortizarea și deprecierea netă a imobilizărilor corporale, necorporale și a drepturilor de folosință; EBITDA = profitul din exploatare + amortizarea (pe 12 luni la 30.09.2026, 85.142.311, aceeași cifră ca a firmei, T3 2026, p. 28). Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Fiecare perioadă, din raportul cel mai nou care o arată; paginile scanate, citite cu OCR și verificate pe sume.",
+  "baza": "compania singură",
+  "cumulate": {
+   "2024-03-31": {
+    "luni": 3,
+    "venit": 182846610,
+    "exploatare": 39810512,
+    "amortizare": 10530481,
+    "profit": 37314718,
+    "sursa": "raportul pe trimestrul I 2025 (bvb.ro, 14.05.2025), p. 28, coloana trei luni 2024 (pagină scanată, citită cu OCR; verificată pe sume), lei",
+    "pdf": "https://bvb.ro/infocont/infocont25/ATB_20250514074626_Raport-Trim-I-2025.pdf"
+   },
+   "2024-06-30": {
+    "luni": 6,
+    "venit": 350850074,
+    "exploatare": 79584035,
+    "amortizare": 21588234,
+    "profit": 74194030,
+    "sursa": "raportul pe semestrul I 2025 (bvb.ro, 14.08.2025), p. 28, coloana șase luni 2024 (OCR, verificată pe sume), lei",
+    "pdf": "https://bvb.ro/infocont/infocont25/ATB_20250814074933_Raportare-SEM-I-2025.pdf"
+   },
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 506052026,
+    "exploatare": 96146130,
+    "amortizare": 33044582,
+    "profit": 87936528,
+    "sursa": "raportul pe trimestrul III 2025 (bvb.ro, 13.11.2025), p. 33, coloana nouă luni 2024 (OCR, verificată pe sume), lei",
+    "pdf": "https://bvb.ro/infocont/infocont25/ATB_20251113173553_Raport-Trim-III-2025.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 675010971,
+    "exploatare": 107388318,
+    "amortizare": 45057786,
+    "profit": 102202828,
+    "sursa": "raportul anual 2025, situațiile financiare individuale IFRS, auditate de Deloitte (bvb.ro, 26.03.2026), p. 310, coloana 2024, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/ATB_20260326152807_Raport-anual-2025-RO.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 161117259,
+    "exploatare": 36292220,
+    "amortizare": 12822436,
+    "profit": 32642247,
+    "sursa": "raportul pe trimestrul I 2026 (bvb.ro, 27.05.2026), p. 38 și tabelul conducerii, p. 17–18, coloana trei luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/ATB_20260527155323_Raport-Trim-I-2026.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 333740008,
+    "exploatare": 75142735,
+    "amortizare": 25971977,
+    "profit": 59123795,
+    "sursa": "raportul pe semestrul I 2026 (bvb.ro, 17.08.2026), p. 41 și tabelul conducerii, p. 19, coloana șase luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/ATB_20260817080525_RAPORT-SEM-I-2026.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 468355688,
+    "exploatare": 60751720,
+    "amortizare": 39365429,
+    "profit": 42637222,
+    "sursa": "raportul pe trimestrul III 2026, situațiile financiare individuale interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 43, coloana nouă luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/ATB_20261126073929_RAPORT-TRIM-III-2026.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 645275929,
+    "exploatare": 71033281,
+    "amortizare": 52999351,
+    "profit": 51769472,
+    "sursa": "raportul anual 2025, situațiile financiare individuale IFRS, auditate de Deloitte (bvb.ro, 26.03.2026), p. 310, coloana 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/ATB_20260326152807_Raport-anual-2025-RO.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 136533313,
+    "exploatare": 13754127,
+    "amortizare": 14324467,
+    "profit": 12563513,
+    "sursa": "raportul pe trimestrul I 2026 (bvb.ro, 27.05.2026), tabelul conducerii, p. 17–18, coloana trei luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/ATB_20260527155323_Raport-Trim-I-2026.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 299128061,
+    "exploatare": 30797001,
+    "amortizare": 28683440,
+    "profit": 15486690,
+    "sursa": "raportul pe semestrul I 2026 (bvb.ro, 17.08.2026), tabelul conducerii, p. 19 (text nativ; pagina scanată a situației a pierdut valori la OCR), coloana șase luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/ATB_20260817080525_RAPORT-SEM-I-2026.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 444239131,
+    "exploatare": 17967357,
+    "amortizare": 43259471,
+    "profit": 246298,
+    "sursa": "raportul pe trimestrul III 2026, situațiile financiare individuale interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 43 (și tabelul conducerii, p. 20–21), coloana nouă luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/ATB_20261126073929_RAPORT-TRIM-III-2026.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 671338040,
+  "sursa": "buletinul lunar BVB (numar-actiuni.json); raportul pe trimestrul III 2026, situațiile financiare individuale interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 5: 671.338.040 acțiuni de 0,10 lei, capitalul social 67.133.804 lei. Fără emisiuni noi în ultimii ani și fără acțiuni proprii văzute"
+ },
+ "istoric": {
+  "despre": "profitul și capitalurile pe ani, mil. lei, compania singură, din rapoartele anuale: 2016 și 2017, raportul anual 2017, p. 37, 68 și 70; 2018, raportul anual 2018, p. 28–29 și 58; 2019, raportul anual 2020, p. 48, și raportul anual 2019, p. 28; 2020, raportul anual 2020, p. 26 și 48; 2021, raportul anual 2021, p. 21 și 38; 2022 retratat, raportul anual 2023, p. 55 și 59 (inițial: profitul 38,51, capitalurile 641,43; medianele ies aceleași); 2023, raportul anual 2024, p. 345; 2024–2025, raportul anual 2025, p. 310. Profitul și capitalurile pe 2016–2021 sunt și în fundamentale.json (formularele MF), la fel",
+  "ani": {
+   "2016": {
+    "profit": 30.370811,
+    "capitaluri": 409.066359
+   },
+   "2017": {
+    "profit": 33.558354,
+    "capitaluri": 416.87784
+   },
+   "2018": {
+    "profit": 34.303788,
+    "capitaluri": 472.727315
+   },
+   "2019": {
+    "profit": 30.823278,
+    "capitaluri": 496.842915
+   },
+   "2020": {
+    "profit": 26.388049,
+    "capitaluri": 577.272048
+   },
+   "2021": {
+    "profit": 29.939404,
+    "capitaluri": 604.9918
+   },
+   "2022": {
+    "profit": 51.472037,
+    "capitaluri": 740.983592
+   },
+   "2023": {
+    "profit": 81.088596,
+    "capitaluri": 846.96412
+   },
+   "2024": {
+    "profit": 102.202828,
+    "capitaluri": 894.308823
+   },
+   "2025": {
+    "profit": 51.769472,
+    "capitaluri": 932.073712
+   }
+  }
+ },
+ "randuri": {
+  "1": {
+   "sursa": "aceleași situații ca în `perioade`; 12 luni la 30.09.2026 = 2025 + 9 luni 2026 − 9 luni 2025; la 30.09.2025 = 2024 + 9 luni 2025 − 9 luni 2024. Pe 9 luni față de 9 luni: −99,4%. Cauzele, după firmă (T3 2026, p. 3–4): piața a scăzut cu 7,2% (bugetul presupunea −0,9%), taxa clawback 28,7 mil., reducerile comerciale 128,9 mil. (față de 99,1), vânzările în țară −11%"
+  },
+  "2": {
+   "sursa": "rândul „Venituri din contractele cu clienții”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": -113.51,
+   "inainte_de_impozit": 13.58,
+   "ce": "pe 12 luni la 30.09.2026: profitul înainte de impozit 13,58 minus banii din exploatare înainte de impozit 127,09 (fluxurile pe 9 luni 2026 + 2025 − 9 luni 2025, cu impozitul plătit adunat) = −113,51: banii depășesc profitul. Pe 2025, la fel: 60,15 față de 79,08 (72,44 + 6,64 impozitul plătit)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare individuale interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 43 și 47; raportul anual 2025, situațiile financiare individuale IFRS, auditate de Deloitte (bvb.ro, 26.03.2026), p. 315",
+   "zi": "30.09.2026"
+  },
+  "4": {
+   "valori": [
+    1.6,
+    2.25,
+    1.51,
+    0.93,
+    1.4
+   ],
+   "ani": "2021–2025: (44,44 + 3,54 dobânzile, pe formatul vechi, unde dobânzile stau la exploatare; 1,48 fără ele) / 29,94; 115,66 / 51,47; 122,46 / 81,09; 95,15 / 102,20; 72,44 / 51,77",
+   "sursa": "numerarul net din exploatare la profitul net, compania: raportul anual 2021, p. 41; raportul anual 2023, p. 60; raportul anual 2024, p. 350; raportul anual 2025, situațiile financiare individuale IFRS, auditate de Deloitte (bvb.ro, 26.03.2026), p. 315; 4 din 5 peste 1",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "Deloitte Audit (2023–2025), opinii fără rezerve, dar raportul anual 2023 are un paragraf de evidențiere pe retratarea lui 2022 (nota 23): profitul 38,51 → 51,47 mil., capitalurile 641,43 → 740,98 mil. (reevaluarea terenurilor și clădirilor, amortizarea unei imobilizări necorporale, deprecierea creanțelor după IFRS 9, impozitul amânat); bilanțul la 31.12.2025 retratat în raportul pe semestrul I 2026 (provizionul pentru stocuri, −3,47 mil.; profitul pe 2025 neschimbat)",
+   "bine": false,
+   "sursa": "raportul anual 2023, p. 50, 55, 59 și 107; raportul pe semestrul I 2026, p. 60; raportul pe trimestrul III 2026, situațiile financiare individuale interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 45; raportul anual 2025, situațiile financiare individuale IFRS, auditate de Deloitte (bvb.ro, 26.03.2026), p. 304 (opinia)",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": 4872000,
+   "buget_anterior": 115128000,
+   "sursa": "compania, bugetele aprobate de AGOA, pe profitul brut (profitul net bugetat pe 2025 nu s-a găsit: documentul BVC 2025 nu e pe bvb.ro și nici în paginile AGA de pe antibiotice.ro): 4.872 mii lei pe 2026, bugetul rectificat (ATB-BVC-2026-rectificat.pdf, antibiotice.ro, aprobat de AGOA din 29.10.2026, p. 1; profitul net 11 mii), față de 115.128 mii pe 2025 (BVC 2026 inițial, ATB-BVC-2026-initial.pdf, p. 7, coloana bugetului pe 2025). Hotărârea autorului (4.12.2026): bugetul rectificat. Pe cel inițial (AGOA din 25.05.2026: profitul brut 68.987, net 61.287 mii), −40,1%: tot −2",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "9": {
+   "realizat_pe_bugetat": [
+    1.067,
+    1.2265,
+    1.9308,
+    0.5224
+   ],
+   "realizat_anterior": 60146564,
+   "ani": "2021–2025",
+   "sursa": "compania, profitul realizat / bugetat: 2021, 29.939 / 28.060 mii (raportul anual 2021, p. 18); 2022, 38.513 (inițial) / 31.400 (raportul anual 2022, p. 17–18); 2023, 81.089 / 41.998 (rezultatele preliminare 2023, p. 1); 2025, pe brut, 60.147 / 115.128 (BVC 2026 inițial, p. 3 și 7; raportul anual 2025, p. 310). Bugetul pe 2024 nu s-a găsit (aprobat pe 29.02.2024; numai veniturile totale, 725.177 mii, în BVC 2026 inițial, p. 9): 4 ani, nu 5. Fiindcă rândul 8 e pe brut, realizatul de comparat e tot brut: profitul înainte de impozit pe 2025, 60.146.564 (raportul anual 2025, p. 310). Pe net, bugetul rectificat × 0,52 ≈ 0 față de 51,77 mil.: tot −3",
+   "zi": "2021–2025"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "prețurile medicamentelor compensate sunt plafonate (Ministerul Sănătății, prețul de referință) și taxa clawback se plătește trimestrial, dar nicio autoritate nu aprobă venitul firmei: regula nu se aplică; taxa și prețurile, la macro pe firmă"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026"
+  },
+  "14": {
+   "baza": "compania singură",
+   "sursa": "istoricul din fișierul firmei (2016–2025, compania; 2022 retratat)"
+  },
+  "15": {
+   "baza": "compania singură",
+   "sursa": "istoricul din fișierul firmei (2016–2025, compania; 2022 retratat)"
+  },
+  "16": {
+   "datorii_nete": 337.93,
+   "minoritari": 0,
+   "ebitda_12": 85.14,
+   "sursa": "datoriile nete la 30.09.2026 = creditele bancare (184,74 pe termen lung + 154,23 curente = 338,96) − numerarul (1,03) = 337,93; fără leasing (necitit separat), fără creditul furnizor și fără factoringul propus pentru AGOA din 17.12.2026. EBITDA pe 12 luni = profitul din exploatare 28,25 (17,97 + 71,03 − 60,75) + amortizarea 56,89 (43,26 + 53,00 − 39,37) = 85,14, aceeași cifră ca a firmei (T3 2026, p. 28). raportul pe trimestrul III 2026, situațiile financiare individuale interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 43–44; raportul anual 2025, situațiile financiare individuale IFRS, auditate de Deloitte (bvb.ro, 26.03.2026), p. 310"
+  },
+  "17": {
+   "sursa": "vecinii: producătorii de medicamente de la BVB: Ropharma (RPH), singurul cu P/E în aplicație; Biofarm (BIO) și Zentiva (SCD) nu sunt în indicatori_bvb, iar Med Life (M) e servicii medicale, cu P/E lipsă. Alegerea agentului, de validat; ATB, cu P/E 125, iese −1 față de orice vecin cu P/E obișnuit. P/E-ul lor, din aceeași sursă ca prima pagină"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16; firma însăși dă datoria bancară / EBITDA 3,98, peste pragul de 3,5 din contractul BEI, și cere o derogare (T3 2026, p. 65)",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 5.14,
+   "ce": "pe 12 luni la 30.09.2026: 28,25 profitul din exploatare / 5,50 dobânzi plătite (4,47 + 4,41 − 3,37)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare individuale interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 47; raportul anual 2025, situațiile financiare individuale IFRS, auditate de Deloitte (bvb.ro, 26.03.2026), p. 315",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 0.65,
+   "ce": "30.09.2026: 588,51 datorii / 904,83 capitaluri",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare individuale interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 44",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 1.62,
+   "ce": "30.09.2026: 519,61 active curente / 320,89 datorii curente; din active, 338,4 mil. creanțe (încasate în ~193 de zile) și numai 1,0 mil. numerar",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare individuale interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 44",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": 3.04,
+   "ce": "30.09.2026: 6,56 × 0,1331 + 3,26 × 0,1300 + 6,72 × 0,0189 + 1,05 × 1,5375 (capitalul de lucru 198,73, rezultatul reportat 194,09 și profitul din exploatare pe 12 luni 28,25, la activele totale 1.493,34; capitalurile la datoriile totale)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare individuale interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 44; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "fără rating de credit al firmei (căutat pe tot textul raportului anual 2025: numai ratingul de risc ESG Sustainalytics, 17,7)",
+   "bine": null,
+   "sursa": "raportul anual 2025, situațiile financiare individuale IFRS, auditate de Deloitte (bvb.ro, 26.03.2026), tot textul",
+   "zi": "4.12.2026"
+  },
+  "24": {
+   "valoare": 57.7,
+   "cifra": "57,7% din creditele bancare în euro la 30.09.2026 (195,54 din 338,96 mil.: creditul de investiții BT din 18.03.2026, 68,65; BEI din 26.06.2024, 58,27; BEI din 17.01.2025, 68,62), 63,3% cu creditul de investiții Unicredit din 2018 (18,97, moneda nescrisă); fără acoperire găsită; pierderea din reevaluarea creditelor de investiții pe 9 luni 2026, −6,89 mil. Exportul (208,6 mil. pe 9 luni) acoperă o parte: regula nu face deosebirea",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare individuale interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 25 și 65 (nota 17); raportul anual 2025, situațiile financiare individuale IFRS, auditate de Deloitte (bvb.ro, 26.03.2026), p. 26",
+   "zi": "30.09.2026"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "numerar_liber": {
+    "2023": 24.42,
+    "2024": -21.01,
+    "2025": -70.17
+   },
+   "dividende_platite": 69.55,
+   "sursa": "compania: numerarul net din exploatare − plățile pentru imobilizări corporale și necorporale: 2023, 122.459.453 − 83.025.003 − 15.012.163 (raportul anual 2023, p. 60); 2024, 95.147.343 − 98.774.675 − 17.385.901 (raportul anual 2024, p. 350, OCR); 2025, 72.439.050 − 131.357.628 − 11.253.063 (raportul anual 2025, situațiile financiare individuale IFRS, auditate de Deloitte (bvb.ro, 26.03.2026), p. 315). Cu subvențiile pentru investiții încasate pe 2025 (5,32 mil.) scăzute din investiții, 2025 iese −64,85 și cei 3 ani −61,44: același punct. Nicio sumă pusă în filiale. Dividendele plătite: 5.433.706 + 48.168.486 + 15.948.819 = 69.551.011 (aceleași fluxuri). Pe 9 luni 2026, numerarul liber −114,6 mil., finanțat cu credite (T3 2026, p. 47)",
+   "zi": "2025"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile la 30.09.2026"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1, veniturile ca la rândul 2; marja scade din taxa clawback, reducerile comerciale și piața în scădere (T3 2026, p. 3–4)"
+  },
+  "30": {
+   "cifra": "Statul român, prin Ministerul Sănătății (53,02%): pe 2025, adunarea a respins propunerea firmei (50% din profit, 13,34 mil.) și a aprobat 90% (0,035778913 lei pe acțiune, 24,02 mil.; AGOA din 30.09.2026), după Memorandumul Guvernului din 16.04.2026, cu numerarul liber negativ și bugetul pe 2026 rectificat la aproape zero; dividendele pe 2023 și 2024 (48,2 și 15,9 mil. plătite în 2024 și 2025), tot cu numerarul liber negativ",
+   "numerar_liber": {
+    "2024": -21.01,
+    "2025": -70.17
+   },
+   "sursa": "numerarul liber, ca la rândul 26; acționarii, raportul pe trimestrul III 2026, situațiile financiare individuale interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 5; dividendul pe 2025, hotărârile AGOA din 30.09.2026 și materialul punctului 4 (bvb.ro, antibiotice.ro)",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 17.75,
+   "cifra": "17,75% (persoanele fizice, 30.09.2026)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare individuale interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 5",
+   "zi": "30.09.2026"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "10": "fără rating, deci fără prognoza unei agenții; analiștii, necitiți",
+  "12": "cel mai mare proiect, „Capacitate de producție, ambalare și depozitare produse sterile, soluții și topice” (200,1 mil. lei, din care 85 mil. ajutor de stat, planificat pe 2024–2028; raportul anual 2023, p. 32–33), e încă în lucru, fără termen depășit: nu se poate spune dacă s-a încheiat la termen și în buget. Separat, STEP INOVA a+ (374,5 mil. lei, 48 de luni, contractul din noiembrie 2025)"
+ }
+}

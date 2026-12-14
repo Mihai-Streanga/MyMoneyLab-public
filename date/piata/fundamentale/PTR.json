@@ -1,0 +1,387 @@
+{
+ "simbol": "PTR",
+ "despre": "Cifrele scorului fundamental pe PTR (Rompetrol Well Services SA, Ploiești: servicii la sondele de țiței și gaze — cimentări, acidizări și fisurări, tratări cu azot, testarea și tubarea sondelor, închirieri de scule), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. Ultima fișă din BET-NG (planul fișelor pe firme, ordinea autorului), scrisă pe 22.11.2026; cifrele, cu paginile, în un document de lucru privat Paginile sunt ale fișierelor PDF. Rompetrol Well Services face parte din grupul KMG International (73,01%), care întocmește situațiile consolidate; firma n-are filiale, numai participații mici (Rompetrol Logistics 6,98%, Rompetrol Rafinare 0,05%; raportul pe semestrul I 2026, p. 13 și 32): situațiile sunt ale companiei singure, peste tot. OMV Petrom e peste 70% din vânzări (raportul anual 2025, p. 8).",
+ "nume_in_stiri": [
+  "rompetrol well services"
+ ],
+ "vecini": [
+  "SNP",
+  "SNG"
+ ],
+ "baza": {
+  "1": "compania singură (Rompetrol Well Services n-are filiale)",
+  "2": "compania singură (Rompetrol Well Services n-are filiale)",
+  "3": "compania singură (Rompetrol Well Services n-are filiale)",
+  "4": "compania singură (Rompetrol Well Services n-are filiale)",
+  "13": "compania singură (Rompetrol Well Services n-are filiale)",
+  "14": "compania singură (Rompetrol Well Services n-are filiale)",
+  "15": "compania singură (Rompetrol Well Services n-are filiale)",
+  "16": "compania singură (Rompetrol Well Services n-are filiale)",
+  "18": "compania singură (Rompetrol Well Services n-are filiale)",
+  "19": "compania singură (Rompetrol Well Services n-are filiale)",
+  "20": "compania singură (Rompetrol Well Services n-are filiale)",
+  "21": "compania singură (Rompetrol Well Services n-are filiale)",
+  "22": "compania singură (Rompetrol Well Services n-are filiale)",
+  "24": "compania singură (Rompetrol Well Services n-are filiale)",
+  "28": "compania singură (Rompetrol Well Services n-are filiale)",
+  "29": "compania singură (Rompetrol Well Services n-are filiale)"
+ },
+ "perioade": {
+  "despre": "compania singură (fără filiale), situațiile IFRS (OMFP 2844/2016), în lei; veniturile = „Cifra de afaceri netă” (serviciile prestate și chiriile, 0,6%); profitul din exploatare = „Rezultatul din exploatare”",
+  "2024-06-30": {
+   "luni": 6,
+   "profit": 4126252,
+   "venit": 36535090,
+   "exploatare": 3002988
+  },
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 5280453,
+   "venit": 54600440,
+   "exploatare": 3602869
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 10237307,
+   "venit": 74674449,
+   "exploatare": 8608565
+  },
+  "2025-06-30": {
+   "luni": 6,
+   "profit": 1694985,
+   "venit": 32346816,
+   "exploatare": 503026
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 1161563,
+   "venit": 46883191,
+   "exploatare": -877567
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 3862301,
+   "venit": 63297288,
+   "exploatare": 1777022
+  },
+  "2026-06-30": {
+   "luni": 6,
+   "profit": 10947779,
+   "venit": 37009227,
+   "exploatare": 4441707
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 13111739,
+   "venit": 56232890,
+   "exploatare": 6512470
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 100968538,
+  "active": 120707690,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile interimare individuale IFRS, neauditate (bvb.ro, 27.11.2026), p. 4, „Total active”, coloana 30 septembrie 2026"
+ },
+ "sursa_perioade": "raportul pe trimestrul III 2026, situațiile interimare individuale IFRS, neauditate (bvb.ro, 27.11.2026), p. 3 (9 luni 2026 și 2025) și p. 4 (capitalurile); raportul pe trimestrul III 2025 (bvb.ro, 27.11.2025), p. 3 (9 luni 2024); raportul pe semestrul I 2026, situațiile interimare individuale IFRS, neauditate (bvb.ro, 14.08.2026), p. 9 (semestrul I 2026 și 2025) și p. 10 (capitalurile); raportul pe semestrul I 2025 (bvb.ro, 14.08.2025), p. 8 (semestrul I 2024); raportul anual 2025, situațiile financiare individuale IFRS (bvb.ro, 27.03.2026), p. 79 (2025 și 2024)",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”, 22.11.2026): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, compania singură (Rompetrol Well Services, fără filiale; situațiile IFRS, OMFP 2844/2016). Veniturile = „Cifra de afaceri netă” (serviciile prestate și chiriile), ca în `perioade`; amortizarea = rândul „Amortizare” (fără ajustările pentru deprecierea imobilizărilor: +508.671 lei pe 2024); rezultatul din exploatare = „Rezultatul din exploatare”; profitul = „Rezultatul exercițiului financiar”; EBITDA = rezultatul din exploatare + amortizarea. Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Fiecare perioadă, din raportul cel mai nou care o are (anul trecut, din coloana de comparație); nicio retratare între rapoarte. Paginile sunt ale fișierelor PDF.",
+  "baza": "compania singură",
+  "pe_pagina": "Raportul pe trimestrul III 2026, pe bvb.ro din 27.11.2026. Profitul pe 9 luni 2026 cuprinde 6,01 mil. dividende de la Rompetrol Logistics, încasate pe 31.10.2025 și trecute la venituri abia în 2026, după aprobarea asociaților (p. 23 și 35): sunt la veniturile financiare, deci nu și în rezultatul din exploatare.",
+  "cumulate": {
+   "2024-06-30": {
+    "luni": 6,
+    "venit": 36535090,
+    "exploatare": 3002988,
+    "amortizare": 2406372,
+    "profit": 4126252,
+    "sursa": "raportul pe semestrul I 2025, situațiile interimare individuale (bvb.ro, 14.08.2025), p. 8, coloana semestrul I 2024",
+    "pdf": "https://bvb.ro/infocont/infocont25/PTR_20250814094158_Raport-semestrul-I-2025-docx.pdf"
+   },
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 54600440,
+    "exploatare": 3602869,
+    "amortizare": 3622779,
+    "profit": 5280453,
+    "sursa": "raportul pe trimestrul III 2025, situațiile interimare individuale (bvb.ro, 27.11.2025), p. 3, coloana 9 luni 2024",
+    "pdf": "https://bvb.ro/infocont/infocont25/PTR_20251127075553_Raport-trim-3-2025.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 74674449,
+    "exploatare": 8608565,
+    "amortizare": 4806037,
+    "profit": 10237307,
+    "sursa": "raportul anual 2025, situațiile financiare individuale (bvb.ro, 27.03.2026), p. 79, coloana 2024",
+    "pdf": "https://bvb.ro/infocont/infocont26/PTR_20260327160552_RWS-Raport-anual-2025.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 14698514,
+    "exploatare": -429690,
+    "amortizare": 1217584,
+    "profit": 187622,
+    "sursa": "raportul pe trimestrul I 2026, situațiile interimare individuale (bvb.ro, 29.05.2026), p. 3, coloana trimestrul I 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/PTR_20260529060056_Raport-trim-1-2026.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 32346816,
+    "exploatare": 503026,
+    "amortizare": 2515152,
+    "profit": 1694985,
+    "sursa": "raportul pe semestrul I 2026, situațiile interimare individuale (bvb.ro, 14.08.2026), p. 9, coloana semestrul I 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/PTR_20260814110254_Raport-semestrul-I-2026.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 46883191,
+    "exploatare": -877567,
+    "amortizare": 3871478,
+    "profit": 1161563,
+    "sursa": "raportul pe trimestrul III 2025, situațiile interimare individuale (bvb.ro, 27.11.2025), p. 3, coloana 9 luni 2025",
+    "pdf": "https://bvb.ro/infocont/infocont25/PTR_20251127075553_Raport-trim-3-2025.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 63297288,
+    "exploatare": 1777022,
+    "amortizare": 5225998,
+    "profit": 3862301,
+    "sursa": "raportul anual 2025, situațiile financiare individuale (bvb.ro, 27.03.2026), p. 79, coloana 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/PTR_20260327160552_RWS-Raport-anual-2025.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 15191372,
+    "exploatare": 474269,
+    "amortizare": 1116600,
+    "profit": 1124473,
+    "sursa": "raportul pe trimestrul I 2026, situațiile interimare individuale (bvb.ro, 29.05.2026), p. 3, coloana trimestrul I 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/PTR_20260529060056_Raport-trim-1-2026.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 37009227,
+    "exploatare": 4441707,
+    "amortizare": 2229251,
+    "profit": 10947779,
+    "sursa": "raportul pe semestrul I 2026, situațiile interimare individuale (bvb.ro, 14.08.2026), p. 9, coloana semestrul I 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/PTR_20260814110254_Raport-semestrul-I-2026.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 56232890,
+    "exploatare": 6512470,
+    "amortizare": 3424728,
+    "profit": 13111739,
+    "sursa": "raportul pe trimestrul III 2026, situațiile interimare individuale IFRS, neauditate (bvb.ro, 27.11.2026), p. 3, coloana 9 luni 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/PTR_20261127130555_Raport-trimestrul-3-2026.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 278190900,
+  "sursa": "raportul pe semestrul I 2026, situațiile interimare individuale IFRS, neauditate (bvb.ro, 14.08.2026), p. 29 (278.190.900, numărul mediu ponderat) și p. 38 (capitalul social, neschimbat din 2008)"
+ },
+ "istoric": {
+  "despre": "profitul și capitalurile pe ani, mil. lei, compania singură (formularele MF de pe bvb.ro, fundamentale.json, adăugate cu `fundamentale_mf --adauga PTR` pe 22.11.2026: 10 formulare, 2016–2025, 31 de cifre egale an cu an); aceleași cifre ca în raportul anual 2025 (3,86 profitul, 105,31 capitalurile, p. 79–80). Capitalurile pe 2023 sunt cele raportate atunci (101,40); în situațiile pe 2024 au fost retratate la 107,58 (rândul 7)",
+  "ani": {
+   "2016": {
+    "profit": -5.8206,
+    "capitaluri": 120.3116
+   },
+   "2017": {
+    "profit": 2.4424,
+    "capitaluri": 122.4017
+   },
+   "2018": {
+    "profit": 16.8866,
+    "capitaluri": 138.2502
+   },
+   "2019": {
+    "profit": 12.1701,
+    "capitaluri": 148.7036
+   },
+   "2020": {
+    "profit": 4.363,
+    "capitaluri": 137.9367
+   },
+   "2021": {
+    "profit": 1.6296,
+    "capitaluri": 138.8195
+   },
+   "2022": {
+    "profit": 2.4495,
+    "capitaluri": 93.2993
+   },
+   "2023": {
+    "profit": 11.7679,
+    "capitaluri": 101.4046
+   },
+   "2024": {
+    "profit": 10.2373,
+    "capitaluri": 109.0929
+   },
+   "2025": {
+    "profit": 3.8623,
+    "capitaluri": 105.3124
+   }
+  }
+ },
+ "randuri": {
+  "2": {
+   "sursa": "„Cifra de afaceri netă”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": 0,
+   "inainte_de_impozit": 4.7649,
+   "ce": "profitul înainte de impozit minus banii din exploatare înainte de dobânzi, 2025: 4,76 − 5,98 (5,66 + 0,32 dobânda plătită pe leasing) = −1,22, deci zero; dobânzile încasate din cash pooling (3,61) stau la investiții, iar adunate ar mări doar diferența",
+   "sursa": "raportul anual 2025, situațiile financiare individuale IFRS (bvb.ro, 27.03.2026), p. 79 și 82",
+   "zi": "2025"
+  },
+  "4": {
+   "valori": [
+    2.41,
+    15.22,
+    0.65,
+    0.95,
+    1.47
+   ],
+   "ani": "2021–2025: 3,93 / 1,63; 37,28 / 2,45 (încasarea creanțelor); 7,64 / 11,77; 9,77 / 10,24; 5,66 / 3,86",
+   "sursa": "numerarul net din exploatare, fiecare an din cel mai nou raport anual care îl arată: 2021, raportul anual 2022 (bvb.ro, 27.04.2023), p. 59; 2022, raportul anual 2023 (bvb.ro, 25.04.2024), p. 58; 2023, raportul anual 2024 (bvb.ro, 29.04.2025), p. 50; 2024–2025, raportul anual 2025, situațiile financiare individuale IFRS (bvb.ro, 27.03.2026), p. 82; profitul, formularele MF (istoricul de mai sus)",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "opinie fără rezerve pe 2025 (PricewaterhouseCoopers Audit, auditor din 2025), 2024 și 2023 (Ernst & Young Assurance Services); dar situațiile pe 2024 au retratat 2023: capitalurile la 31.12.2023 +6,18 mil. (101,40 → 107,58) și la 01.01.2023 +5,21 mil., din evaluarea participației la Rompetrol Logistics; profitul și fluxurile de numerar, neatinse",
+   "bine": false,
+   "sursa": "raportul auditorului pe 2025 (rompetrol.com, AGA 2026, fișierul 2510, scanat, citit pe captură), p. 1; raportul anual 2024 (bvb.ro, 29.04.2025), p. 101 (opinia) și p. 71 (nota 1.6, retratarea perioadelor anterioare); raportul anual 2023 (bvb.ro, 25.04.2024), p. 43",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": 8233000,
+   "buget_anterior": 15090000,
+   "sursa": "compania, bugetele aprobate de AGOA (profitul net, mii lei): 8.233 pe 2026 (Bugetul de venituri și cheltuieli 2026, rompetrol.com, relația cu investitorii RWS, AGA 2026, fișierul 2515, p. 3) și 15.090 pe 2025 (BVC 2025, AGA 2025, fișierul 2336, p. 3)",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "9": {
+   "realizat_pe_bugetat": [
+    0.3873,
+    0.5901,
+    1.3329,
+    0.8542,
+    0.2559
+   ],
+   "realizat_anterior": 3862301,
+   "ani": "2021–2025",
+   "sursa": "compania, profitul net realizat (formularele MF) / bugetat (BVC aprobat de AGOA, rompetrol.com, relația cu investitorii RWS, AGA, ediții anterioare): 2021, 1.630 / 4.208 (fișierul 1682, arhivă, „2. PL Rom.pdf”, scanat, citit pe captură: „Rezultat net” 4.208.000 lei); 2022, 2.450 / 4.151 (fișierul 1864, arhivă, BVC 2022, p. 3); 2023, 11.768 / 8.829 (fișierul 1993, p. 3); 2024, 10.237 / 11.985 (fișierul 2167, p. 3); 2025, 3.862 / 15.090 (fișierul 2336, p. 3)",
+   "zi": "2021–2025"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "PTR n-are venit aprobat de autoritate: vinde servicii la sondă pe contracte negociate cu operatorii (OMV Petrom, peste 70% din vânzări, raportul anual 2025, p. 8), cu tarifele „ajustate la condițiile actuale” ale pieței (BVC 2026, p. 2)"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe semestrul I 2026"
+  },
+  "14": {
+   "baza": "compania singură (formularele MF)",
+   "sursa": "istoricul din fișierul firmei (2016–2025, compania)"
+  },
+  "15": {
+   "baza": "compania singură (formularele MF)",
+   "sursa": "istoricul din fișierul firmei (2016–2025, compania)"
+  },
+  "16": {
+   "datorii_nete": -32.47,
+   "minoritari": 0,
+   "ebitda_12": 13.95,
+   "sursa": "datoriile nete la 30.09.2026 = leasingul (0,63 pe termen lung + 2,14 curent) − numerarul (1,61) − banii din cash poolingul grupului (33,63, „disponibilități plasate în sistem de cash pooling”, solduri cu părți afiliate, ca la RRC) = −32,47: firma n-are credite. EBITDA pe 12 luni = profitul din exploatare 9,17 (1,78 + 0,88 + 6,51) + amortizarea 4,78 (5,23 − 3,87 + 3,42). Profitul din exploatare pe 2025 include 2,97 mil. din dividende neridicate și prescrise, trecute la venituri (fără bani; raportul anual 2025, p. 82); dividendele de 6,01 mil. de la Rompetrol Logistics, din 2026, sunt la veniturile financiare, în afara EBITDA (p. 22–23). raportul pe trimestrul III 2026, situațiile interimare individuale IFRS, neauditate (bvb.ro, 27.11.2026), p. 3–4; raportul pe trimestrul III 2025 (bvb.ro, 27.11.2025), p. 3; raportul anual 2025, situațiile financiare individuale IFRS (bvb.ro, 27.03.2026), p. 79"
+  },
+  "17": {
+   "sursa": "vecinii: extracția de țiței și gaze de la BVB, piața pe care lucrează PTR (SNP, OMV Petrom, peste 70% din vânzările PTR, raportul anual 2025, p. 8; SNG, gazele)"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 22.06,
+   "ce": "pe 12 luni la 30.06.2026: 5,72 profitul din exploatare / 0,26 dobânda plătită pe leasing (0,32 − 0,17 + 0,11); firma n-are credite, iar dobânzile încasate din cash pooling (3,6 pe an) întrec de 14 ori pe cele plătite",
+   "sursa": "raportul pe semestrul I 2026, situațiile interimare individuale IFRS, neauditate (bvb.ro, 14.08.2026), p. 9 și 12; raportul anual 2025, situațiile financiare individuale IFRS (bvb.ro, 27.03.2026), p. 79 și 82",
+   "zi": "30.06.2026"
+  },
+  "20": {
+   "valoare": 0.38,
+   "ce": "30.06.2026: 37,86 / 98,80; între datorii, 18,2 mil. dividende de plată (p. 2)",
+   "sursa": "raportul pe semestrul I 2026, situațiile interimare individuale IFRS, neauditate (bvb.ro, 14.08.2026), p. 2 și 10",
+   "zi": "30.06.2026"
+  },
+  "21": {
+   "valoare": 2.32,
+   "ce": "30.06.2026: 76,17 / 32,80 (în activele curente, 45,18 în cash poolingul grupului)",
+   "sursa": "raportul pe semestrul I 2026, situațiile interimare individuale IFRS, neauditate (bvb.ro, 14.08.2026), p. 10",
+   "zi": "30.06.2026"
+  },
+  "22": {
+   "valoare": 5.5,
+   "ce": "30.06.2026: 6,56 × 0,317 + 3,26 × 0,121 + 6,72 × 0,042 + 1,05 × 2,61 (capitalul de lucru 43,37; rezervele legale și profitul perioadei, 16,51, fără „alte rezerve”, 36,43, și „alte rezultate reportate”, 17,30, a căror compunere n-am citit-o: cu ele, scorul ar fi mai mare; profitul din exploatare pe 12 luni 5,72; la activele totale 136,66; capitalurile la datoriile totale, 98,80 / 37,86)",
+   "sursa": "raportul pe semestrul I 2026, situațiile interimare individuale IFRS, neauditate (bvb.ro, 14.08.2026), p. 10; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.06.2026"
+  },
+  "23": {
+   "cifra": "fără rating public (căutat pe tot textul raportului anual 2025: numai ratingurile băncilor și ale contrapartidelor, la riscul de credit)",
+   "bine": null,
+   "sursa": "raportul anual 2025, situațiile financiare individuale IFRS (bvb.ro, 27.03.2026), p. 118 și 130",
+   "zi": "22.11.2026"
+  },
+  "24": {
+   "valoare": 0,
+   "cifra": "0%: firma n-are credite (datoriile financiare sunt numai leasingul, 3,54 mil.)",
+   "sursa": "raportul pe semestrul I 2026, situațiile interimare individuale IFRS, neauditate (bvb.ro, 14.08.2026), p. 10",
+   "zi": "30.06.2026"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "numerar_liber": {
+    "2023": 10.46,
+    "2024": 9.8,
+    "2025": 5.61
+   },
+   "dividende_platite": 24.12,
+   "sursa": "compania singură: numerarul net din exploatare − plățile pentru imobilizări + dobânzile încasate din cash poolingul grupului (decizia autorului, 22.11.2026, „a”: la PTR dobânzile stau în raport la investiții, deși sunt bani câștigați din banii firmei și intră în profit; alte firme le țin la exploatare): 2025, 5,66 − 3,66 + 3,61 (raportul anual 2025, situațiile financiare individuale IFRS (bvb.ro, 27.03.2026), p. 82); 2024, 9,77 − 3,79 + 3,81 și 2023, 7,64 − 0,93 + 3,75 (raportul anual 2024 (bvb.ro, 29.04.2025), p. 50). Dividendele plătite: 3,30 (2023) + 11,13 (2024) + 9,68 (2025), aceleași pagini. Fără dobânzi, ca pe celelalte fișe, 14,70 sub dividende: 0 în loc de +2. Fără filiale",
+   "zi": "2025"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile la 30.09.2026"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1"
+  },
+  "30": {
+   "cifra": "KMG International N.V. (73,01%, grupul KazMunayGas, al statului kazah): în 2026 a cerut, pe lângă dividendul din profitul pe 2025 (0,0138836 lei pe acțiune, 3,86 mil., tot profitul), împărțirea rezultatului reportat din anii trecuți, 12,85 mil. (0,046209 lei pe acțiune), aprobată de AGOA: 16,72 mil. în total, de 3 ori numerarul liber pe 2025 (5,61, cu dobânzile din cash pooling; fără ele, 2,0), plătiți din banii ținuți în cash poolingul grupului",
+   "numerar_liber": {
+    "2024": 9.8,
+    "2025": 5.61
+   },
+   "sursa": "numerarul liber, ca la rândul 26 (cu dobânzile încasate din cash pooling); acționarii, raportul anual 2025 (bvb.ro, 27.03.2026), p. 15; cererea KMG, Nota 3(1) la AGOA din 28/29.04.2026 (rompetrol.com, fișierul 2586) și hotărârile AGOA (fișierul 2613); dividendele declarate, raportul pe semestrul I 2026, p. 11",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 22.17,
+   "cifra": "22,17% (61.675.018 acțiuni la persoane fizice; 10.11.2026; la 31.12.2025, 16,14%, când KJK Balkan Holding avea 10,68%)",
+   "sursa": "bvb.ro, pagina PTR, fila „Emitent”, structura acționariatului (sursa: emitentul), din 10.11.2026 și din 31.12.2025",
+   "zi": "10.11.2026"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "10": "fără rating, deci fără prognoza unei agenții; analiștii, necitiți",
+  "12": "cel mai mare proiect, cu plan și cost la început și la sfârșit, necăutat încă: investițiile sunt echipamente și baze operaționale, mici (3,66 mil. plătite în 2025; raportul anual 2025, p. 82)"
+ }
+}

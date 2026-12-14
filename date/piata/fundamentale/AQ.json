@@ -1,0 +1,333 @@
+{
+ "simbol": "AQ",
+ "despre": "Cifrele scorului fundamental pe AQ (Aquila Part Prod Com S.A., Ploiești: unul dintre cei mai mari distribuitori de bunuri de larg consum din România — distribuție, 95% din venituri, logistică și transport; filiale în Republica Moldova, Trigor, și Ungaria, Kitax, din 4.03.2025), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. A patra fișă din BET-XT după BET-FI (ordinea autorului), scrisă pe 3.12.2026 în două sesiuni: cifrele, cu paginile, în un document de lucru privat; fișierul, testele și documentul, aici. Paginile sunt ale fișierelor PDF (versiunile în română), în date/cache/documente-aq/. Baza: grupul (situațiile consolidate IFRS-UE, partea acționarilor companiei-mamă), ca rândul din rezultate-la-zi.csv; bugetul (8, 9), compania singură, cum îl aprobă AGOA (hotărârea autorului, 3.12.2026); dividendul (26, 30), compania singură. Raportează în lei. La bursă din 29.11.2021 (oferta inițială). Ultimul raport: trimestrul III 2026 (12.11.2026). Pe 12 luni la 30.09.2026, grupul pierde (−0,49 mil.), deci P/E-ul e negativ: rândurile 14 și 17 rămân necitite, ca la M.",
+ "nume_in_stiri": [
+  "aquila"
+ ],
+ "vecini": [
+  "CFH",
+  "WINE",
+  "BRM"
+ ],
+ "baza": {
+  "14": "grupul (situațiile consolidate)",
+  "15": "grupul (situațiile consolidate)"
+ },
+ "perioade": {
+  "despre": "grupul, situațiile consolidate IFRS-UE, lei; profitul = profitul atribuibil acționarilor companiei-mamă (fără interesele care nu controlează, 95,75% din Printex); veniturile = rândul „Venituri” din contul de profit (distribuția, logistica, transportul și chiriile, 2,8 mil. pe 9 luni 2026; fără „Alte venituri din exploatare” și fără veniturile financiare); profitul din exploatare = rândul firmei „Profit din exploatare”, înaintea rezultatului financiar (pe 2024, „Câștigul din achiziție”, 5,1 mil., Parmafood, stă sub el, deci nu intră). Comparativele, din raportul cel mai nou care arată perioada; pe 2024, raportul anual 2025 dă aceleași cifre ca raportul anual 2024",
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 56513943,
+   "venit": 2101624213,
+   "exploatare": 81464794
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 90123842,
+   "venit": 2945461230,
+   "exploatare": 115749220
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 33628889,
+   "venit": 2466518793,
+   "exploatare": 76139815
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 49912871,
+   "venit": 3474675738,
+   "exploatare": 108061955
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": -16775977,
+   "venit": 2525264056,
+   "exploatare": 33720846
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 513325261,
+  "active": 1456736689,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 12.11.2026), p. 5, „Total active”, coloana 30 septembrie 2026; capitalurile atribuibile acționarilor companiei-mamă, 513.325.261 (p. 6; cu interesele care nu controlează, 513.749.116)"
+ },
+ "sursa_perioade": "grupul: raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 12.11.2026), p. 5–6 (capitalurile) și p. 7 (9 luni 2026 și 2025); raportul pe trimestrul III 2025 (bvb.ro, 13.11.2025), p. 6 (9 luni 2024); raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 27.03.2026), p. 78 (2025 și 2024)",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre: perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, grupul (situațiile consolidate IFRS-UE), cu aceleași definiții ca în `perioade`; amortizarea = „Amortizarea imobilizărilor corporale și necorporale” din contul de profit, cu drepturile de folosință (leasingul, IFRS 16: 56,8 mil. din 76,6 pe 2025; raportul anual 2025, p. 82); EBITDA = profitul din exploatare + amortizarea (EBITDA-ul firmei iese la fel: 101 mil. pe 9 luni 2026, raportul curent 25/2026, p. 3; 184,6 pe 2025, nota AGOA pe bugetul 2026, p. 2). Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Fiecare perioadă, din raportul cel mai nou care o arată.",
+  "baza": "grupul",
+  "cumulate": {
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 2101624213,
+    "exploatare": 81464794,
+    "amortizare": 42653866,
+    "profit": 56513943,
+    "sursa": "raportul pe trimestrul III 2025, situațiile consolidate interimare IFRS-UE (bvb.ro, 13.11.2025), p. 6 și 10, coloana nouă luni 2024, lei",
+    "pdf": "https://bvb.ro/infocont/infocont25/AQ_20251113070733_Aquila-SA-RO-Raport-30-septembrie-2025.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 2945461230,
+    "exploatare": 115749220,
+    "amortizare": 60618937,
+    "profit": 90123842,
+    "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 27.03.2026), p. 78, coloana 2024, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/AQ_20260326190104_Aquila-SA-RO-Raport-anual-financiar-2025.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 739504537,
+    "exploatare": 28962121,
+    "amortizare": 17100324,
+    "profit": 19022628,
+    "sursa": "raportul pe trimestrul I 2026, situațiile consolidate interimare IFRS-UE (bvb.ro, 12.05.2026), p. 6 și 10, coloana trei luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/AQ_20260512074421_Aquila-SA-RO-Raport-31-martie-2026.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 1564288711,
+    "exploatare": 55164481,
+    "amortizare": 35473597,
+    "profit": 29260008,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate interimare IFRS-UE (bvb.ro, 13.08.2026), p. 14, coloana șase luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/AQ_20260812173443_AQ---Raport-CA-S1-2026-final.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 2466518793,
+    "exploatare": 76139815,
+    "amortizare": 54028641,
+    "profit": 33628889,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 12.11.2026), p. 7, coloana nouă luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/AQ_20261111191302_Aquila-SA-RO-Raport-30-septembrie-2026.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 3474675738,
+    "exploatare": 108061955,
+    "amortizare": 76586656,
+    "profit": 49912871,
+    "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 27.03.2026), p. 78, coloana 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/AQ_20260326190104_Aquila-SA-RO-Raport-anual-financiar-2025.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 835291820,
+    "exploatare": 13794503,
+    "amortizare": 21485872,
+    "profit": 3293268,
+    "sursa": "raportul pe trimestrul I 2026, situațiile consolidate interimare IFRS-UE (bvb.ro, 12.05.2026), p. 6, coloana trei luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/AQ_20260512074421_Aquila-SA-RO-Raport-31-martie-2026.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 1664964815,
+    "exploatare": 15869273,
+    "amortizare": 44673451,
+    "profit": -21092608,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate interimare IFRS-UE (bvb.ro, 13.08.2026), p. 14, coloana șase luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/AQ_20260812173443_AQ---Raport-CA-S1-2026-final.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 2525264056,
+    "exploatare": 33720846,
+    "amortizare": 67673605,
+    "profit": -16775977,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 12.11.2026), p. 7, coloana nouă luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/AQ_20261111191302_Aquila-SA-RO-Raport-30-septembrie-2026.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 1320002640,
+  "sursa": "buletinul lunar BVB (numar-actiuni.json, din iunie 2026); raportul pe trimestrul III 2026, p. 23: 1.320.002.640 de acțiuni de 0,15 lei. Istoria: în 2021, 133.333.600 de acțiuni și 66.666.800 noi la ofertă (200.000.400); în februarie 2022, 5 gratuite la 1, din prime (1.200.002.400); pe 29.06.2026, 1 gratuită la 10, din prime (1.320.002.640); fără bani noi după ofertă (T3 2026, p. 14 și 23). Acțiuni proprii: 1.189.083 (T3 2026, p. 23). Prețul ajustat × acțiunile de azi dă aceeași capitalizare ca BVB la fiecare sfârșit de an 2021–2025"
+ },
+ "istoric": {
+  "despre": "profitul atribuibil acționarilor companiei-mamă și capitalurile atribuibile, pe ani, mil. lei, grupul (situațiile consolidate IFRS-UE), fiecare an din raportul anual următor: 2021, raportul anual 2022 (bvb.ro, 28.04.2023), p. 64 și 62; 2022, raportul anual 2023 (bvb.ro, 30.04.2024), p. 65 și 63; 2023, raportul anual 2024 (bvb.ro, 30.04.2025), p. 271 și 269; 2024–2025, raportul anual 2025 (bvb.ro, 27.03.2026), p. 78 și 76. Niciun an retratat (cifra din raportul anului e aceeași în cel următor). 2021–2025: AQ e la bursă din 29.11.2021, deci 2020 (54,35 mil. profitul, 98,42 capitalurile, înainte de banii din ofertă; raportul anual 2021, p. 128 și 126) n-are preț de sfârșit de an",
+  "ani": {
+   "2021": {
+    "profit": 70.741987,
+    "capitaluri": 482.967998
+   },
+   "2022": {
+    "profit": 85.222554,
+    "capitaluri": 483.391226
+   },
+   "2023": {
+    "profit": 96.918092,
+    "capitaluri": 532.098403
+   },
+   "2024": {
+    "profit": 90.123842,
+    "capitaluri": 536.866998
+   },
+   "2025": {
+    "profit": 49.912871,
+    "capitaluri": 528.162196
+   }
+  }
+ },
+ "randuri": {
+  "2": {
+   "sursa": "rândul „Venituri”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": 13.21,
+   "inainte_de_impozit": 81.04,
+   "ce": "profitul înainte de impozit minus banii din exploatare înainte de impozit, 2025: 81,04 − 67,83 (38,12 numerarul net din exploatare + 29,71 impozitul plătit; dobânzile plătite stau la exploatare, deci sunt deja scăzute) = 13,21. Pe 12 luni la 30.09.2026 ar ieși zero (profitul înainte de impozit 22,5, banii 123,2); se ține anul întreg, ca la CFH",
+   "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 27.03.2026), p. 78 și 82",
+   "zi": "2025"
+  },
+  "4": {
+   "valori": [
+    1.49,
+    0.81,
+    1.03,
+    0.81,
+    0.76
+   ],
+   "ani": "2021–2025: 105,52 / 70,74; 68,94 / 85,22; 100,22 / 96,92; 73,28 / 90,12; 38,12 / 49,91",
+   "sursa": "numerarul net din exploatare la profitul atribuibil, grupul: 2021, raportul anual 2021 (bvb.ro, 29.04.2022), p. 132; 2022, raportul anual 2022, p. 68; 2023, raportul anual 2023, p. 69; 2024–2025, raportul anual 2025 (bvb.ro, 27.03.2026), p. 82; 2 din 5 peste 1",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "Ernst & Young Assurance Services, opinie fără rezerve pe 2025 („imagine fidelă și justă”; aspectele-cheie de audit, necitite pe rând); renumit pentru 2026 (AGOA din 29.04.2026, punctul 8); nicio retratare a profitului sau a capitalurilor în 2023–2025 (fiecare an apare la fel în raportul următor; singura „retratare” din note e cea veche, IAS 29, a capitalului social)",
+   "bine": true,
+   "sursa": "raportul anual 2025, raportul auditorului, p. 424–425; hotărârea AGOA din 29.04.2026, p. 3",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": 22970869,
+   "buget_anterior": 56886152,
+   "sursa": "compania singură, bugetele aprobate de AGOA (profitul net IFRS, lei): 22.970.869 pe 2026 (nota privind AGOA, bugetul 2026, aquila.ro, „Informații AGA 2026”, p. 2–3; AQ-BVC-2026-nota-AGOA.pdf; aprobat pe 29.04.2026, punctul 5 al hotărârii, p. 2) și 56.886.152 pe 2025 (nota privind AGOA, bugetul 2025, aquila.ro, p. 2). Baza, compania: bugetul votat e cel individual (hotărârea autorului, 3.12.2026). Grupul, ca informație: 43.500.666 pe 2026 (aceeași notă; și în bugete-2026.csv, din agregatorul brokerului), față de ~84 mil. pe 2025, nepublicat (dedus din „41% sub nivelul bugetat”, raportul anual 2025, p. 86): −48%, același punct",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "9": {
+   "realizat_pe_bugetat": [
+    1.2912,
+    0.8285,
+    0.6848
+   ],
+   "realizat_anterior": 38957248,
+   "ani": "2023–2025",
+   "sursa": "compania singură, profitul net realizat (situațiile individuale IFRS) / bugetat (BVC aprobat de AGOA, aquila.ro, materialele AGA): 2023, 90.575.224 / 70.146.757 (raportul anual 2023, p. 132; bugetul 2023, p. 4–5); 2024, 73.951.161 / 89.258.967 (raportul anual 2024; bugetul 2024, p. 4–5); 2025, 38.957.248 / 56.886.152 (raportul anual 2025, situațiile individuale; nota AGOA 2025, p. 2). Aceleași procente ca în nota firmei despre continuitate: +29%, −17%, −32% (rapoartele anuale 2023, p. 138; 2024, p. 355; 2025, p. 155). Trei ani, nu cinci: pe 2021 și 2022, bugetul companiei nu e găsit în cifre (firma scrie numai „peste nivelul bugetat”; raportul anual 2022, p. 146)",
+   "zi": "2023–2025"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "Aquila distribuie bunuri de larg consum la prețul pieței: nicio autoritate nu-i aprobă venitul"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026 (pierderea pe 12 luni a grupului)"
+  },
+  "14": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul firmei (2021–2025, de la listare)"
+  },
+  "15": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul firmei (2021–2025, de la listare)"
+  },
+  "16": {
+   "datorii_nete": 463.65,
+   "minoritari": 0.42,
+   "ebitda_12": 155.87,
+   "sursa": "datoriile nete la 30.09.2026 = creditele bancare (45,30 pe termen lung, cu partea curentă, + 152,65 pe termen scurt) + leasingul (217,91 + 76,01) − numerarul (28,21) = 463,65; cu depozitele pe termen scurt (20,0) scăzute, 443,65; fără leasing, 169,74. Interesele care nu controlează: 513,75 − 513,33 = 0,42. EBITDA pe 12 luni = profitul din exploatare 65,64 (33,72 + 108,06 − 76,14) + amortizarea 90,23 (67,67 + 76,59 − 54,03) = 155,87. Firma: datoria netă 464,2 mil. (cu o datorie comercială pe termen lung de 0,6 mil.). raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 12.11.2026), p. 5–7 și 24–25; raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 27.03.2026), p. 78"
+  },
+  "17": {
+   "sursa": "vecinii: producătorii de bunuri de larg consum de pe piața principală BVB, pe aceeași cerere ca marfa distribuită de Aquila: Cris-Tim (CFH, mezeluri), Purcari (WINE, vinuri), Bermas (BRM, bere); niciun alt distribuitor de bunuri de larg consum listat (distribuitorii de medicamente, RMAH și RPH, vând alt fel de marfă). Alegerea agentului, de validat. P/E-ul lor, din aceeași sursă ca prima pagină"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16; cu depozitele scăzute, 2,85 ani; fără leasing, 1,09",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 3.04,
+   "ce": "pe 12 luni la 30.09.2026: 65,64 profitul din exploatare / 21,58 dobânzi plătite, bancare și de leasing (16,84 pe 9 luni 2026 + 18,43 pe 2025 − 13,69 pe 9 luni 2025)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 12.11.2026), p. 11; raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 27.03.2026), p. 82; raportul pe trimestrul III 2025 (bvb.ro, 13.11.2025), p. 10",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 1.84,
+   "ce": "30.09.2026: 942,99 datorii / 513,75 capitaluri (pe cele atribuibile, tot 1,84); din datorii: credite 197,95, leasing 293,92, furnizori 401,3",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 12.11.2026), p. 5–6",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 1.36,
+   "ce": "30.09.2026: 934,67 active curente / 685,74 datorii curente (stocurile 413,2, creanțele 407,7)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 12.11.2026), p. 5",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": 2.25,
+   "ce": "30.09.2026: 6,56 × 0,1709 + 3,26 × 0,0791 + 6,72 × 0,0451 + 1,05 × 0,5448 (capitalul de lucru 248,92, rezultatul reportat 115,20 și profitul din exploatare pe 12 luni 65,64, la activele totale 1.456,74; capitalurile la datoriile totale)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 12.11.2026), p. 5–6; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "fără rating de credit al firmei (căutat „rating” pe tot textul raportului anual 2025: numai ratingurile băncilor unde ține banii și „menținerea unui rating de credit solid” ca obiectiv)",
+   "bine": null,
+   "sursa": "raportul anual 2025 (bvb.ro, 27.03.2026), p. 45, 127, 193 și 239",
+   "zi": "3.12.2026"
+  },
+  "24": {
+   "valoare": 87.5,
+   "cifra": "87,5% din creditele bancare în euro la 31.12.2025 (141,83 din 162,12 mil. lei; restul, 16,3 în lei și 4,0 în lei moldovenești); leasingul 99,4% în euro (267,41 din 268,88); fără acoperire („nu utilizează instrumente derivate sau de acoperire”); moneda firmei e leul; diferențele de curs au costat 20,1 mil. pe 9 luni 2026 (9,4 acum un an). La 30.09.2026 (credite 197,9 mil.), moneda nu e scrisă în raport",
+   "sursa": "raportul anual 2025 (bvb.ro, 27.03.2026), p. 128–129; raportul pe trimestrul III 2026, p. 18",
+   "zi": "31.12.2025"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "numerar_liber": {
+    "2023": 85.34,
+    "2024": 53.77,
+    "2025": -1.02
+   },
+   "filiale": {
+    "2023": 2.5,
+    "2024": 84.47,
+    "2025": 58.64
+   },
+   "dividende_platite": 193.63,
+   "sursa": "compania singură: numerarul net din exploatare − plățile pentru imobilizări corporale și necorporale (2023, raportul anual 2023, p. 135–136: 97.073.464 − 11.732.961; 2024–2025, raportul anual 2025, situațiile individuale, p. 151–152: 67.918.703 − 13.980.670 − 168.910 și 16.196.779 − 9.111.692 − 8.106.058). Filialele: 2023, avansul pentru Parmafood (2,50); 2024, Parmafood: numerarul la achiziție (29,36), investiția adițională (2,50), contul escrow (14,61) și împrumutul de 38,00 plătit fostului proprietar pentru datoria preluată (cu el, prețul Parmafood e 73,06 mil.; raportul anual 2024, nota 30, p. 329; nota 22, p. 383; hotărârea autorului, 3.12.2026: intră); 2025, Kitax și restul achizițiilor (66,63), minus escrow-ul întors (7,00) și rata întoarsă din împrumutul Parmafood (1,00: soldul, 38,00 → 37,00; raportul anual 2025, nota 22, p. 184). Fără împrumutul de 38,00 și escrow, pe 3 ani ar ieși +37,1 mil., deci 0. Dividendele plătite: 48.876.014 + 84.928.337 + 59.823.896 = 193.628.247 (aceleași fluxuri). Plățile de leasing (66,2 mil. în 2025) stau la finanțare, deci nu sunt scăzute",
+   "zi": "2025"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile atribuibile la 30.09.2026"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1, veniturile ca la rândul 2: marja scade din produsele cu rulaj mare și marjă mică, reducerile pentru volum, amortizarea flotei și a depozitelor din 2025 (+13,6 mil.) și diferențele de curs (raportul pe semestrul I 2026, p. 4; T3 2026, p. 18)"
+  },
+  "30": {
+   "cifra": "fondatorii, Constantin-Cătălin Vasile și Alin-Adrian Dociu, prin VMARK Limited (22,00%) și Napakate Limited (22,00%), Cipru, și direct (Vasile, 6,33%): 50,33% împreună (T3 2026, p. 14); au aprobat dividende pe 2024 (0,0499 lei, ex 20.05.2025) și pe 2025 (0,0145 lei, ex 12.10.2026, „din profitul pe 2025, dar și din profitul pe 2023 și 2024”; T3 2026, p. 31), cu numerarul liber al companiei negativ după filiale",
+   "numerar_liber": {
+    "2024": 53.77,
+    "2025": -1.02
+   },
+   "filiale": {
+    "2024": 84.47,
+    "2025": 58.64
+   },
+   "sursa": "numerarul liber și filialele, ca la rândul 26; acționarii, raportul pe trimestrul III 2026 (bvb.ro, 12.11.2026), p. 14–15; dividendul, „Info dividend” bvb.ro",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 8.75,
+   "cifra": "8,75% (115.558.185 de acțiuni la persoane fizice, 30.06.2026, după emitent; persoanele juridice, 35,46%)",
+   "sursa": "bvb.ro, pagina AQ, „Emitent” (sursa: emitentul, 30.06.2026), citită pe 3.12.2026",
+   "zi": "30.06.2026"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "10": "fără rating, deci fără prognoza unei agenții; analiștii, necitiți. Ținta conducerii pe 2031 (raportul curent din 16.11.2026: venituri de ~5,5 miliarde lei, marja EBITDA 5–6%, cu achiziții; „nu reprezintă garanții”) e o ambiție, nu o prognoză pe anul următor",
+  "12": "cel mai mare proiect din ultimii 10 ani, neales: candidații sunt automatizarea depozitului din Dragomirești (peste 5 mil. euro, terminată în ianuarie 2026; raportul pe semestrul I 2026, p. 5) și achizițiile (Parmafood, 2024; Kitax, 2025); planul inițial al fiecăruia, cu termen și cost, necăutat"
+ }
+}

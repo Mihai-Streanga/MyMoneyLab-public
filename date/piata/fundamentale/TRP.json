@@ -1,0 +1,327 @@
+{
+ "simbol": "TRP",
+ "despre": "Cifrele scorului fundamental pe TRP (TeraPlast SA, Sărățel, Bistrița-Năsăud: țevi și sisteme din PVC și polietilenă, granule PVC, ferestre, ambalaje și folii, reciclare; fabrici în România, Ungaria, Croația, Austria și Spania), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. A doua fișă a pasului 3 al planului autorului (acțiunile deținute), scrisă pe 25.11.2026; cifrele, cu paginile, în un document de lucru privat Paginile sunt ale fișierelor PDF. Baza: grupul (situațiile consolidate IFRS-UE, partea acționarilor TeraPlast), ca rândul din rezultate-la-zi.csv; bugetele (8, 9), grupul, cum le publică raportul anual; dividendul (26, 27, 30), compania singură.",
+ "nume_in_stiri": [
+  "teraplast",
+  "tera plast"
+ ],
+ "vecini": [],
+ "baza": {
+  "8": "grupul: bugetul publicat în raportul anual e cel consolidat (rezultatul net, cu interesele fără control)",
+  "9": "grupul: bugetul publicat în raportul anual e cel consolidat (rezultatul net, cu interesele fără control)",
+  "14": "grupul (situațiile consolidate)",
+  "15": "grupul (situațiile consolidate)"
+ },
+ "perioade": {
+  "despre": "grupul, situațiile consolidate IFRS-UE, profitul atribuibil deținătorilor de capital ai societății-mamă (fără interesele care nu controlează: +0,15 mil. pe 2025, +0,97 pe 9 luni 2026); veniturile = „Venituri din contractele cu clienții” (fără „Alte venituri din exploatare” și subvenții); profitul din exploatare = „Rezultat din exploatare”. Raportul anual împarte pe acționari rezultatul global, nu profitul: profitul atribuibil pe 2025 și 2024 e luat din situația capitalurilor a raportului de după (1.052.615 = 2.319.401 − 1.266.786, celelalte elemente ale rezultatului global)",
+  "2024-09-30": {
+   "luni": 9,
+   "profit": -6943385,
+   "venit": 681158945,
+   "exploatare": 11296890
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": -18958575,
+   "venit": 897895699,
+   "exploatare": 904010
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 6701779,
+   "venit": 857372442,
+   "exploatare": 29352874
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 1052615,
+   "venit": 1083716082,
+   "exploatare": 31113109
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": -11234992,
+   "venit": 943292313,
+   "exploatare": 16681670
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 387131868,
+  "active": 1312189617,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 05.11.2026), p. 4, „Total active”, coloana 30 septembrie 2026"
+ },
+ "sursa_perioade": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 05.11.2026), p. 3 (9 luni 2026 și 2025) și p. 4 (capitalurile atribuibile); raportul pe trimestrul III 2025 (bvb.ro, 30.10.2025), p. 3 (9 luni 2024) și p. 7 (profitul atribuibil pe 2024); raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 27.03.2026; paginile situațiilor sunt imagini, citite pe captură), p. 187 (2025 și 2024); profitul atribuibil pe 2025, din situația capitalurilor, raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 05.11.2026), p. 7",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre: perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, grupul (situațiile consolidate IFRS-UE). Veniturile = „Venituri din contractele cu clienții”; amortizarea = „Amortizare și ajustările pentru deprecierea activelor imobilizate, net”; rezultatul din exploatare = „Rezultat din exploatare”; profitul = partea „Deținătorilor de capital propriu ai societății mamă”; EBITDA = rezultatul din exploatare + amortizarea (firma își scade în EBITDA și veniturile din subvenții; aici, nu). Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Fiecare perioadă, din raportul cel mai nou care o are (anul trecut, din coloana de comparație). Paginile sunt ale fișierelor PDF.",
+  "baza": "grupul",
+  "cumulate": {
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 681158945,
+    "exploatare": 11296890,
+    "amortizare": 40614437,
+    "profit": -6943385,
+    "sursa": "raportul pe trimestrul III 2025, situațiile consolidate (bvb.ro, 30.10.2025), p. 3, coloana 9 luni 2024",
+    "pdf": "https://bvb.ro/infocont/infocont25/TRP_20251030081155_TeraPlast-Consolidated-FS-9M25-report.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 897895699,
+    "exploatare": 904010,
+    "amortizare": 56956687,
+    "profit": -18958575,
+    "sursa": "raportul anual 2025, situațiile consolidate (bvb.ro, 27.03.2026), p. 187, coloana 2024 (imagine); profitul atribuibil, din situația capitalurilor, raportul pe trimestrul III 2025, p. 7",
+    "pdf": "https://bvb.ro/infocont/infocont26/TRP_20260327164913_RO-Raport-Anual-2025-TRP.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 249222808,
+    "exploatare": 6645534,
+    "amortizare": 17065532,
+    "profit": 1291778,
+    "sursa": "raportul pe trimestrul I 2026, situațiile consolidate (bvb.ro, 13.05.2026), p. 3, coloana trimestrul I 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/TRP_20260513080854_TeraPlast-SA---Situatii-financiare-consolidate-T1-2026.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 551847458,
+    "exploatare": 19864621,
+    "amortizare": 32983764,
+    "profit": 2493650,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 05.08.2026), p. 3, coloana semestrul I 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/TRP_20260805081229_Teraplast-SA---Situatii-financiare-consolidate-S1-202679.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 857372442,
+    "exploatare": 29352874,
+    "amortizare": 50674881,
+    "profit": 6701779,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 05.11.2026), p. 3, coloana 9 luni 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/TRP_20261105080634_Teraplast-S-A---Situatii-financiare-consolidate-sept-2026.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 1083716082,
+    "exploatare": 31113109,
+    "amortizare": 66432001,
+    "profit": 1052615,
+    "sursa": "raportul anual 2025, situațiile consolidate (bvb.ro, 27.03.2026), p. 187, coloana 2025 (imagine); profitul atribuibil, din situația capitalurilor, raportul pe trimestrul III 2026, p. 7",
+    "pdf": "https://bvb.ro/infocont/infocont26/TRP_20260327164913_RO-Raport-Anual-2025-TRP.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 235507745,
+    "exploatare": -5144393,
+    "amortizare": 16705620,
+    "profit": -10276621,
+    "sursa": "raportul pe trimestrul I 2026, situațiile consolidate (bvb.ro, 13.05.2026), p. 3, coloana trimestrul I 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/TRP_20260513080854_TeraPlast-SA---Situatii-financiare-consolidate-T1-2026.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 574010400,
+    "exploatare": 13732215,
+    "amortizare": 34005694,
+    "profit": -5136431,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 05.08.2026), p. 3, coloana semestrul I 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/TRP_20260805081229_Teraplast-SA---Situatii-financiare-consolidate-S1-202679.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 943292313,
+    "exploatare": 16681670,
+    "amortizare": 52614607,
+    "profit": -11234992,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 05.11.2026), p. 3, coloana 9 luni 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/TRP_20261105080634_Teraplast-S-A---Situatii-financiare-consolidate-sept-2026.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 3001500448,
+  "sursa": "bvb.ro, pagina TRP, fila „Emitent”, structura acționariatului la 30.06.2026 (3.001.500.448, total; ultima majorare, acțiunile gratuite din 26.09.2025, 2.401.200.358 → 3.001.500.448, aceeași filă)"
+ },
+ "istoric": {
+  "despre": "profitul atribuibil deținătorilor de capital ai societății-mamă și capitalurile atribuibile, pe ani, mil. lei, grupul (situațiile consolidate IFRS-UE, fiecare an din cel mai nou raport care îl arată în text): 2016, raportul anual 2017 (bvb.ro, 27.04.2018), p. 32 și 33; 2017, raportul anual 2018 (bvb.ro, 25.04.2019), p. 34 și 35; 2018, raportul anual 2019 (bvb.ro, 29.04.2020), p. 68 și 66; 2019, raportul anual 2020 (bvb.ro, 28.04.2021), p. 45 și 42; 2020, raportul anual 2021 (bvb.ro, 28.04.2022), p. 32 și 29; 2021, raportul anual 2022 (bvb.ro, 28.04.2023), p. 38 și 37 (fontul paginii e stricat, cifrele se citesc; aceleași ca în raportul anual 2021, p. 31 și 29); 2022, raportul anual 2023 (bvb.ro, 26.04.2024), p. 40 și 37; 2023, situațiile preliminare pe 2024 (bvb.ro, 26.02.2025), p. 8 (aceleași ca în raportul anual 2023, p. 39 și 37; raportul anual 2024 are situațiile ca imagini); 2024, raportul pe trimestrul III 2025, p. 7; 2025, raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 05.11.2026), p. 4 și 7. Profitul pe 2021 (231,9) e mai ales câștigul din vânzarea diviziei de oțel (TeraSteel și Wetterbest, către Kingspan; raportul anual 2021, p. 20) și a dus la dividendul special din 2021",
+  "ani": {
+   "2016": {
+    "profit": 39.2816,
+    "capitaluri": 216.5889
+   },
+   "2017": {
+    "profit": 18.2368,
+    "capitaluri": 224.2543
+   },
+   "2018": {
+    "profit": 21.878,
+    "capitaluri": 236.1504
+   },
+   "2019": {
+    "profit": 37.7822,
+    "capitaluri": 273.8948
+   },
+   "2020": {
+    "profit": 77.2994,
+    "capitaluri": 333.5431
+   },
+   "2021": {
+    "profit": 231.8991,
+    "capitaluri": 587.8794
+   },
+   "2022": {
+    "profit": 15.7629,
+    "capitaluri": 306.2168
+   },
+   "2023": {
+    "profit": 1.7351,
+    "capitaluri": 310.0153
+   },
+   "2024": {
+    "profit": -18.9586,
+    "capitaluri": 402.7614
+   },
+   "2025": {
+    "profit": 1.0526,
+    "capitaluri": 404.7482
+   }
+  }
+ },
+ "randuri": {
+  "2": {
+   "sursa": "„Venituri din contractele cu clienții”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": 0,
+   "inainte_de_impozit": 6.5923,
+   "ce": "profitul înainte de impozit minus banii generați din exploatare (înainte de dobânzi și impozit), 2025: 6,59 − 14,04 (−12,43 numerarul din exploatare + 19,73 dobânzile + 6,75 impozitul plătite) = −7,45, deci zero; banii din exploatare sunt mici fiindcă stocurile și creanțele au crescut",
+   "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 27.03.2026; paginile situațiilor sunt imagini, citite pe captură), p. 193",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "Deloitte Audit, opinie fără rezerve pe 2025, 2024 și 2023 (situațiile consolidate); nicio retratare a profitului sau a capitalurilor găsită (anul trecut din fiecare raport = cifra din raportul de dinainte: 2023 în situațiile preliminare pe 2024, 2024 în raportul pe trimestrul III 2025 și în preliminarele pe 2025, 2025 în raportul pe trimestrul III 2026). Preliminarele pe 2025 (bvb.ro, 26.02.2026) dădeau 2,33 mil. profitul atribuibil; auditul l-a coborât la 1,05",
+   "bine": true,
+   "sursa": "raportul anual 2025 (bvb.ro, 27.03.2026), p. 181 (imagine, text recunoscut); raportul anual 2024 (bvb.ro, 29.04.2025), p. 154; raportul anual 2023 (bvb.ro, 26.04.2024), p. 28",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": 15364000,
+   "buget_anterior": 5269000,
+   "sursa": "grupul, bugetele publicate în raportul anual (rezultatul net consolidat, mii lei): 15.364 pe 2026 (raportul anual 2025, bvb.ro, 27.03.2026, p. 14; același în bugete-2026.csv, din agregatorul brokerului) și 5.269 pe 2025 (raportul anual 2024, bvb.ro, 29.04.2025, p. 26). AGOA aprobă „Bugetul de Venituri și Cheltuieli” (hotărârile din 29.04.2026 și 29.04.2025, punctul 8), fără cifre în hotărâre; bugetul companiei singure, necitit",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "TeraPlast nu e firmă reglementată: vinde țevi, granule, ferestre și ambalaje la prețul pieței, distribuitorilor, magazinelor de bricolaj, constructorilor (prin licitații) și altor producători (situațiile preliminare pe 2025, p. 32)"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026"
+  },
+  "14": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul firmei (2016–2025, grupul)"
+  },
+  "15": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul firmei (2016–2025, grupul)"
+  },
+  "16": {
+   "datorii_nete": 448.76,
+   "minoritari": 30.21,
+   "ebitda_12": 86.81,
+   "sursa": "datoriile nete la 30.09.2026 = creditele bancare (154,69 pe termen lung + 300,80 curente) + leasingul financiar (3,09 + 1,68) + leasingul dreptului de utilizare (14,14 + 8,49) − numerarul (34,13) = 448,76; interesele care nu controlează, 30,21; EBITDA pe 12 luni = rezultatul din exploatare 18,44 (31,11 − 29,35 + 16,68) + amortizarea 68,37 (66,43 − 50,67 + 52,61); raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 05.11.2026), p. 3–5; raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 27.03.2026; paginile situațiilor sunt imagini, citite pe captură), p. 187"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 0.89,
+   "ce": "pe 12 luni la 30.09.2026: 18,44 rezultatul din exploatare / 20,83 dobânzi plătite (19,73 − 14,52 + 15,62)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 05.11.2026), p. 3 și 8; raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 27.03.2026; paginile situațiilor sunt imagini, citite pe captură), p. 187 și 193",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 2.31,
+   "ce": "grupul, 30.09.2026: 894,85 / 387,13 (capitalurile atribuibile); din datorii, credite și leasing 482,90",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 05.11.2026), p. 4–5",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 1.08,
+   "ce": "30.09.2026: 657,54 / 607,80",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 05.11.2026), p. 4–5",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": 0.8,
+   "ce": "30.09.2026: 6,56 × 0,038 + 3,26 × 0,000 + 6,72 × 0,014 + 1,05 × 0,433 (capitalul de lucru 49,75, rezultatul reportat 0,10 și rezultatul din exploatare pe 12 luni 18,44, la activele totale 1.312,19; capitalurile atribuibile la datoriile totale)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 05.11.2026), p. 4–5; rezultatul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "fără rating public (căutat pe tot textul raportului anual 2025 și al raportului pe trimestrul III 2026: „rating” apare numai la sustenabilitate)",
+   "bine": null,
+   "sursa": "raportul anual 2025 (bvb.ro, 27.03.2026), p. 28",
+   "zi": "25.11.2026"
+  },
+  "24": {
+   "valoare": 57.7,
+   "cifra": "57,7% din creditele bancare în euro la 30.09.2026 (262,62 din 455,49 mil. lei, pe toate filialele); fără instrumente de acoperire găsite (căutat „acoperire” și „derivate” în notele situațiilor preliminare pe 2025); filialele din Ungaria, Croația, Austria și Spania vând în euro și forinți, o acoperire „naturală” nemăsurată aici; pe 9 luni 2026, diferențele de curs au costat 7,8 mil.",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 05.11.2026), p. 3 și 26–29 (nota 21)",
+   "zi": "30.09.2026"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "numerar_liber": {
+    "2023": 20.7,
+    "2024": 6.9,
+    "2025": -48.0
+   },
+   "filiale": {
+    "2023": 17.9,
+    "2024": 156.6,
+    "2025": 26.1
+   },
+   "dividende_platite": 0.0,
+   "sursa": "compania singură (TeraPlast SA): numerarul din activitățile operaționale − plățile pentru imobilizări + încasările din ajutorul de stat (granturile pentru investiții, încasate numai pentru ele; ca la COTE): 2025, −20,96 − 30,16 + 3,10 și 2024, 45,02 − 39,16 + 0,99 (raportul anual 2025, situațiile individuale, p. 261, imagine); 2023, 24,82 − 19,84 + 15,69 (raportul anual 2023, situațiile individuale, p. 102); filialele: majorările de capital și achizițiile (2025, 20,79 + 5,36; 2024, 15,00 + 141,61, achizițiile din Croația, Austria, Ungaria și Palplast; 2023, 17,91). Dividendele plătite de companie în 2023–2025: zero (dividendul pe 2025, 5,10 mil., s-a plătit în iunie 2026, în afara celor 3 ani; grupul a plătit în 2025 0,51 mil. minoritarilor Palplast)"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile atribuibile la 30.09.2026"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1, veniturile ca la rândul 2"
+  },
+  "30": {
+   "cifra": "Dorel Goia, 46,83% (cel mai mare acționar; NN 12,02%): dividendul din profitul pe 2025, 5,10 mil. (0,0017 lei pe acțiune, 17% din profitul companiei, 29,68 mil.), propus de consiliul de administrație (raport curent din 27.03.2026) și aprobat de AGOA din 29.04.2026, într-un an cu numerarul liber al companiei negativ; pe 2024, nimic",
+   "numerar_liber": {
+    "2025": -48.0
+   },
+   "filiale": {
+    "2025": 26.1
+   },
+   "sursa": "bvb.ro, pagina TRP, fila „Emitent”, structura acționariatului din 30.06.2026; raport curent „Propunere dividend 2025” (bvb.ro, 27.03.2026); hotărârile AGOA din 29.04.2026 (bvb.ro); numerarul liber, ca la rândul 26",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 16.61,
+   "cifra": "16,61% (498.645.534 acțiuni la persoane fizice, fără Dorel Goia; 30.06.2026; la 31.12.2025, 17,21%)",
+   "sursa": "bvb.ro, pagina TRP, fila „Emitent”, structura acționariatului (sursa: emitentul), din 30.06.2026 și din 31.12.2025",
+   "zi": "30.06.2026"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "4": "banii din exploatare / profitul pe 5 ani, citit, dar regula nu e definită pe anul cu pierdere (ca la EL): 2021: −52,80 / 231,90 = −0,23 (raportul anual 2021, p. 33); 2022: 30,12 / 15,76 = 1,91; 2023: 38,92 / 1,74 = 22,43 (raportul anual 2023, p. 41); 2024: 29,82 / −18,96, pierdere; 2025: −12,43 / 1,05 = −11,81 (raportul anual 2025, p. 193): 2 peste 1, 2 sub, iar 2024 hotărăște între 0 și −1",
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "9": "realizat / bugetat (grupul, rezultatul net cu interesele fără control): 2022, 15,37 / 69,37 = 0,22 (raportul anual 2021, p. 100; raportul anual 2023, p. 40); 2025, 1,20 / 5,27 = 0,23 (raportul anual 2024, p. 26; raportul anual 2025, p. 187); pe 2021, 2023 și 2024 raportul anual dă numai vânzările, profitul operațional sau EBITDA bugetate (bugetul întreg, pe site-ul firmei, necitit); 2024 s-a încheiat pe pierdere (−19,48), deci cel mai mic raport ar ieși negativ",
+  "10": "fără rating, deci fără prognoza unei agenții; analiștii, necitiți",
+  "12": "cel mai mare proiect din ultimii 10 ani, neales: investițiile din 2021–2022 (219 mil., „cel mai ambițios plan de investiții din istoria Grupului”, raportul anual 2022, p. 24) sunt mai multe fabrici, iar achizițiile din 2024–2026 (Croația, Austria, Ungaria, Spania) n-au plan și termen publicate",
+  "17": "pierdere pe 12 luni (P/E negativ); vecinii posibili, Romcarbon (ROCE, ambalaje din plastic) și Alumil (ALU, profile), neadăugați: niciunul nu face țevi",
+  "27": "dividendul pe 2025, 5,10 mil. (0,0017 lei pe acțiune, „Info dividend” bvb.ro), vine după trei ani fără dividend (2022–2024; ultimul, 0,015 lei din profitul pe 2021, plătit în 2022): creșterea față de o medie zero nu e definită de regulă"
+ }
+}

@@ -1,0 +1,310 @@
+{
+ "simbol": "EAI",
+ "despre": "Cifrele scorului fundamental pe EAI (Electro-Alfa International S.A., Botoșani: echipamente electrice de medie tensiune, posturi de transformare și E-House, plus lucrări EPC la cheie pentru rețele, stații și parcuri de energie; o mică divizie IT și, din 2026, una feroviară), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. A șasea fișă din BET-XT după BET-FI (ordinea autorului), scrisă în două sesiuni: cifrele, cu paginile, în un document de lucru privat (3.12.2026); fișierul, testele și documentul, aici (4.12.2026). Paginile sunt ale fișierelor PDF (versiunile în română), în date/cache/documente-eai/. Baza: grupul (situațiile consolidate IFRS-UE, partea acționarilor companiei-mamă), ca rândul din rezultate-la-zi.csv; dividendul (26, 30), compania singură. Raportează în lei. La bursă din 3.03.2026, după oferta inițială numai cu acțiuni noi (65.990.507 la 8,85 lei, 548,1 mil. încasați net); în BET din 21.09.2026. Ultimul raport: trimestrul III 2026 (20.11.2026). Niciun an încheiat la bursă, deci fără `istoric`: rândurile 14 și 15 necitite, ca la CFH și GREEN. Hotărârile autorului (4.12.2026): rândurile 1, 2 și 29 pe 12 luni la 30.06.2026 față de 30.06.2025 („a”); împrumuturile la firmele acționarului majoritar și la asociat intră la filiale, la rândurile 26 și 30 („da”); rândurile 12 și 27 necitite („da”).",
+ "nume_in_stiri": [
+  "electro-alfa",
+  "electroalfa",
+  "electro alfa",
+  "eai"
+ ],
+ "vecini": [
+  "SMTL",
+  "ELMA"
+ ],
+ "crestere_la": {
+  "zi": "2026-06-30",
+  "de_ce": "la 30.06.2026, nu la 30.09.2026: 9 luni 2024 nu sunt publice (firma s-a listat în martie 2026), deci 12 luni la 30.09.2025 nu se pot socoti (hotărârea autorului, 4.12.2026); 9 luni față de 9 luni dau același punct (profitul +56,8%, veniturile +32,3%, marja +0,13 puncte)"
+ },
+ "baza": {
+  "14": "grupul (situațiile consolidate)",
+  "15": "grupul (situațiile consolidate)",
+  "26": "compania singură: 2023–2024 pe IFRS-UE (primele situații IFRS, ale companiei), 2025 pe OMFP 1802",
+  "30": "compania singură: 2024 pe IFRS-UE, 2025 pe OMFP 1802"
+ },
+ "perioade": {
+  "despre": "grupul, situațiile consolidate IFRS-UE, lei; profitul = profitul atribuibil acționarilor companiei-mamă (minoritarii, −1,9 mil. pe 9 luni 2026, din filialele cumpărate în 2026; pe 2022–2024, niciunul); veniturile = rândul „Venituri” (contractele cu clienții), fără „Alte venituri” și fără veniturile financiare; profitul din exploatare = rândul firmei „Profit din exploatare”, înaintea rezultatului financiar și a cotei din asociați. Până în 2024 firma n-avea filiale: consolidatul pe 2025 dă pentru 2024 aceleași cifre ca situațiile companiei (RA 2025, p. 80). Lipsesc 3 și 9 luni 2024: firma nu era listată, iar nici prospectul (până la 30.06.2025) nu le are; de aceea rândurile 1, 2 și 29 se socotesc la 30.06 (`crestere_la`). Comparativele, din raportul cel mai nou care arată perioada: 6 luni 2025 din S1 2026 sunt aceleași ca în situațiile la 30.06.2025 (25.888.406)",
+  "2024-06-30": {
+   "luni": 6,
+   "profit": 20334011,
+   "venit": 277354263,
+   "exploatare": 24686317
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 57438739,
+   "venit": 648440597,
+   "exploatare": 67250413
+  },
+  "2025-06-30": {
+   "luni": 6,
+   "profit": 25888406,
+   "venit": 307795015,
+   "exploatare": 31893914
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 40515841,
+   "venit": 479181688,
+   "exploatare": 49352003
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 99855539,
+   "venit": 832221052,
+   "exploatare": 114765760
+  },
+  "2026-06-30": {
+   "luni": 6,
+   "profit": 28163194,
+   "venit": 363025888,
+   "exploatare": 31167709
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 63547457,
+   "venit": 634105432,
+   "exploatare": 66132812
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 781525706,
+  "active": 1218786813,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 20.11.2026), p. 42, „Total active”, coloana 30 septembrie 2026; capitalurile atribuibile acționarilor companiei-mamă, 781.525.706 (p. 42; cu interesele care nu controlează, 795.113.604), după oferta din februarie 2026"
+ },
+ "sursa_perioade": "grupul: raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 20.11.2026), p. 42 (capitalurile) și p. 44 (9 luni 2026 și 2025); raportul pe semestrul I 2026 (bvb.ro, 21.08.2026), p. 36 (6 luni 2026 și 2025); situațiile interimare la 30.06.2025, din dosarul ofertei (electroalfa.ro, „IPO”), p. 6 (6 luni 2024); raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 28.04.2026), p. 80 (2025 și 2024)",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, grupul, cu aceleași definiții ca în `perioade`; amortizarea = „Amortizarea imobilizărilor corporale și necorporale” din contul de profit (cu drepturile de folosință, IFRS 16); EBITDA = profitul din exploatare + amortizarea. Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Fiecare perioadă, din raportul cel mai nou care o arată; 3 și 9 luni 2024 nu sunt publice (firma nu era listată), deci trimestrele din 2024 lipsesc.",
+  "baza": "grupul",
+  "cumulate": {
+   "2024-06-30": {
+    "luni": 6,
+    "venit": 277354263,
+    "exploatare": 24686317,
+    "amortizare": 5069145,
+    "profit": 20334011,
+    "sursa": "situațiile interimare simplificate la 30.06.2025, din dosarul ofertei (electroalfa.ro, „IPO”), p. 6, coloana șase luni 2024, lei",
+    "pdf": "https://electroalfa.ro/f/IPO/IFRS-_-FS-2025-consolidated-interimare-simplicate-la-30-iunie-2025_RO-semnate.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 648440597,
+    "exploatare": 67250413,
+    "amortizare": 10397605,
+    "profit": 57438739,
+    "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 28.04.2026), p. 80, coloana 2024, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/EAI_20260428184854_Raport-Anual-2025.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 120419031,
+    "exploatare": 7802232,
+    "amortizare": 2623356,
+    "profit": 6055391,
+    "sursa": "raportul pe trimestrul I 2026, situațiile consolidate interimare IFRS-UE (bvb.ro, 28.05.2026), p. 27, coloana trei luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/EAI_20260528163841_EAI-T1-2026-RO.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 307795015,
+    "exploatare": 31893914,
+    "amortizare": 5266876,
+    "profit": 25888406,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate interimare IFRS-UE, revizuite de KPMG (bvb.ro, 21.08.2026), p. 36, coloana șase luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/EAI_20260821165248_EAI-S1-2026-RO.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 479181688,
+    "exploatare": 49352003,
+    "amortizare": 8036791,
+    "profit": 40515841,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 20.11.2026), p. 44, coloana nouă luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/EAI_20261120172950_EAI-Raport-T3-2026-RO.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 832221052,
+    "exploatare": 114765760,
+    "amortizare": 10768219,
+    "profit": 99855539,
+    "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 28.04.2026), p. 80, coloana 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/EAI_20260428184854_Raport-Anual-2025.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 135102436,
+    "exploatare": 7675660,
+    "amortizare": 2961595,
+    "profit": 6331431,
+    "sursa": "raportul pe trimestrul I 2026, situațiile consolidate interimare IFRS-UE (bvb.ro, 28.05.2026), p. 27, coloana trei luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/EAI_20260528163841_EAI-T1-2026-RO.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 363025888,
+    "exploatare": 31167709,
+    "amortizare": 5995375,
+    "profit": 28163194,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate interimare IFRS-UE, revizuite de KPMG (bvb.ro, 21.08.2026), p. 36, coloana șase luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/EAI_20260821165248_EAI-S1-2026-RO.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 634105432,
+    "exploatare": 66132812,
+    "amortizare": 11255138,
+    "profit": 63547457,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 20.11.2026), p. 44, coloana nouă luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/EAI_20261120172950_EAI-Raport-T3-2026-RO.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 188544307,
+  "sursa": "buletinul lunar BVB (numar-actiuni.json); raportul pe trimestrul III 2026, p. 17: 188.544.307 acțiuni de 0,25 lei. Istoria: capitalul de 638.450 lei până în 2024; în 2025, majorat din rezerve la 30.638.450 (122.553.800 de acțiuni de 0,25 lei; RA 2025, p. 78); la oferta din februarie 2026, 65.990.507 acțiuni noi la 8,85 lei (T3 2026, p. 42 și 47). Fără acțiuni proprii (T3 2026, p. 42). Profitul pe acțiune din rapoartele de dinainte de listare (899,66 lei pe 2024) e pe acțiunile vechi și nu se compară"
+ },
+ "randuri": {
+  "1": {
+   "sursa": "aceleași situații ca în `perioade`; 12 luni la 30.06.2026 = 2025 + 6 luni 2026 − 6 luni 2025; la 30.06.2025 = 2024 + 6 luni 2025 − 6 luni 2024"
+  },
+  "2": {
+   "sursa": "rândul „Venituri”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": 57.33,
+   "inainte_de_impozit": 112.68,
+   "ce": "profitul înainte de impozit minus banii din exploatare înainte de impozit, 2025: 112,68 − 55,35 (45,85 numerarul net din exploatare + 9,50 impozitul plătit; dobânzile plătite stau la exploatare, deci sunt deja scăzute) = 57,33. Pe 12 luni la 30.09.2026, 59,0%: același punct. Cauza e capitalul de lucru al contractelor EPC (creanțele +200,9 mil. în 2025, facturate la sfârșit de an), nu un profit fără acoperire; se ține anul întreg, ca la CFH",
+   "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 28.04.2026), p. 80 și 82",
+   "zi": "2025"
+  },
+  "4": {
+   "valori": [
+    1.29,
+    2.31,
+    0.53,
+    0.46
+   ],
+   "ani": "2022–2025: 25,91 / 20,07; 87,58 / 37,85; 30,67 / 57,44; 45,85 / 99,86",
+   "sursa": "numerarul net din exploatare la profitul atribuibil: 2022–2024, situațiile IFRS-UE ale companiei pe 2022–2024, auditate (electroalfa.ro, „IPO”), p. 9; 2025, raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 28.04.2026), p. 82. Patru ani, nu cinci: 2021 nu există pe IFRS (tranziția la 1.01.2022); 2 din 4 peste 1",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "KPMG Audit S.R.L., opinie cu rezerve pe consolidatul 2025 (efectul asupra cifrelor comparative) și pe 2024 (auditorul, angajat în 2024, n-a asistat la inventarierea stocurilor la 31.12.2023); pe individualul 2025 (OMFP 1802), fără rezerve; aspectul-cheie pe 2025: veniturile din contracte (832,2 mil.). Tranziția la IFRS a corectat erori ale contabilității vechi (SF 2024, p. 65–67)",
+   "bine": false,
+   "sursa": "raportul auditorului pe consolidatul 2025 (bvb.ro, 28.04.2026), p. 1–2; raportul auditorului pe individualul 2025 (electroalfa.ro), p. 1; prospectul ofertei (bvb.ro, ianuarie 2026), p. 8",
+   "zi": "2025"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "EAI vinde echipamente și lucrări la prețuri negociate pe contracte: nicio autoritate nu-i aprobă venitul"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026"
+  },
+  "16": {
+   "datorii_nete": -367.6,
+   "minoritari": 13.59,
+   "ebitda_12": 145.53,
+   "sursa": "datoriile nete la 30.09.2026 = creditele (44,72 pe termen lung + 30,88 curente) + leasingul (10,22 + 4,91) − numerarul (72,80) − depozitele pe termen scurt (385,53) = −367,60: numerar net, din banii ofertei; fără numerarul restricționat (21,4). EBITDA pe 12 luni = profitul din exploatare 131,55 (66,13 + 114,77 − 49,35) + amortizarea 13,99 (11,26 + 10,77 − 8,04) = 145,53. Minoritarii: 13,59. Raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 20.11.2026), p. 42–44; raportul anual 2025 (bvb.ro, 28.04.2026), p. 80"
+  },
+  "17": {
+   "sursa": "vecinii: echipamente electrice și lucrări de energie pe piața principală BVB, Simtel Team (SMTL: EPC pentru energie, parcuri fotovoltaice) și Electromagnetica (ELMA: echipamente electrice); mai departe, Electrocontact, Electroaparataj și Condmag, mici și cu pierderi. P/E-ul lui ELMA (146,6 pe 3.12.2026, profit mic) trage media în sus; numai cu SMTL, EAI e cu 21,0% sub (23,44 față de 29,68), același punct. P/E-ul lor, din aceeași sursă ca prima pagină"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16: numerar net, deci sub zero ani de EBITDA",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 38.81,
+   "ce": "pe 12 luni la 30.09.2026: 131,55 profitul din exploatare / 3,39 dobânzi plătite (2,37 + 2,52 − 1,50)",
+   "sursa": "raportul pe trimestrul III 2026 (bvb.ro, 20.11.2026), p. 46; raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 28.04.2026), p. 82",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 0.53,
+   "ce": "30.09.2026: 423,67 datorii / 795,11 capitaluri (pe cele atribuibile, 0,542); la 31.12.2025, înainte de ofertă, 2,31",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 20.11.2026), p. 42–43",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 2.84,
+   "ce": "30.09.2026: 910,77 active curente / 321,19 datorii curente; din active, 458,3 mil. numerar și depozite",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 20.11.2026), p. 42–43",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": 6.32,
+   "ce": "30.09.2026: 6,56 × 0,4837 + 3,26 × 0,1371 + 6,72 × 0,1079 + 1,05 × 1,8767 (capitalul de lucru 589,58, rezultatul reportat 167,13 și profitul din exploatare pe 12 luni 131,55, la activele totale 1.218,79; capitalurile la datoriile totale)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 20.11.2026), p. 42–43; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "fără rating de credit al firmei (căutat „rating” pe tot textul raportului anual 2025 și al raportului pe trimestrul III 2026: numai ratingul țării)",
+   "bine": null,
+   "sursa": "raportul anual 2025 (bvb.ro, 28.04.2026) și raportul pe trimestrul III 2026 (bvb.ro, 20.11.2026), tot textul",
+   "zi": "4.12.2026"
+  },
+  "24": {
+   "valoare": 99.7,
+   "cifra": "99,7% din creditele bancare în euro la 31.12.2025 (96,69 din 96,95 mil. lei), leasingul 9,7 din 10,2 mil. în euro; fără acoperire („Societatea nu utilizează instrumente derivate sau instrumente de hedging”). La 30.09.2026, creditele de investiții în euro sunt 55,2 din 75,6 mil. (73%), plus linia Unicredit de 10 mil. euro (15,7 mil. trase, în euro sau în lei). Activele în euro (62,9 mil., mai ales împrumuturile la părțile afiliate) și exportul (~32% din vânzări) acoperă o parte: regula nu face deosebirea, ca la TTS",
+   "sursa": "raportul anual 2025 (bvb.ro, 28.04.2026), p. 123; raportul pe trimestrul III 2026 (bvb.ro, 20.11.2026), p. 6 și 64",
+   "zi": "31.12.2025"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "numerar_liber": {
+    "2023": 80.85,
+    "2024": 1.16,
+    "2025": 30.91
+   },
+   "filiale": {
+    "2023": 12.89,
+    "2024": 14.67,
+    "2025": 68.26
+   },
+   "dividende_platite": 27.39,
+   "sursa": "compania singură: numerarul net din exploatare − plățile pentru imobilizări corporale și necorporale (2023 și 2024, situațiile IFRS-UE ale companiei pe 2022–2024, electroalfa.ro, „IPO”, p. 9: 87.576.233 − 6.730.222 și 30.670.369 − 29.508.084; 2025, situațiile individuale OMFP 1802, electroalfa.ro, p. 12: 42.745.166 − 11.920.830 + 86.774 vânzări). Filialele și asociații, cu împrumuturile la părțile afiliate și contribuția la proiectul imobiliar Alfa Land (hotărârea autorului, 4.12.2026: intră, ca împrumutul Parmafood la AQ): 2023, 5.139.616 împrumuturi − 3.673.915 rambursări + 11.427.200 proiectul imobiliar; 2024, 5.756.103 + 8.668.164 + 245.000 acțiuni (SGB-Electroalfa); 2025, 64.915.798 − 1.849.430 + 4.682.556 + 510.000 acțiuni. Din soldul de 101,5 mil. la 31.12.2025 (RA 2025, p. 126–128), 39,5 mil. la Electro Alfa Servicii Inginerie, „cu scopul de finanțare a achizițiilor” Elcomex și Spiact, pe care EAI le-a cumpărat apoi; 26,8 la Alfa Land Rezidential Park (acționarul majoritar, asociat); 26,0 la asociatul SGB-Electroalfa; pe 9 luni 2026 s-au rambursat 39,1 mil. (T3 2026, p. 46). Fără ele, pe 3 ani ar ieși +112,2 mil., deci +2. Dividendele plătite: 7.544.441 + 6.173.144 + 13.673.086 = 27.390.671 (aceleași fluxuri). Situațiile pe 2025 sunt pe regulile românești, cele pe 2023–2024 pe IFRS: fluxul de numerar se schimbă puțin între ele",
+   "zi": "2025"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni la 30.09.2026, ca P/E-ul; capitalurile la 30.09.2026, după oferta din februarie 2026 (ROE-ul pe 2025, pe capitalurile de dinainte, era 47,6%: nu se compară)"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1, veniturile ca la rândul 2; marja urcă din producția de echipamente (profitul din exploatare al segmentului, 43,2 mil. pe 9 luni 2026) și din EPC, cu filialele cumpărate în 2026 (raportul pe trimestrul III 2026, p. 6)"
+  },
+  "30": {
+   "cifra": "Gheorghe Ciubotaru are 52,00% și Electro Alfa Management S.R.L. 13,00% (30.09.2026; la 31.12.2025, 80% și 20%); în 2024 și 2025 s-au plătit dividende (6,2 și 13,7 mil.) cu numerarul liber al companiei negativ după împrumuturile la firmele acționarului majoritar și la asociat, iar pe 31.10.2025 s-a aprobat un dividend special de 39,6 mil. din rezultatul reportat, plătit în ianuarie 2026 celor doi acționari de atunci (RA 2025, p. 48–49)",
+   "numerar_liber": {
+    "2024": 1.16,
+    "2025": 30.91
+   },
+   "filiale": {
+    "2024": 14.67,
+    "2025": 68.26
+   },
+   "sursa": "numerarul liber și filialele, ca la rândul 26 (hotărârea autorului, 4.12.2026); acționarii, raportul pe trimestrul III 2026 (bvb.ro, 20.11.2026), p. 17",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 4.86,
+   "cifra": "4,86% (9.164.229 de acțiuni la persoane fizice, 30.09.2026; 13,9% din acțiunile ofertei)",
+   "sursa": "raportul pe trimestrul III 2026 (bvb.ro, 20.11.2026), p. 17 și 62",
+   "zi": "30.09.2026"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "8": "primul buget al firmei ca listată: bugetul pe 2025 nu e public (firma nu era listată; prospectul nu dă prognoze de profit), deci nimic de comparat. Bugetul pe 2026 (aprobat de AGOA din 29.05.2026) are numai profitul brut, 111 mil.; pentru P/E FWD, profitul net = 111 × 0,84 = 93,24 mil. (ca la CFH; bugete-emitenti.csv). Profitul brut bugetat e sub cel realizat pe 2025 (112,7 mil.: −1,5%)",
+  "9": "niciun buget anterior public, deci niciun raport realizat / bugetat (rândul 8)",
+  "10": "fără rating, deci fără prognoza unei agenții; analiștii, necitiți. Conducerea își menține bugetul EBITDA pe 2026, 133 mil. (conferința din 24.11.2026): e a firmei, nu a analiștilor",
+  "12": "niciun proiect cu cost și termen planificate scrise înainte (hotărârea autorului, 4.12.2026): fabrica SGB-ALFA (aproape 20 mil. euro, inaugurată pe 1.07.2026) e a asociatului; achizițiile din prospect (Spiact, Electro Alfa CM, Elcomex) s-au încheiat în iunie–septembrie 2026, la termenele anunțate, dar prețul plătit nu s-a comparat cu cel din prospect; parcul de baterii (BESS) se termină în 2027 și se vinde",
+  "14": "niciun an încheiat la bursă (listată pe 3.03.2026), deci nicio mediană. Ca reper, nu ca mediană: la prețul ofertei (8,85 lei), pe acțiunile de după ofertă, P/E pe 2025 era 16,71 (1.668,6 / 99,9)",
+  "15": "niciun an încheiat la bursă (listată pe 3.03.2026), deci nicio mediană; capitalurile de dinainte de ofertă (209,8 mil. la 31.12.2025) nu se compară cu cele de după (781,5)",
+  "27": "o singură plată pe bvb.ro (0,21 lei, ex 29.06.2026, 39,6 mil., din profitul pe 2023 și 2024), deci fără media celor 3 ani dinainte (hotărârea autorului, 4.12.2026). Dividendele de dinainte de listare, plătite celor doi acționari de atunci (4,2 mil. pe 2023, 19,1 pe 2024, 39,6 aprobați pe 31.10.2025; RA 2025, p. 48–49), nu sunt pe bvb.ro; ca informație, 39,6 față de media 21,0 a anilor cu distribuire: +88,8%"
+ }
+}

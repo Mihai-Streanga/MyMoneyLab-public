@@ -1,0 +1,3021 @@
+{
+ "sedinta": "2026-11-09",
+ "zi_seara": "2026-11-06",
+ "intreaga": true,
+ "reduceri": [
+  "0",
+  "0.001",
+  "0.0025",
+  "0.005",
+  "0.01"
+ ],
+ "emisiuni": [
+  {
+   "simbol": "R2706A",
+   "zile": 135,
+   "prezis_desch": [
+    85,
+    30,
+    13,
+    2,
+    0
+   ],
+   "prezis_in_zi": [
+    101,
+    56,
+    29,
+    6,
+    0
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2706B",
+   "zile": 135,
+   "prezis_desch": [
+    88,
+    37,
+    26,
+    10,
+    1
+   ],
+   "prezis_in_zi": [
+    107,
+    63,
+    43,
+    19,
+    3
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2707B",
+   "zile": 133,
+   "prezis_desch": [
+    80,
+    31,
+    16,
+    4,
+    0
+   ],
+   "prezis_in_zi": [
+    92,
+    51,
+    33,
+    11,
+    0
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     false,
+     0,
+     130
+    ],
+    [
+     false,
+     0,
+     130
+    ],
+    [
+     false,
+     0,
+     130
+    ],
+    [
+     false,
+     0,
+     130
+    ],
+    [
+     false,
+     0,
+     130
+    ]
+   ]
+  },
+  {
+   "simbol": "R2707C",
+   "zile": 134,
+   "prezis_desch": [
+    96,
+    54,
+    32,
+    12,
+    1
+   ],
+   "prezis_in_zi": [
+    108,
+    85,
+    45,
+    21,
+    5
+   ],
+   "desch": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2708A",
+   "zile": 133,
+   "prezis_desch": [
+    80,
+    38,
+    18,
+    6,
+    0
+   ],
+   "prezis_in_zi": [
+    95,
+    53,
+    28,
+    11,
+    2
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2708B",
+   "zile": 133,
+   "prezis_desch": [
+    60,
+    25,
+    18,
+    3,
+    0
+   ],
+   "prezis_in_zi": [
+    83,
+    42,
+    27,
+    10,
+    1
+   ],
+   "desch": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     false,
+     26,
+     118
+    ],
+    [
+     false,
+     3,
+     118
+    ]
+   ]
+  },
+  {
+   "simbol": "R2709A",
+   "zile": 134,
+   "prezis_desch": [
+    76,
+    34,
+    23,
+    6,
+    0
+   ],
+   "prezis_in_zi": [
+    96,
+    56,
+    38,
+    18,
+    1
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     false,
+     9,
+     121
+    ],
+    [
+     false,
+     8,
+     121
+    ],
+    [
+     false,
+     6,
+     121
+    ],
+    [
+     false,
+     4,
+     121
+    ],
+    [
+     false,
+     0,
+     121
+    ]
+   ]
+  },
+  {
+   "simbol": "R2709B",
+   "zile": 133,
+   "prezis_desch": [
+    73,
+    41,
+    26,
+    6,
+    0
+   ],
+   "prezis_in_zi": [
+    97,
+    60,
+    41,
+    9,
+    0
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2710A",
+   "zile": 134,
+   "prezis_desch": [
+    88,
+    47,
+    35,
+    6,
+    0
+   ],
+   "prezis_in_zi": [
+    105,
+    72,
+    59,
+    13,
+    0
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2710B",
+   "zile": 133,
+   "prezis_desch": [
+    78,
+    40,
+    24,
+    6,
+    0
+   ],
+   "prezis_in_zi": [
+    102,
+    68,
+    46,
+    13,
+    2
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2712A",
+   "zile": 133,
+   "prezis_desch": [
+    48,
+    23,
+    17,
+    13,
+    2
+   ],
+   "prezis_in_zi": [
+    59,
+    34,
+    25,
+    18,
+    2
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2712D",
+   "zile": 133,
+   "prezis_desch": [
+    70,
+    32,
+    22,
+    6,
+    0
+   ],
+   "prezis_in_zi": [
+    79,
+    42,
+    32,
+    13,
+    2
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2801A",
+   "zile": 133,
+   "prezis_desch": [
+    53,
+    27,
+    21,
+    9,
+    2
+   ],
+   "prezis_in_zi": [
+    62,
+    38,
+    29,
+    13,
+    4
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     false,
+     14,
+     96
+    ],
+    [
+     false,
+     10,
+     96
+    ],
+    [
+     false,
+     4,
+     96
+    ],
+    [
+     false,
+     3,
+     96
+    ],
+    [
+     false,
+     2,
+     96
+    ]
+   ]
+  },
+  {
+   "simbol": "R2801B",
+   "zile": 133,
+   "prezis_desch": [
+    70,
+    33,
+    14,
+    7,
+    0
+   ],
+   "prezis_in_zi": [
+    80,
+    58,
+    31,
+    18,
+    4
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2802A",
+   "zile": 133,
+   "prezis_desch": [
+    67,
+    25,
+    15,
+    3,
+    1
+   ],
+   "prezis_in_zi": [
+    88,
+    49,
+    33,
+    11,
+    2
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     false,
+     32,
+     128
+    ],
+    [
+     false,
+     22,
+     128
+    ],
+    [
+     false,
+     11,
+     128
+    ],
+    [
+     false,
+     4,
+     128
+    ],
+    [
+     false,
+     1,
+     128
+    ]
+   ]
+  },
+  {
+   "simbol": "R2802B",
+   "zile": 133,
+   "prezis_desch": [
+    59,
+    31,
+    22,
+    14,
+    2
+   ],
+   "prezis_in_zi": [
+    65,
+    38,
+    28,
+    18,
+    4
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2802C",
+   "zile": 133,
+   "prezis_desch": [
+    44,
+    25,
+    20,
+    12,
+    6
+   ],
+   "prezis_in_zi": [
+    46,
+    31,
+    27,
+    18,
+    7
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2803A",
+   "zile": 133,
+   "prezis_desch": [
+    53,
+    21,
+    18,
+    5,
+    0
+   ],
+   "prezis_in_zi": [
+    72,
+    41,
+    29,
+    8,
+    0
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2803B",
+   "zile": 133,
+   "prezis_desch": [
+    64,
+    31,
+    24,
+    12,
+    2
+   ],
+   "prezis_in_zi": [
+    77,
+    40,
+    29,
+    15,
+    2
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     false,
+     22,
+     101
+    ],
+    [
+     false,
+     15,
+     101
+    ],
+    [
+     false,
+     7,
+     101
+    ],
+    [
+     false,
+     1,
+     101
+    ]
+   ]
+  },
+  {
+   "simbol": "R2803C",
+   "zile": 133,
+   "prezis_desch": [
+    55,
+    31,
+    23,
+    13,
+    6
+   ],
+   "prezis_in_zi": [
+    62,
+    38,
+    32,
+    20,
+    7
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2804A",
+   "zile": 133,
+   "prezis_desch": [
+    50,
+    31,
+    23,
+    14,
+    1
+   ],
+   "prezis_in_zi": [
+    61,
+    38,
+    29,
+    19,
+    2
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     false,
+     15,
+     98
+    ],
+    [
+     false,
+     13,
+     98
+    ],
+    [
+     false,
+     9,
+     98
+    ],
+    [
+     false,
+     2,
+     98
+    ],
+    [
+     false,
+     1,
+     98
+    ]
+   ]
+  },
+  {
+   "simbol": "R2804B",
+   "zile": 133,
+   "prezis_desch": [
+    87,
+    24,
+    12,
+    5,
+    0
+   ],
+   "prezis_in_zi": [
+    108,
+    58,
+    32,
+    9,
+    2
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2804C",
+   "zile": 134,
+   "prezis_desch": [
+    76,
+    37,
+    29,
+    19,
+    2
+   ],
+   "prezis_in_zi": [
+    91,
+    67,
+    53,
+    36,
+    8
+   ],
+   "desch": [
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     false,
+     37,
+     122
+    ],
+    [
+     false,
+     28,
+     122
+    ],
+    [
+     false,
+     8,
+     122
+    ]
+   ]
+  },
+  {
+   "simbol": "R2805A",
+   "zile": 133,
+   "prezis_desch": [
+    36,
+    19,
+    18,
+    13,
+    7
+   ],
+   "prezis_in_zi": [
+    38,
+    25,
+    22,
+    16,
+    8
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2805B",
+   "zile": 120,
+   "prezis_desch": [
+    57,
+    25,
+    22,
+    13,
+    2
+   ],
+   "prezis_in_zi": [
+    62,
+    37,
+    31,
+    19,
+    4
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2805C",
+   "zile": 120,
+   "prezis_desch": [
+    44,
+    25,
+    23,
+    17,
+    8
+   ],
+   "prezis_in_zi": [
+    54,
+    34,
+    28,
+    19,
+    10
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2806A",
+   "zile": 94,
+   "prezis_desch": [
+    36,
+    16,
+    11,
+    6,
+    3
+   ],
+   "prezis_in_zi": [
+    38,
+    23,
+    20,
+    12,
+    7
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2806B",
+   "zile": 95,
+   "prezis_desch": [
+    39,
+    15,
+    8,
+    3,
+    0
+   ],
+   "prezis_in_zi": [
+    45,
+    22,
+    14,
+    5,
+    1
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2807A",
+   "zile": 81,
+   "prezis_desch": [
+    32,
+    15,
+    14,
+    13,
+    8
+   ],
+   "prezis_in_zi": [
+    36,
+    18,
+    17,
+    16,
+    11
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2807B",
+   "zile": 81,
+   "prezis_desch": [
+    38,
+    19,
+    16,
+    5,
+    1
+   ],
+   "prezis_in_zi": [
+    51,
+    30,
+    23,
+    11,
+    4
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2808A",
+   "zile": 56,
+   "prezis_desch": [
+    19,
+    8,
+    7,
+    7,
+    6
+   ],
+   "prezis_in_zi": [
+    19,
+    9,
+    8,
+    8,
+    6
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2808B",
+   "zile": 56,
+   "prezis_desch": [
+    30,
+    8,
+    4,
+    2,
+    1
+   ],
+   "prezis_in_zi": [
+    37,
+    19,
+    12,
+    4,
+    2
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2809A",
+   "zile": 36,
+   "prezis_desch": [
+    14,
+    7,
+    6,
+    5,
+    5
+   ],
+   "prezis_in_zi": [
+    15,
+    8,
+    7,
+    5,
+    5
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2809B",
+   "zile": 36,
+   "prezis_desch": [
+    17,
+    6,
+    3,
+    1,
+    1
+   ],
+   "prezis_in_zi": [
+    20,
+    12,
+    10,
+    4,
+    4
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2810A",
+   "zile": 16,
+   "prezis_desch": [
+    12,
+    5,
+    3,
+    1,
+    0
+   ],
+   "prezis_in_zi": [
+    13,
+    5,
+    4,
+    2,
+    0
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     false,
+     2,
+     15
+    ],
+    [
+     false,
+     2,
+     15
+    ],
+    [
+     false,
+     1,
+     15
+    ],
+    [
+     false,
+     1,
+     15
+    ]
+   ]
+  },
+  {
+   "simbol": "R2810B",
+   "zile": 16,
+   "prezis_desch": [
+    8,
+    2,
+    0,
+    0,
+    0
+   ],
+   "prezis_in_zi": [
+    11,
+    6,
+    3,
+    1,
+    0
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     false,
+     5,
+     17
+    ],
+    [
+     false,
+     4,
+     17
+    ],
+    [
+     false,
+     3,
+     17
+    ],
+    [
+     false,
+     2,
+     17
+    ],
+    [
+     false,
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "simbol": "R2906A",
+   "zile": 134,
+   "prezis_desch": [
+    26,
+    12,
+    12,
+    10,
+    6
+   ],
+   "prezis_in_zi": [
+    29,
+    16,
+    15,
+    12,
+    6
+   ],
+   "desch": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2907A",
+   "zile": 134,
+   "prezis_desch": [
+    41,
+    22,
+    17,
+    9,
+    4
+   ],
+   "prezis_in_zi": [
+    42,
+    27,
+    19,
+    11,
+    7
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2908C",
+   "zile": 121,
+   "prezis_desch": [
+    31,
+    19,
+    15,
+    13,
+    5
+   ],
+   "prezis_in_zi": [
+    33,
+    23,
+    20,
+    17,
+    11
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2909A",
+   "zile": 128,
+   "prezis_desch": [
+    27,
+    15,
+    12,
+    10,
+    6
+   ],
+   "prezis_in_zi": [
+    28,
+    17,
+    14,
+    12,
+    8
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2910C",
+   "zile": 133,
+   "prezis_desch": [
+    39,
+    21,
+    19,
+    13,
+    7
+   ],
+   "prezis_in_zi": [
+    45,
+    27,
+    25,
+    19,
+    10
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2911A",
+   "zile": 131,
+   "prezis_desch": [
+    33,
+    22,
+    20,
+    16,
+    9
+   ],
+   "prezis_in_zi": [
+    36,
+    26,
+    23,
+    18,
+    10
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R2912C",
+   "zile": 132,
+   "prezis_desch": [
+    23,
+    15,
+    12,
+    11,
+    6
+   ],
+   "prezis_in_zi": [
+    27,
+    16,
+    14,
+    12,
+    7
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3001A",
+   "zile": 133,
+   "prezis_desch": [
+    47,
+    25,
+    22,
+    17,
+    9
+   ],
+   "prezis_in_zi": [
+    52,
+    30,
+    26,
+    20,
+    11
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3002A",
+   "zile": 133,
+   "prezis_desch": [
+    66,
+    28,
+    15,
+    2,
+    0
+   ],
+   "prezis_in_zi": [
+    110,
+    79,
+    46,
+    14,
+    0
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     false,
+     50,
+     134
+    ],
+    [
+     false,
+     31,
+     134
+    ],
+    [
+     false,
+     11,
+     134
+    ],
+    [
+     false,
+     3,
+     134
+    ],
+    [
+     false,
+     0,
+     134
+    ]
+   ]
+  },
+  {
+   "simbol": "R3002C",
+   "zile": 133,
+   "prezis_desch": [
+    24,
+    13,
+    13,
+    8,
+    3
+   ],
+   "prezis_in_zi": [
+    25,
+    15,
+    15,
+    11,
+    7
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3003A",
+   "zile": 133,
+   "prezis_desch": [
+    68,
+    31,
+    22,
+    12,
+    1
+   ],
+   "prezis_in_zi": [
+    95,
+    59,
+    46,
+    20,
+    1
+   ],
+   "desch": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3003C",
+   "zile": 132,
+   "prezis_desch": [
+    26,
+    15,
+    14,
+    10,
+    6
+   ],
+   "prezis_in_zi": [
+    28,
+    17,
+    16,
+    11,
+    7
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3004A",
+   "zile": 133,
+   "prezis_desch": [
+    79,
+    37,
+    28,
+    11,
+    2
+   ],
+   "prezis_in_zi": [
+    91,
+    55,
+    45,
+    24,
+    4
+   ],
+   "desch": [
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3004C",
+   "zile": 132,
+   "prezis_desch": [
+    28,
+    14,
+    13,
+    10,
+    8
+   ],
+   "prezis_in_zi": [
+    34,
+    19,
+    18,
+    15,
+    11
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3005A",
+   "zile": 133,
+   "prezis_desch": [
+    58,
+    25,
+    23,
+    15,
+    11
+   ],
+   "prezis_in_zi": [
+    63,
+    35,
+    32,
+    22,
+    15
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3005C",
+   "zile": 114,
+   "prezis_desch": [
+    12,
+    5,
+    4,
+    4,
+    4
+   ],
+   "prezis_in_zi": [
+    12,
+    8,
+    7,
+    6,
+    5
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3006A",
+   "zile": 92,
+   "prezis_desch": [
+    17,
+    9,
+    9,
+    8,
+    7
+   ],
+   "prezis_in_zi": [
+    18,
+    11,
+    11,
+    10,
+    7
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3007A",
+   "zile": 80,
+   "prezis_desch": [
+    13,
+    10,
+    9,
+    9,
+    8
+   ],
+   "prezis_in_zi": [
+    13,
+    10,
+    9,
+    9,
+    8
+   ],
+   "desch": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "in_zi": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "dimineata": [
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "simbol": "R3008A",
+   "zile": 55,
+   "prezis_desch": [
+    11,
+    5,
+    5,
+    5,
+    4
+   ],
+   "prezis_in_zi": [
+    11,
+    5,
+    5,
+    5,
+    5
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3009A",
+   "zile": 36,
+   "prezis_desch": [
+    6,
+    2,
+    2,
+    2,
+    2
+   ],
+   "prezis_in_zi": [
+    6,
+    3,
+    3,
+    3,
+    3
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3010A",
+   "zile": 8,
+   "prezis_desch": [
+    6,
+    3,
+    2,
+    2,
+    0
+   ],
+   "prezis_in_zi": [
+    6,
+    6,
+    4,
+    3,
+    2
+   ],
+   "desch": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "in_zi": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "dimineata": [
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "simbol": "R3106A",
+   "zile": 133,
+   "prezis_desch": [
+    73,
+    33,
+    26,
+    13,
+    2
+   ],
+   "prezis_in_zi": [
+    91,
+    57,
+    44,
+    26,
+    7
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     false,
+     43,
+     123
+    ],
+    [
+     false,
+     27,
+     123
+    ],
+    [
+     false,
+     16,
+     123
+    ],
+    [
+     false,
+     2,
+     123
+    ]
+   ]
+  },
+  {
+   "simbol": "R3107A",
+   "zile": 132,
+   "prezis_desch": [
+    69,
+    38,
+    32,
+    15,
+    0
+   ],
+   "prezis_in_zi": [
+    92,
+    71,
+    56,
+    32,
+    9
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     false,
+     8,
+     124
+    ],
+    [
+     false,
+     5,
+     124
+    ],
+    [
+     false,
+     3,
+     124
+    ],
+    [
+     false,
+     1,
+     124
+    ],
+    [
+     false,
+     1,
+     124
+    ]
+   ]
+  },
+  {
+   "simbol": "R3108A",
+   "zile": 133,
+   "prezis_desch": [
+    67,
+    35,
+    30,
+    17,
+    6
+   ],
+   "prezis_in_zi": [
+    78,
+    51,
+    43,
+    26,
+    11
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3109A",
+   "zile": 133,
+   "prezis_desch": [
+    77,
+    27,
+    20,
+    12,
+    3
+   ],
+   "prezis_in_zi": [
+    87,
+    42,
+    33,
+    19,
+    5
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     false,
+     31,
+     121
+    ],
+    [
+     false,
+     24,
+     121
+    ],
+    [
+     false,
+     7,
+     121
+    ],
+    [
+     false,
+     3,
+     121
+    ]
+   ]
+  },
+  {
+   "simbol": "R3110A",
+   "zile": 133,
+   "prezis_desch": [
+    65,
+    32,
+    28,
+    18,
+    3
+   ],
+   "prezis_in_zi": [
+    84,
+    62,
+    56,
+    31,
+    7
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     false,
+     14,
+     119
+    ],
+    [
+     false,
+     11,
+     119
+    ],
+    [
+     false,
+     7,
+     119
+    ],
+    [
+     false,
+     4,
+     119
+    ],
+    [
+     false,
+     2,
+     119
+    ]
+   ]
+  },
+  {
+   "simbol": "R3112A",
+   "zile": 133,
+   "prezis_desch": [
+    64,
+    36,
+    29,
+    24,
+    14
+   ],
+   "prezis_in_zi": [
+    76,
+    51,
+    41,
+    34,
+    20
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3201A",
+   "zile": 133,
+   "prezis_desch": [
+    91,
+    65,
+    41,
+    27,
+    8
+   ],
+   "prezis_in_zi": [
+    110,
+    90,
+    74,
+    46,
+    16
+   ],
+   "desch": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     false,
+     59,
+     128
+    ],
+    [
+     false,
+     17,
+     128
+    ]
+   ]
+  },
+  {
+   "simbol": "R3202A",
+   "zile": 134,
+   "prezis_desch": [
+    78,
+    39,
+    28,
+    16,
+    3
+   ],
+   "prezis_in_zi": [
+    98,
+    61,
+    49,
+    31,
+    5
+   ],
+   "desch": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3203A",
+   "zile": 133,
+   "prezis_desch": [
+    86,
+    50,
+    41,
+    19,
+    7
+   ],
+   "prezis_in_zi": [
+    100,
+    79,
+    66,
+    38,
+    15
+   ],
+   "desch": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "dimineata": [
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     false,
+     17,
+     124
+    ]
+   ]
+  },
+  {
+   "simbol": "R3204A",
+   "zile": 134,
+   "prezis_desch": [
+    86,
+    41,
+    28,
+    15,
+    4
+   ],
+   "prezis_in_zi": [
+    106,
+    76,
+    58,
+    32,
+    13
+   ],
+   "desch": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "dimineata": [
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     true,
+     null,
+     null
+    ],
+    [
+     false,
+     64,
+     127
+    ]
+   ]
+  },
+  {
+   "simbol": "R3205A",
+   "zile": 120,
+   "prezis_desch": [
+    35,
+    18,
+    17,
+    14,
+    7
+   ],
+   "prezis_in_zi": [
+    36,
+    21,
+    21,
+    17,
+    8
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3606A",
+   "zile": 93,
+   "prezis_desch": [
+    43,
+    25,
+    22,
+    20,
+    7
+   ],
+   "prezis_in_zi": [
+    47,
+    36,
+    31,
+    24,
+    10
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     false,
+     22,
+     71
+    ],
+    [
+     false,
+     18,
+     71
+    ],
+    [
+     false,
+     15,
+     71
+    ],
+    [
+     false,
+     7,
+     71
+    ],
+    [
+     false,
+     4,
+     71
+    ]
+   ]
+  },
+  {
+   "simbol": "R3607A",
+   "zile": 81,
+   "prezis_desch": [
+    32,
+    20,
+    18,
+    12,
+    10
+   ],
+   "prezis_in_zi": [
+    34,
+    21,
+    19,
+    13,
+    10
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3608A",
+   "zile": 56,
+   "prezis_desch": [
+    32,
+    18,
+    14,
+    8,
+    2
+   ],
+   "prezis_in_zi": [
+    38,
+    29,
+    25,
+    17,
+    8
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": []
+  },
+  {
+   "simbol": "R3609A",
+   "zile": 36,
+   "prezis_desch": [
+    23,
+    9,
+    6,
+    4,
+    2
+   ],
+   "prezis_in_zi": [
+    24,
+    12,
+    9,
+    7,
+    2
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     false,
+     0,
+     30
+    ],
+    [
+     false,
+     0,
+     30
+    ],
+    [
+     false,
+     0,
+     30
+    ],
+    [
+     false,
+     0,
+     30
+    ],
+    [
+     false,
+     0,
+     30
+    ]
+   ]
+  },
+  {
+   "simbol": "R3610A",
+   "zile": 16,
+   "prezis_desch": [
+    9,
+    3,
+    1,
+    1,
+    0
+   ],
+   "prezis_in_zi": [
+    13,
+    11,
+    9,
+    4,
+    1
+   ],
+   "desch": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "in_zi": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dimineata": [
+    [
+     false,
+     0,
+     17
+    ],
+    [
+     false,
+     0,
+     17
+    ],
+    [
+     false,
+     0,
+     17
+    ],
+    [
+     false,
+     0,
+     17
+    ],
+    [
+     false,
+     0,
+     17
+    ]
+   ]
+  }
+ ]
+}

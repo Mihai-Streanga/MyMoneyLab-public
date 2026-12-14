@@ -1,0 +1,25 @@
+Ponderile scorului pe ținta B (câștigul net pe 5 ședințe, cu dobânda și comisioanele dus-întors), după planul din docs/Scor-ponderi-B.md. Exercițiu, netestat; fără verdicte și fără recomandări.
+  Cohorte încheiate: 7: 02.11.2026 → 09.11.2026 (72), 03.11.2026 → 10.11.2026 (73), 04.11.2026 → 11.11.2026 (74), 05.11.2026 → 12.11.2026 (72), 06.11.2026 → 13.11.2026 (72), 09.11.2026 → 16.11.2026 (74), 10.11.2026 → 17.11.2026 (70).
+  Cohorte deschise: 4: ședința 12.11.2026, se încheie 18.11.2026, ședința 13.11.2026, se încheie 19.11.2026, ședința 16.11.2026, se încheie 20.11.2026, ședința 17.11.2026, se încheie 23.11.2026.
+
+B pe cohortă (nefolosit la ponderi): media pe toate; media numai pe cumpărările la referință atinse în s1.
+  02.11.2026: −0,261% pe 72; −0,179% pe 33 atinse; scoase 4 (fără tranzacții între 03.11.2026 și 09.11.2026: R2808A, R2909A, R2912C, R3008A)
+  03.11.2026: −0,275% pe 73; −0,333% pe 34 atinse; scoase 3 (fără tranzacții între 04.11.2026 și 10.11.2026: R2808A, R2909A, R2912C)
+  04.11.2026: −0,289% pe 74; −0,431% pe 47 atinse; scoase 2 (fără tranzacții între 05.11.2026 și 11.11.2026: R2909A, R2912C)
+  05.11.2026: −0,050% pe 72; −0,198% pe 49 atinse; scoase 1 (fără tranzacții între 06.11.2026 și 12.11.2026: R2909A)
+  06.11.2026: +0,119% pe 72; −0,101% pe 38 atinse; scoase 1 (fără tranzacții între 09.11.2026 și 13.11.2026: R2909A)
+  09.11.2026: +0,026% pe 74; −0,126% pe 39 atinse; scoase 2 (fără tranzacții între 10.11.2026 și 16.11.2026: R2906A, R2909A)
+  10.11.2026: +0,098% pe 70; −0,016% pe 40 atinse; scoase 6 (fără tranzacții între 11.11.2026 și 17.11.2026: R2906A, R2907A, R2909A, R3005C, R3008A, R3009A)
+
+Pe componentă: ρ Spearman cu B (media pe cohorte, ponderată cu perechile), perechi, cohorte; pragul zgomotului 2 / √72,0 = 0,236; direcția; ponderea, Σ = 1.
+  y            ρ  +0,460,  507 perechi, 7 cohorte; mai mare e mai bine; ponderea 0,262
+  lichiditate  ρ  +0,028,  507 perechi, 7 cohorte; mai mare e mai bine; ponderea 0,000 (în zgomot)
+  bid_ask      ρ  −0,022,  507 perechi, 7 cohorte; mai mic e mai bine; ponderea 0,000 (în zgomot)
+  curba        ρ  +0,554,  507 perechi, 7 cohorte; mai mare e mai bine; ponderea 0,315 (direcția, din semnul lui ρ)
+  saptamana    ρ  −0,421,  506 perechi, 7 cohorte; mai mic e mai bine; ponderea 0,240 (direcția, din semnul lui ρ)
+  dm           ρ  +0,042,  507 perechi, 7 cohorte; mai mic e mai bine; ponderea 0,000 (în zgomot)
+  fata_de_100  ρ  −0,321,  507 perechi, 7 cohorte; mai mic e mai bine; ponderea 0,183 (direcția, din semnul lui ρ)
+  valoare      ρ  +0,077,  507 perechi, 7 cohorte; –; ponderea 0,000 (în zgomot)
+  volum        ρ  +0,074,  507 perechi, 7 cohorte; –; ponderea 0,000 (în zgomot)
+
+Ponderile se scriu în scor_ponderi.json.

@@ -1,0 +1,45 @@
+{
+  "sursa": "brokerul, Anexa 3A, actualizată la 1 august 2026: comisionul fix p. 1, grila acțiunilor p. 1, ETF BET Patria-Tradeville p. 2, titlurile de stat p. 3, intra-day și ASF p. 4",
+  "profiluri": {
+    "actiuni_bvb": {
+      "nume": "Acțiuni BVB (categoria Standard)",
+      "comision": "0.0038",
+      "comision_aceeasi_zi": "0.0035",
+      "fix_eur": "0.3",
+      "asf_cumparare": "0.0006"
+    },
+    "etf_bvb": {
+      "nume": "ETF-uri BVB (categoria Standard)",
+      "comision": "0.0038",
+      "comision_aceeasi_zi": "0.0035",
+      "fix_eur": "0.3",
+      "asf_cumparare": "0.0004"
+    },
+    "tvbetetf": {
+      "nume": "ETF BET Patria-Tradeville (TVBETETF)",
+      "comision": "0.0035",
+      "comision_aceeasi_zi": "0.0035",
+      "fix_eur": "0.3",
+      "asf_cumparare": "0.0004"
+    },
+    "fidelis_din_2025": {
+      "nume": "Fidelis emis din 2025",
+      "comision": "0.001",
+      "comision_aceeasi_zi": null,
+      "fix_eur": "0",
+      "asf_cumparare": "0"
+    }
+  },
+  "eur": {
+    "sursa": "brokerul, Anexa 3A, „Data actualizarii: 20 Martie 2026”, https://cdn.example.com/documents/notificari/2026/Anexa_3A_Taxe_Comisioane_06_04_2026.pdf, citită pe 11.11.2026 (pagina example.com răspunde 403; versiunea din 1 august 2026, docs/broker-Anexa3A-3B.pdf, spune la fel în aceste trei locuri): p. 1, comisionul fix (0,3 EUR, iar 1,46 EUR la instrumentele BVB în EUR) „cu exceptia titlurilor de stat FIDELIS emise incepand cu anul 2025”; p. 3, „Comisionul pentru tranzactiile in lei si euro cu obligatiuni este de 0,2% din valoarea tranzactiei, respectiv de 0,1% pentru tranzactiile cu titluri de stat”; taxa A.S.F. „pentru titluri de stat este de 0%”. Schimbul valutar: Brokerul „nu percepe comisioane proprii”, cursul e al băncii partenere (nepublicat; nu intră în profil)",
+    "profiluri": {
+      "fidelis_eur_din_2025": {
+        "nume": "Fidelis în euro, emis din 2025",
+        "comision": "0.001",
+        "comision_aceeasi_zi": null,
+        "fix_eur": "0",
+        "asf_cumparare": "0"
+      }
+    }
+  }
+}

@@ -1,0 +1,3075 @@
+{
+ "sursa": [
+  "https://bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s={simbol}",
+  "https://bvb.ro/Bilanturi/{simbol}/{simbol}_A_{an}.pdf"
+ ],
+ "citit": "2026-11-22",
+ "nota": "Lei; situațiile individuale; profitul net cu semn. Formula și gardianul: fundamentale_mf.py.",
+ "cifre": [
+  {
+   "simbol": "ALR",
+   "an": 2016,
+   "capitaluri": "1131666599",
+   "profit": "67220024",
+   "datorii_lipsa": "ALR: formular dinamic cu 112 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_A_2016.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2017,
+   "capitaluri": "1379281912",
+   "profit": "317686279",
+   "datorii_lipsa": "ALR: formular dinamic cu 112 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_A_2017.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2018,
+   "capitaluri": "1223644535",
+   "profit": "225956817",
+   "datorii_scurt": "630811897",
+   "datorii_lung": "852170635",
+   "datorii_din": "https://bvb.ro/Bilanturi/ALR/ALR_A_2019.pdf",
+   "datorii_lipsa_in_formular": "ALR: formular dinamic cu 114 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_A_2018.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2019,
+   "capitaluri": "741550823",
+   "profit": "-152901053",
+   "datorii_scurt": "1010022485",
+   "datorii_lung": "301381705",
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_A_2019.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2020,
+   "capitaluri": "1031967483",
+   "profit": "295206223",
+   "datorii_scurt": "465931616",
+   "datorii_lung": "850669020",
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_A_2020.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2021,
+   "capitaluri": "1073192260",
+   "profit": "35209984",
+   "datorii_scurt": "444732994",
+   "datorii_lung": "1024153471",
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_A_2021.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2022,
+   "capitaluri": "1412886956",
+   "profit": "330970599",
+   "datorii_scurt": "1201266454",
+   "datorii_lung": "692725752",
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_A_2022.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2023,
+   "capitaluri": "869365430",
+   "profit": "-539116478",
+   "datorii_scurt": "540998223",
+   "datorii_lung": "1206767518",
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_A_2023.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2024,
+   "capitaluri": "881906206",
+   "profit": "15321476",
+   "datorii_scurt": "572793939",
+   "datorii_lung": "1472851580",
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_A_2024.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2025,
+   "capitaluri": "835274085",
+   "profit": "-45572609",
+   "datorii_scurt": "1474329544",
+   "datorii_lung": "605382389",
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_A_2025.pdf"
+  },
+  {
+   "simbol": "AQ",
+   "an": 2021,
+   "capitaluri": "492673357",
+   "profit": "63308307",
+   "datorii_scurt": "292545551",
+   "datorii_lung": "34549346",
+   "pdf": "https://bvb.ro/Bilanturi/AQ/AQ_A_2021.pdf"
+  },
+  {
+   "simbol": "AQ",
+   "an": 2022,
+   "capitaluri": "486128716",
+   "profit": "78003365",
+   "datorii_scurt": "270768774",
+   "datorii_lung": "91020859",
+   "pdf": "https://bvb.ro/Bilanturi/AQ/AQ_A_2022.pdf"
+  },
+  {
+   "simbol": "AQ",
+   "an": 2023,
+   "capitaluri": "527823873",
+   "profit": "90575223",
+   "datorii_scurt": "320963692",
+   "datorii_lung": "149930189",
+   "pdf": "https://bvb.ro/Bilanturi/AQ/AQ_A_2023.pdf"
+  },
+  {
+   "simbol": "AQ",
+   "an": 2024,
+   "capitaluri": "516843371",
+   "profit": "73951161",
+   "datorii_scurt": "385765894",
+   "datorii_lung": "185947297",
+   "pdf": "https://bvb.ro/Bilanturi/AQ/AQ_A_2024.pdf"
+  },
+  {
+   "simbol": "AQ",
+   "an": 2025,
+   "capitaluri": "495974391",
+   "profit": "38957248",
+   "datorii_scurt": "616991299",
+   "datorii_lung": "234092554",
+   "pdf": "https://bvb.ro/Bilanturi/AQ/AQ_A_2025.pdf"
+  },
+  {
+   "simbol": "AROBS",
+   "an": 2021,
+   "capitaluri": "184707715",
+   "profit": "43199268",
+   "datorii_scurt": "15892296",
+   "datorii_lung": "874938",
+   "pdf": "https://bvb.ro/Bilanturi/AROBS/AROBS_A_2021.pdf"
+  },
+  {
+   "simbol": "AROBS",
+   "an": 2023,
+   "capitaluri": "280835730",
+   "profit": "46488533",
+   "datorii_scurt": "45571394",
+   "datorii_lung": "71236760",
+   "pdf": "https://bvb.ro/Bilanturi/AROBS/AROBS_A_2023.pdf"
+  },
+  {
+   "simbol": "AROBS",
+   "an": 2024,
+   "capitaluri": "456355440",
+   "profit": "30516880",
+   "datorii_scurt": "46090685",
+   "datorii_lung": "58072946",
+   "pdf": "https://bvb.ro/Bilanturi/AROBS/AROBS_A_2024.pdf"
+  },
+  {
+   "simbol": "AROBS",
+   "an": 2025,
+   "capitaluri": "483672723",
+   "profit": "20991921",
+   "datorii_scurt": "53768469",
+   "datorii_lung": "27297036",
+   "pdf": "https://bvb.ro/Bilanturi/AROBS/AROBS_A_2025.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2016,
+   "capitaluri": "409066359",
+   "profit": "30370811",
+   "datorii_scurt": "95707376",
+   "datorii_lung": "18758368",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_A_2016.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2017,
+   "capitaluri": "416877840",
+   "profit": "33558354",
+   "datorii_scurt": "130473898",
+   "datorii_lung": "18172398",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_A_2017.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2018,
+   "capitaluri": "472727315",
+   "profit": "34303788",
+   "datorii_scurt": "173323463",
+   "datorii_lung": "51929363",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_A_2018.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2019,
+   "capitaluri": "496842915",
+   "profit": "30823278",
+   "datorii_scurt": "204256302",
+   "datorii_lung": "82687704",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_A_2019.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2020,
+   "capitaluri": "577272048",
+   "profit": "26388049",
+   "datorii_scurt": "164814761",
+   "datorii_lung": "104611228",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_A_2020.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2021,
+   "capitaluri": "604991800",
+   "profit": "29939404",
+   "datorii_scurt": "184245225",
+   "datorii_lung": "99831284",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_A_2021.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2022,
+   "capitaluri": "641430601",
+   "profit": "38513427",
+   "datorii_scurt": "117564903",
+   "datorii_lung": "88635986",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_A_2022.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2023,
+   "capitaluri": "846964120",
+   "profit": "81088596",
+   "datorii_scurt": "163097169",
+   "datorii_lung": "110845404",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_A_2023.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2024,
+   "capitaluri": "894308823",
+   "profit": "102202828",
+   "datorii_scurt": "212312372",
+   "datorii_lung": "155440935",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_A_2024.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2025,
+   "capitaluri": "932073712",
+   "profit": "51769472",
+   "datorii_scurt": "222539703",
+   "datorii_lung": "218418728",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_A_2025.pdf"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2020,
+   "capitaluri": "30789445",
+   "profit": "1994879",
+   "datorii_scurt": "7074124",
+   "datorii_lung": "32410193",
+   "pdf": "https://bvb.ro/Bilanturi/BNET/BNET_A_2020.pdf"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2021,
+   "capitaluri": "51503195",
+   "profit": "9168718",
+   "datorii_scurt": "16609767",
+   "datorii_lung": "25384333",
+   "pdf": "https://bvb.ro/Bilanturi/BNET/BNET_A_2021.pdf"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2022,
+   "capitaluri": "50353329",
+   "profit": "618891",
+   "datorii_scurt": "44234314",
+   "datorii_lung": "24533589",
+   "pdf": "https://bvb.ro/Bilanturi/BNET/BNET_A_2022.pdf"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2023,
+   "capitaluri": "79837566",
+   "profit": "-8841330",
+   "datorii_scurt": "12967093",
+   "datorii_lung": "39459431",
+   "pdf": "https://bvb.ro/Bilanturi/BNET/BNET_A_2023.pdf"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2024,
+   "capitaluri": "92764764",
+   "profit": "9791750",
+   "datorii_scurt": "7999547",
+   "datorii_lung": "43813543",
+   "pdf": "https://bvb.ro/Bilanturi/BNET/BNET_A_2024.pdf"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2025,
+   "capitaluri": "89733837",
+   "profit": "50987",
+   "datorii_scurt": "25121950",
+   "datorii_lung": "31023990",
+   "pdf": "https://bvb.ro/Bilanturi/BNET/BNET_A_2025.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2016,
+   "capitaluri": "62826576",
+   "profit": "1066310",
+   "datorii_scurt": "41395785",
+   "datorii_lung": "23601",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_A_2016.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2017,
+   "capitaluri": "59296534",
+   "profit": "-4654398",
+   "datorii_scurt": "39203326",
+   "datorii_lung": "74234",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_A_2017.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2018,
+   "capitaluri": "56260408",
+   "profit": "-2804699",
+   "datorii_scurt": "50105887",
+   "datorii_lung": "37176",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_A_2018.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2019,
+   "capitaluri": "64413425",
+   "profit": "8153016",
+   "datorii_scurt": "77467029",
+   "datorii_lung": "0",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_A_2019.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2020,
+   "capitaluri": "68645590",
+   "profit": "1879074",
+   "datorii_scurt": "126281751",
+   "datorii_lung": "0",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_A_2020.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2021,
+   "capitaluri": "89427600",
+   "profit": "22000682",
+   "datorii_lipsa": "BRK: „G. DATORII, total”: numerele rândului ['65'], nu numărul rândului și două valori",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_A_2021.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2022,
+   "capitaluri": "60746079",
+   "profit": "-15161073",
+   "datorii_lipsa": "BRK: „G. DATORII, total”: numerele rândului ['65'], nu numărul rândului și două valori",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_A_2022.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2023,
+   "capitaluri": "54836142",
+   "profit": "382119",
+   "datorii_scurt": "194604623",
+   "datorii_lung": "24560706",
+   "datorii_din": "https://bvb.ro/Bilanturi/BRK/BRK_A_2024.pdf",
+   "datorii_lipsa_in_formular": "BRK: „G. DATORII, total”: numerele rândului ['65', '24.560.706'], nu numărul rândului și două valori",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_A_2023.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2024,
+   "capitaluri": "40071251",
+   "profit": "-6707376",
+   "datorii_scurt": "111524267",
+   "datorii_lung": "24689274",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_A_2024.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2025,
+   "capitaluri": "40554934",
+   "profit": "6426017",
+   "datorii_scurt": "109902722",
+   "datorii_lung": "24817842",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_A_2025.pdf"
+  },
+  {
+   "simbol": "BVB",
+   "an": 2017,
+   "capitaluri": "112444666",
+   "profit": "14246624",
+   "datorii_scurt": "3165718",
+   "datorii_lung": "0",
+   "pdf": "https://bvb.ro/Bilanturi/BVB/BVB_A_2017.pdf"
+  },
+  {
+   "simbol": "BVB",
+   "an": 2018,
+   "capitaluri": "108202319",
+   "profit": "9490411",
+   "datorii_scurt": "3000254",
+   "datorii_lung": "0",
+   "pdf": "https://bvb.ro/Bilanturi/BVB/BVB_A_2018.pdf"
+  },
+  {
+   "simbol": "BVB",
+   "an": 2019,
+   "capitaluri": "106447400",
+   "profit": "6962791",
+   "datorii_scurt": "3428384",
+   "datorii_lung": "265476",
+   "pdf": "https://bvb.ro/Bilanturi/BVB/BVB_A_2019.pdf"
+  },
+  {
+   "simbol": "BVB",
+   "an": 2020,
+   "capitaluri": "108679400",
+   "profit": "9118697",
+   "datorii_scurt": "3125941",
+   "datorii_lung": "122831",
+   "pdf": "https://bvb.ro/Bilanturi/BVB/BVB_A_2020.pdf"
+  },
+  {
+   "simbol": "BVB",
+   "an": 2021,
+   "capitaluri": "108748618",
+   "profit": "8206560",
+   "datorii_scurt": "4798242",
+   "datorii_lung": "2787054",
+   "pdf": "https://bvb.ro/Bilanturi/BVB/BVB_A_2021.pdf"
+  },
+  {
+   "simbol": "BVB",
+   "an": 2022,
+   "capitaluri": "111942389",
+   "profit": "11035706",
+   "datorii_scurt": "5559429",
+   "datorii_lung": "2178465",
+   "pdf": "https://bvb.ro/Bilanturi/BVB/BVB_A_2022.pdf"
+  },
+  {
+   "simbol": "BVB",
+   "an": 2023,
+   "capitaluri": "127776808",
+   "profit": "21830972",
+   "datorii_scurt": "6668247",
+   "datorii_lung": "8923306",
+   "pdf": "https://bvb.ro/Bilanturi/BVB/BVB_A_2023.pdf"
+  },
+  {
+   "simbol": "BVB",
+   "an": 2025,
+   "capitaluri": "122435531",
+   "profit": "8502912",
+   "datorii_scurt": "5486857",
+   "datorii_lung": "9068719",
+   "pdf": "https://bvb.ro/Bilanturi/BVB/BVB_A_2025.pdf"
+  },
+  {
+   "simbol": "CFH",
+   "an": 2025,
+   "capitaluri": "409158710",
+   "profit": "110840081",
+   "datorii_scurt": "190206863",
+   "datorii_lung": "78247602",
+   "pdf": "https://bvb.ro/Bilanturi/CFH/CFH_A_2025.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2016,
+   "capitaluri": "366160825",
+   "profit": "51627557",
+   "datorii_scurt": "118566918",
+   "datorii_lung": "46733495",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_A_2016.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2017,
+   "capitaluri": "404515100",
+   "profit": "38098354",
+   "datorii_scurt": "119677040",
+   "datorii_lung": "39244259",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_A_2017.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2018,
+   "capitaluri": "440152922",
+   "profit": "35428575",
+   "datorii_scurt": "136683741",
+   "datorii_lung": "60224024",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_A_2018.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2019,
+   "capitaluri": "474890563",
+   "profit": "32708709",
+   "datorii_scurt": "112626588",
+   "datorii_lung": "96121622",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_A_2019.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2020,
+   "capitaluri": "487637511",
+   "profit": "13919766",
+   "datorii_scurt": "128258989",
+   "datorii_lung": "80817900",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_A_2020.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2021,
+   "capitaluri": "497344378",
+   "profit": "15058967",
+   "datorii_scurt": "149064065",
+   "datorii_lung": "102292751",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_A_2021.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2022,
+   "capitaluri": "497106073",
+   "profit": "2510594",
+   "datorii_scurt": "147281801",
+   "datorii_lung": "89934825",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_A_2022.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2023,
+   "capitaluri": "504524865",
+   "profit": "7675390",
+   "datorii_scurt": "122726212",
+   "datorii_lung": "38787077",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_A_2023.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2024,
+   "capitaluri": "519728502",
+   "profit": "3324462",
+   "datorii_scurt": "84363082",
+   "datorii_lung": "5292700",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_A_2024.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2025,
+   "capitaluri": "514570311",
+   "profit": "-4782538",
+   "datorii_scurt": "87637302",
+   "datorii_lung": "17558584",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_A_2025.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2016,
+   "capitaluri": "795712631",
+   "profit": "71546604",
+   "datorii_scurt": "51075666",
+   "datorii_lung": "1671210",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_A_2016.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2017,
+   "capitaluri": "658399874",
+   "profit": "74387774",
+   "datorii_lipsa": "COTE: formular dinamic cu 112 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_A_2017.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2018,
+   "capitaluri": "661552409",
+   "profit": "60676014",
+   "datorii_scurt": "59639499",
+   "datorii_lung": "892913",
+   "datorii_din": "https://bvb.ro/Bilanturi/COTE/COTE_A_2019.pdf",
+   "datorii_lipsa_in_formular": "COTE: formular dinamic cu 114 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_A_2018.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2019,
+   "capitaluri": "653810355",
+   "profit": "58876719",
+   "datorii_scurt": "69093992",
+   "datorii_lung": "3582351",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_A_2019.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2020,
+   "capitaluri": "657010568",
+   "profit": "60846759",
+   "datorii_scurt": "60087434",
+   "datorii_lung": "2609459",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_A_2020.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2021,
+   "capitaluri": "667909066",
+   "profit": "51928770",
+   "datorii_scurt": "67087919",
+   "datorii_lung": "3975791",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_A_2021.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2022,
+   "capitaluri": "684096052",
+   "profit": "61663616",
+   "datorii_scurt": "80311550",
+   "datorii_lung": "2060536",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_A_2022.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2023,
+   "capitaluri": "730294931",
+   "profit": "61616539",
+   "datorii_scurt": "70722313",
+   "datorii_lung": "3080067",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_A_2023.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2024,
+   "capitaluri": "730693250",
+   "profit": "49323047",
+   "datorii_scurt": "67563376",
+   "datorii_lung": "1891708",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_A_2024.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2025,
+   "capitaluri": "716903882",
+   "profit": "53760116",
+   "datorii_scurt": "60981609",
+   "datorii_lung": "4702351",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_A_2025.pdf"
+  },
+  {
+   "simbol": "EAI",
+   "an": 2025,
+   "capitaluri": "203909780",
+   "profit": "98276144",
+   "datorii_scurt": "374451709",
+   "datorii_lung": "66715814",
+   "pdf": "https://bvb.ro/Bilanturi/EAI/EAI_A_2025.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2016,
+   "capitaluri": "3901715393",
+   "profit": "265026108",
+   "datorii_lipsa": "EL: formular dinamic cu 112 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_A_2016.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2017,
+   "capitaluri": "3924157517",
+   "profit": "258163916",
+   "datorii_lipsa": "EL: formular dinamic cu 112 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_A_2017.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2018,
+   "capitaluri": "3976788348",
+   "profit": "297973355",
+   "datorii_lipsa": "EL: formular dinamic cu 114 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_A_2018.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2019,
+   "capitaluri": "3988135916",
+   "profit": "257774731",
+   "datorii_scurt": "8988768",
+   "datorii_lung": "1012867",
+   "datorii_din": "https://bvb.ro/Bilanturi/EL/EL_A_2020.pdf",
+   "datorii_lipsa_in_formular": "EL: „G. DATORII, total”: numerele rândului ['69', '1.012.867'], nu numărul rândului și două valori",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_A_2019.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2020,
+   "capitaluri": "4049335556",
+   "profit": "298378536",
+   "datorii_scurt": "45528183",
+   "datorii_lung": "485741",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_A_2020.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2021,
+   "capitaluri": "4123508400",
+   "profit": "321819884",
+   "datorii_scurt": "170550436",
+   "datorii_lung": "118456",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_A_2021.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2022,
+   "capitaluri": "3996376489",
+   "profit": "24304885",
+   "datorii_scurt": "250409588",
+   "datorii_lung": "100054049",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_A_2022.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2023,
+   "capitaluri": "3980498075",
+   "profit": "23940838",
+   "datorii_scurt": "481531614",
+   "datorii_lung": "3989638",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_A_2023.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2024,
+   "capitaluri": "4009798664",
+   "profit": "69323757",
+   "datorii_scurt": "737701351",
+   "datorii_lung": "16651733",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_A_2024.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2025,
+   "capitaluri": "4042615600",
+   "profit": "93052989",
+   "datorii_scurt": "580325376",
+   "datorii_lung": "2546720484",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_A_2025.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2016,
+   "capitaluri": "72500220",
+   "profit": "16577153",
+   "datorii_scurt": "29313158",
+   "datorii_lung": "1188214",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_A_2016.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2017,
+   "capitaluri": "64804810",
+   "profit": "12874619",
+   "datorii_scurt": "39294574",
+   "datorii_lung": "871357",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_A_2017.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2018,
+   "capitaluri": "62983415",
+   "profit": "12258120",
+   "datorii_scurt": "60262670",
+   "datorii_lung": "528095",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_A_2018.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2019,
+   "capitaluri": "74196486",
+   "profit": "2036989",
+   "datorii_scurt": "68791657",
+   "datorii_lung": "11651506",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_A_2019.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2020,
+   "capitaluri": "58212856",
+   "profit": "-12411167",
+   "datorii_scurt": "67631904",
+   "datorii_lung": "7569150",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_A_2020.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2021,
+   "capitaluri": "47380755",
+   "profit": "-11849219",
+   "datorii_scurt": "64294312",
+   "datorii_lung": "19246023",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_A_2021.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2022,
+   "capitaluri": "55613196",
+   "profit": "-10569929",
+   "datorii_scurt": "47627357",
+   "datorii_lung": "12938376",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_A_2022.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2023,
+   "capitaluri": "45639849",
+   "profit": "-10091272",
+   "datorii_scurt": "47979800",
+   "datorii_lung": "6165143",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_A_2023.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2024,
+   "capitaluri": "34279141",
+   "profit": "-16756616",
+   "datorii_scurt": "46412628",
+   "datorii_lung": "5316270",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_A_2024.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2025,
+   "capitaluri": "26930578",
+   "profit": "-7733305",
+   "datorii_scurt": "59350367",
+   "datorii_lung": "579706",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_A_2025.pdf"
+  },
+  {
+   "simbol": "EVER",
+   "an": 2016,
+   "capitaluri": "1600091750",
+   "profit": "123298021",
+   "datorii_scurt": "36059385",
+   "datorii_lung": "69311794",
+   "pdf": "https://bvb.ro/Bilanturi/SIF2/SIF2_A_2016.pdf"
+  },
+  {
+   "simbol": "EVER",
+   "an": 2017,
+   "capitaluri": "1741607745",
+   "profit": "164786747",
+   "datorii_lipsa": "EVER: formular dinamic cu 105 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/SIF2/SIF2_A_2017.pdf"
+  },
+  {
+   "simbol": "EVER",
+   "an": 2018,
+   "capitaluri": "1749478749",
+   "profit": "50159949",
+   "datorii_lipsa": "EVER: formular dinamic cu 105 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/SIF2/SIF2_A_2018.pdf"
+  },
+  {
+   "simbol": "EVER",
+   "an": 2019,
+   "capitaluri": "2197483849",
+   "profit": "127369627",
+   "datorii_scurt": "42111455",
+   "datorii_lung": "123009077",
+   "datorii_din": "https://bvb.ro/Bilanturi/EVER/EVER_A_2020.pdf",
+   "datorii_lipsa_in_formular": "EVER: formular dinamic cu 105 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/SIF2/SIF2_A_2019.pdf"
+  },
+  {
+   "simbol": "EVER",
+   "an": 2020,
+   "capitaluri": "1999035128",
+   "profit": "5827026",
+   "datorii_scurt": "43080337",
+   "datorii_lung": "91649349",
+   "pdf": "https://bvb.ro/Bilanturi/EVER/EVER_A_2020.pdf"
+  },
+  {
+   "simbol": "EVER",
+   "an": 2021,
+   "capitaluri": "2382938530",
+   "profit": "46388634",
+   "datorii_scurt": "37726236",
+   "datorii_lung": "128440319",
+   "pdf": "https://bvb.ro/Bilanturi/EVER/EVER_A_2021.pdf"
+  },
+  {
+   "simbol": "EVER",
+   "an": 2022,
+   "capitaluri": "2214632163",
+   "profit": "82853635",
+   "datorii_lipsa": "EVER: formular dinamic cu 105 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/EVER/EVER_A_2022.pdf"
+  },
+  {
+   "simbol": "EVER",
+   "an": 2023,
+   "capitaluri": "2662854639",
+   "profit": "124733425",
+   "datorii_lipsa": "EVER: formular dinamic cu 105 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/EVER/EVER_A_2023.pdf"
+  },
+  {
+   "simbol": "EVER",
+   "an": 2024,
+   "capitaluri": "2982415623",
+   "profit": "126530269",
+   "datorii_scurt": "125393431",
+   "datorii_lung": "283556802",
+   "datorii_din": "https://bvb.ro/Bilanturi/EVER/EVER_A_2025.pdf",
+   "datorii_lipsa_in_formular": "EVER: formular dinamic cu 105 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/EVER/EVER_A_2024.pdf"
+  },
+  {
+   "simbol": "EVER",
+   "an": 2025,
+   "capitaluri": "3593922347",
+   "profit": "258300238",
+   "datorii_scurt": "204224337",
+   "datorii_lung": "373708934",
+   "pdf": "https://bvb.ro/Bilanturi/EVER/EVER_A_2025.pdf"
+  },
+  {
+   "simbol": "FP",
+   "an": 2018,
+   "capitaluri": "9828445857",
+   "profit": "935091985",
+   "datorii_lipsa": "FP: „G. DATORII, total”: numerele rândului ['65'], nu numărul rândului și două valori",
+   "pdf": "https://bvb.ro/Bilanturi/FP/FP_A_2018.pdf"
+  },
+  {
+   "simbol": "FP",
+   "an": 2019,
+   "capitaluri": "11871451986",
+   "profit": "3129870912",
+   "datorii_lipsa": "FP: „G. DATORII, total”: numerele rândului ['65'], nu numărul rândului și două valori",
+   "pdf": "https://bvb.ro/Bilanturi/FP/FP_A_2019.pdf"
+  },
+  {
+   "simbol": "FP",
+   "an": 2020,
+   "capitaluri": "10266919426",
+   "profit": "-102978968",
+   "datorii_lipsa": "FP: „G. DATORII, total”: numerele rândului ['65'], nu numărul rândului și două valori",
+   "pdf": "https://bvb.ro/Bilanturi/FP/FP_A_2020.pdf"
+  },
+  {
+   "simbol": "FP",
+   "an": 2021,
+   "capitaluri": "13757547908",
+   "profit": "5012644707",
+   "datorii_lipsa": "FP: „G. DATORII, total”: numerele rândului ['65'], nu numărul rândului și două valori",
+   "pdf": "https://bvb.ro/Bilanturi/FP/FP_A_2021.pdf"
+  },
+  {
+   "simbol": "FP",
+   "an": 2022,
+   "capitaluri": "14569543542",
+   "profit": "2769448871",
+   "datorii_lipsa": "FP: „G. DATORII, total”: numerele rândului ['65'], nu numărul rândului și două valori",
+   "pdf": "https://bvb.ro/Bilanturi/FP/FP_A_2022.pdf"
+  },
+  {
+   "simbol": "FP",
+   "an": 2023,
+   "capitaluri": "2342179292",
+   "profit": "-904097086",
+   "datorii_lipsa": "FP: „G. DATORII, total”: numerele rândului ['65'], nu numărul rândului și două valori",
+   "pdf": "https://bvb.ro/Bilanturi/FP/FP_A_2023.pdf"
+  },
+  {
+   "simbol": "FP",
+   "an": 2024,
+   "capitaluri": "2162116720",
+   "profit": "251532566",
+   "datorii_lipsa": "FP: „G. DATORII, total”: numerele rândului ['65'], nu numărul rândului și două valori",
+   "pdf": "https://bvb.ro/Bilanturi/FP/FP_A_2024.pdf"
+  },
+  {
+   "simbol": "FP",
+   "an": 2025,
+   "capitaluri": "2344461607",
+   "profit": "449911570",
+   "datorii_lipsa": "FP: „G. DATORII, total”: numerele rândului ['65'], nu numărul rândului și două valori",
+   "pdf": "https://bvb.ro/Bilanturi/FP/FP_A_2025.pdf"
+  },
+  {
+   "simbol": "GREEN",
+   "an": 2024,
+   "capitaluri": "617742447",
+   "profit": "795185",
+   "datorii_scurt": "7784137",
+   "datorii_lung": "27580969",
+   "datorii_din": "https://bvb.ro/Bilanturi/GREEN/GREEN_A_2025.pdf",
+   "datorii_lipsa_in_formular": "GREEN: formularul 10: „TOTAL (rd. …)” lipsește sub „D. DATORII”",
+   "pdf": "https://bvb.ro/Bilanturi/GREEN/GREEN_A_2024.pdf"
+  },
+  {
+   "simbol": "GREEN",
+   "an": 2025,
+   "capitaluri": "595533218",
+   "profit": "2050345",
+   "datorii_scurt": "10563522",
+   "datorii_lung": "27986190",
+   "pdf": "https://bvb.ro/Bilanturi/GREEN/GREEN_A_2025.pdf"
+  },
+  {
+   "simbol": "H2O",
+   "an": 2023,
+   "capitaluri": "25037000997",
+   "profit": "6352326530",
+   "datorii_scurt": "849021631",
+   "datorii_lung": "1988814827",
+   "pdf": "https://bvb.ro/Bilanturi/H2O/H2O_A_2023.pdf"
+  },
+  {
+   "simbol": "H2O",
+   "an": 2024,
+   "capitaluri": "22816427630",
+   "profit": "4071551582",
+   "datorii_scurt": "904863102",
+   "datorii_lung": "1914358724",
+   "pdf": "https://bvb.ro/Bilanturi/H2O/H2O_A_2024.pdf"
+  },
+  {
+   "simbol": "H2O",
+   "an": 2025,
+   "capitaluri": "22110557156",
+   "profit": "3337517121",
+   "datorii_scurt": "1314359266",
+   "datorii_lung": "1777025403",
+   "pdf": "https://bvb.ro/Bilanturi/H2O/H2O_A_2025.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2016,
+   "capitaluri": "390776564",
+   "profit": "29610138",
+   "datorii_lipsa": "IMP: formular dinamic cu 112 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_A_2016.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2017,
+   "capitaluri": "431854275",
+   "profit": "52306703",
+   "datorii_lipsa": "IMP: formular dinamic cu 112 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_A_2017.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2018,
+   "capitaluri": "448866396",
+   "profit": "19986942",
+   "datorii_scurt": "42567435",
+   "datorii_lung": "138538640",
+   "datorii_din": "https://bvb.ro/Bilanturi/IMP/IMP_A_2019.pdf",
+   "datorii_lipsa_in_formular": "IMP: formular dinamic cu 114 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_A_2018.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2019,
+   "capitaluri": "585680943",
+   "profit": "154139395",
+   "datorii_scurt": "11035644",
+   "datorii_lung": "162104838",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_A_2019.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2020,
+   "capitaluri": "637082531",
+   "profit": "69246678",
+   "datorii_scurt": "15366412",
+   "datorii_lung": "204207209",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_A_2020.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2021,
+   "capitaluri": "700566695",
+   "profit": "64849401",
+   "datorii_scurt": "203050784",
+   "datorii_lung": "162833924",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_A_2021.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2022,
+   "capitaluri": "841180399",
+   "profit": "63325831",
+   "datorii_scurt": "162457719",
+   "datorii_lung": "326178373",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_A_2022.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2023,
+   "capitaluri": "883675740",
+   "profit": "42492358",
+   "datorii_scurt": "206522883",
+   "datorii_lung": "337219181",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_A_2023.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2024,
+   "capitaluri": "971915526",
+   "profit": "88239915",
+   "datorii_scurt": "152715896",
+   "datorii_lung": "262048417",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_A_2024.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2025,
+   "capitaluri": "1072459207",
+   "profit": "101132930",
+   "datorii_scurt": "97241560",
+   "datorii_lung": "155927646",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_A_2025.pdf"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2016,
+   "capitaluri": "1429195054",
+   "profit": "101271377",
+   "datorii_scurt": "63473025",
+   "datorii_lung": "122077335",
+   "pdf": "https://bvb.ro/Bilanturi/SIF5/SIF5_A_2016.pdf"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2017,
+   "capitaluri": "1606478617",
+   "profit": "74303964",
+   "datorii_scurt": "54137066",
+   "datorii_lung": "150531920",
+   "datorii_din": "https://bvb.ro/Bilanturi/SIF5/SIF5_A_2018.pdf",
+   "datorii_lipsa_in_formular": "INFINITY: formular dinamic cu 105 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/SIF5/SIF5_A_2017.pdf"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2018,
+   "capitaluri": "1760119782",
+   "profit": "96259800",
+   "datorii_scurt": "144263419",
+   "datorii_lung": "72404246",
+   "pdf": "https://bvb.ro/Bilanturi/SIF5/SIF5_A_2018.pdf"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2019,
+   "capitaluri": "2180958784",
+   "profit": "124132274",
+   "datorii_scurt": "50463281",
+   "datorii_lung": "152219983",
+   "pdf": "https://bvb.ro/Bilanturi/SIF5/SIF5_A_2019.pdf"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2020,
+   "capitaluri": "1872197361",
+   "profit": "52231020",
+   "datorii_scurt": "62602616",
+   "datorii_lung": "116202339",
+   "pdf": "https://bvb.ro/Bilanturi/SIF5/SIF5_A_2020.pdf"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2021,
+   "capitaluri": "2197633426",
+   "profit": "37550738",
+   "datorii_scurt": "65866363",
+   "datorii_lung": "153580406",
+   "pdf": "https://bvb.ro/Bilanturi/SIF5/SIF5_A_2021.pdf"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2022,
+   "capitaluri": "2105595927",
+   "profit": "164808485",
+   "datorii_scurt": "52193254",
+   "datorii_lung": "63154039",
+   "pdf": "https://bvb.ro/Bilanturi/SIF5/SIF5_A_2022.pdf"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2023,
+   "capitaluri": "2797169777",
+   "profit": "67667294",
+   "datorii_scurt": "50464851",
+   "datorii_lung": "143753048",
+   "pdf": "https://bvb.ro/Bilanturi/INFINITY/INFINITY_A_2023.pdf"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2024,
+   "capitaluri": "3385011664",
+   "profit": "124615270",
+   "datorii_scurt": "51731058",
+   "datorii_lung": "192526149",
+   "pdf": "https://bvb.ro/Bilanturi/INFINITY/INFINITY_A_2024.pdf"
+  },
+  {
+   "simbol": "LION",
+   "an": 2016,
+   "capitaluri": "1954246085",
+   "profit": "81362701",
+   "datorii_lipsa": "LION: formular dinamic cu 105 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/SIF1/SIF1_A_2016.pdf"
+  },
+  {
+   "simbol": "LION",
+   "an": 2017,
+   "capitaluri": "2291240143",
+   "profit": "69553195",
+   "datorii_lipsa": "LION: formular dinamic cu 105 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/SIF1/SIF1_A_2017.pdf"
+  },
+  {
+   "simbol": "LION",
+   "an": 2018,
+   "capitaluri": "2321420613",
+   "profit": "77186227",
+   "datorii_lipsa": "LION: formular dinamic cu 105 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/SIF1/SIF1_A_2018.pdf"
+  },
+  {
+   "simbol": "LION",
+   "an": 2019,
+   "capitaluri": "2748203454",
+   "profit": "159494532",
+   "datorii_lipsa": "LION: formular dinamic cu 105 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/SIF1/SIF1_A_2019.pdf"
+  },
+  {
+   "simbol": "LION",
+   "an": 2020,
+   "capitaluri": "2729904691",
+   "profit": "92122406",
+   "datorii_lipsa": "LION: formular dinamic cu 105 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/SIF1/SIF1_A_2020.pdf"
+  },
+  {
+   "simbol": "LION",
+   "an": 2021,
+   "capitaluri": "3416126285",
+   "profit": "387001105",
+   "datorii_scurt": "10477525",
+   "datorii_lung": "180488831",
+   "datorii_din": "https://bvb.ro/Bilanturi/LION/LION_A_2022.pdf",
+   "datorii_lipsa_in_formular": "LION: formular dinamic cu 105 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/SIF1/SIF1_A_2021.pdf"
+  },
+  {
+   "simbol": "LION",
+   "an": 2022,
+   "capitaluri": "3242853185",
+   "profit": "95467148",
+   "datorii_scurt": "25354478",
+   "datorii_lung": "136803807",
+   "pdf": "https://bvb.ro/Bilanturi/LION/LION_A_2022.pdf"
+  },
+  {
+   "simbol": "LION",
+   "an": 2023,
+   "capitaluri": "4100371784",
+   "profit": "417255132",
+   "datorii_scurt": "22547792",
+   "datorii_lung": "182852994",
+   "pdf": "https://bvb.ro/Bilanturi/LION/LION_A_2023.pdf"
+  },
+  {
+   "simbol": "LION",
+   "an": 2024,
+   "capitaluri": "4593615461",
+   "profit": "161734652",
+   "datorii_scurt": "14962802",
+   "datorii_lung": "230787752",
+   "pdf": "https://bvb.ro/Bilanturi/LION/LION_A_2024.pdf"
+  },
+  {
+   "simbol": "LION",
+   "an": 2025,
+   "capitaluri": "5699128590",
+   "profit": "470882265",
+   "datorii_scurt": "3730757",
+   "datorii_lung": "335173948",
+   "pdf": "https://bvb.ro/Bilanturi/LION/LION_A_2025.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2016,
+   "capitaluri": "1024446598",
+   "profit": "50386184",
+   "datorii_lipsa": "LONG: „G. DATORII, total”: numerele rândului ['65'], nu numărul rândului și două valori",
+   "pdf": "https://bvb.ro/Bilanturi/SIF4/SIF4_A_2016.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2017,
+   "capitaluri": "1204627895",
+   "profit": "51005327",
+   "datorii_lipsa": "LONG: „G. DATORII, total”: numerele rândului ['65'], nu numărul rândului și două valori",
+   "pdf": "https://bvb.ro/Bilanturi/SIF4/SIF4_A_2017.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2018,
+   "capitaluri": "1255153611",
+   "profit": "22799383",
+   "datorii_lipsa": "LONG: „G. DATORII, total”: numerele rândului ['65'], nu numărul rândului și două valori",
+   "pdf": "https://bvb.ro/Bilanturi/SIF4/SIF4_A_2018.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2019,
+   "capitaluri": "1574026234",
+   "profit": "111913700",
+   "datorii_scurt": "105655616",
+   "datorii_lung": "534576",
+   "datorii_din": "https://bvb.ro/Bilanturi/SIF4/SIF4_A_2020.pdf",
+   "datorii_lipsa_in_formular": "LONG: „G. DATORII, total”: numerele rândului ['65', '534.576'], nu numărul rândului și două valori",
+   "pdf": "https://bvb.ro/Bilanturi/SIF4/SIF4_A_2019.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2020,
+   "capitaluri": "1557541132",
+   "profit": "-25856302",
+   "datorii_scurt": "60943755",
+   "datorii_lung": "40419",
+   "pdf": "https://bvb.ro/Bilanturi/SIF4/SIF4_A_2020.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2021,
+   "capitaluri": "1976871085",
+   "profit": "266187637",
+   "datorii_scurt": "88418152",
+   "datorii_lung": "31913",
+   "pdf": "https://bvb.ro/Bilanturi/SIF4/SIF4_A_2021.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2022,
+   "capitaluri": "1858419109",
+   "profit": "-33221299",
+   "datorii_scurt": "81162292",
+   "datorii_lung": "24521",
+   "pdf": "https://bvb.ro/Bilanturi/SIF4/SIF4_A_2022.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2023,
+   "capitaluri": "2233992011",
+   "profit": "212803021",
+   "datorii_scurt": "95685815",
+   "datorii_lung": "13821",
+   "pdf": "https://bvb.ro/Bilanturi/SIF4/SIF4_A_2023.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2024,
+   "capitaluri": "2473718178",
+   "profit": "86849260",
+   "datorii_scurt": "108399499",
+   "datorii_lung": "3297",
+   "pdf": "https://bvb.ro/Bilanturi/LONG/LONG_A_2024.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2025,
+   "capitaluri": "3057474477",
+   "profit": "246334167",
+   "datorii_scurt": "197546659",
+   "datorii_lung": "44548",
+   "pdf": "https://bvb.ro/Bilanturi/LONG/LONG_A_2025.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2016,
+   "capitaluri": "88900859",
+   "profit": "-7752853",
+   "datorii_scurt": "95597950",
+   "datorii_lung": "159206404",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_A_2016.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2017,
+   "capitaluri": "153944273",
+   "profit": "-2520022",
+   "datorii_scurt": "102443041",
+   "datorii_lung": "201159734",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_A_2017.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2018,
+   "capitaluri": "151998607",
+   "profit": "4110438",
+   "datorii_scurt": "111554084",
+   "datorii_lung": "231571421",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_A_2018.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2019,
+   "capitaluri": "164492491",
+   "profit": "5573007",
+   "datorii_scurt": "185304200",
+   "datorii_lung": "336485512",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_A_2019.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2020,
+   "capitaluri": "207077279",
+   "profit": "41842280",
+   "datorii_scurt": "186403050",
+   "datorii_lung": "415459346",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_A_2020.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2021,
+   "capitaluri": "259580433",
+   "profit": "55484430",
+   "datorii_scurt": "173774856",
+   "datorii_lung": "383702349",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_A_2021.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2022,
+   "capitaluri": "305277284",
+   "profit": "3606994",
+   "datorii_scurt": "221852935",
+   "datorii_lung": "590152198",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_A_2022.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2023,
+   "capitaluri": "324240259",
+   "profit": "16733803",
+   "datorii_scurt": "265175381",
+   "datorii_lung": "641684848",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_A_2023.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2024,
+   "capitaluri": "345657756",
+   "profit": "22496331",
+   "datorii_scurt": "340304772",
+   "datorii_lung": "627186779",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_A_2024.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2025,
+   "capitaluri": "359384706",
+   "profit": "8754920",
+   "datorii_scurt": "353131382",
+   "datorii_lung": "711296355",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_A_2025.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2016,
+   "capitaluri": "441592361",
+   "profit": "15419450",
+   "datorii_scurt": "21272260",
+   "datorii_lung": "35955828",
+   "datorii_din": "https://bvb.ro/Bilanturi/OIL/OIL_A_2017.pdf",
+   "datorii_lipsa_in_formular": "OIL: formular dinamic cu 112 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_A_2016.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2017,
+   "capitaluri": "452510983",
+   "profit": "4977726",
+   "datorii_scurt": "24869934",
+   "datorii_lung": "59665825",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_A_2017.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2018,
+   "capitaluri": "448394087",
+   "profit": "281240",
+   "datorii_scurt": "20761113",
+   "datorii_lung": "69267378",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_A_2018.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2019,
+   "capitaluri": "440247671",
+   "profit": "2399806",
+   "datorii_scurt": "27516922",
+   "datorii_lung": "82144955",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_A_2019.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2020,
+   "capitaluri": "442969173",
+   "profit": "3705483",
+   "datorii_scurt": "31565185",
+   "datorii_lung": "84191430",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_A_2020.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2021,
+   "capitaluri": "452858076",
+   "profit": "5752696",
+   "datorii_scurt": "36189074",
+   "datorii_lung": "92647264",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_A_2021.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2022,
+   "capitaluri": "460320526",
+   "profit": "11604223",
+   "datorii_scurt": "68207370",
+   "datorii_lung": "126286360",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_A_2022.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2023,
+   "capitaluri": "564604796",
+   "profit": "14292764",
+   "datorii_scurt": "75706666",
+   "datorii_lung": "179467501",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_A_2023.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2024,
+   "capitaluri": "576088003",
+   "profit": "19203979",
+   "datorii_scurt": "85039235",
+   "datorii_lung": "204876608",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_A_2024.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2025,
+   "capitaluri": "587577275",
+   "profit": "24637109",
+   "datorii_scurt": "67198291",
+   "datorii_lung": "241934696",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_A_2025.pdf"
+  },
+  {
+   "simbol": "ONE",
+   "an": 2021,
+   "capitaluri": "582034516",
+   "profit": "40714517",
+   "datorii_scurt": "99756366",
+   "datorii_lung": "30494160",
+   "pdf": "https://bvb.ro/Bilanturi/ONE/ONE_A_2021.pdf"
+  },
+  {
+   "simbol": "ONE",
+   "an": 2022,
+   "capitaluri": "954731514",
+   "profit": "116815996",
+   "datorii_scurt": "118168390",
+   "datorii_lung": "36395363",
+   "pdf": "https://bvb.ro/Bilanturi/ONE/ONE_A_2022.pdf"
+  },
+  {
+   "simbol": "ONE",
+   "an": 2023,
+   "capitaluri": "1052765827",
+   "profit": "149509955",
+   "datorii_scurt": "327973936",
+   "datorii_lung": "66253",
+   "pdf": "https://bvb.ro/Bilanturi/ONE/ONE_A_2023.pdf"
+  },
+  {
+   "simbol": "ONE",
+   "an": 2024,
+   "capitaluri": "1432399293",
+   "profit": "120992871",
+   "datorii_scurt": "231174091",
+   "datorii_lung": "55240",
+   "pdf": "https://bvb.ro/Bilanturi/ONE/ONE_A_2024.pdf"
+  },
+  {
+   "simbol": "ONE",
+   "an": 2025,
+   "capitaluri": "1523540193",
+   "profit": "225448636",
+   "datorii_scurt": "249156557",
+   "datorii_lung": "55240",
+   "pdf": "https://bvb.ro/Bilanturi/ONE/ONE_A_2025.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2016,
+   "capitaluri": "120311638",
+   "profit": "-5820561",
+   "datorii_lipsa": "PTR: formular dinamic cu 112 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_A_2016.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2017,
+   "capitaluri": "122401738",
+   "profit": "2442446",
+   "datorii_scurt": "10236356",
+   "datorii_lung": "435175",
+   "datorii_din": "https://bvb.ro/Bilanturi/PTR/PTR_A_2018.pdf",
+   "datorii_lipsa_in_formular": "PTR: formular dinamic cu 112 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_A_2017.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2018,
+   "capitaluri": "138250230",
+   "profit": "16886640",
+   "datorii_scurt": "11619780",
+   "datorii_lung": "1259082",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_A_2018.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2019,
+   "capitaluri": "148703613",
+   "profit": "12170108",
+   "datorii_scurt": "13231235",
+   "datorii_lung": "1810728",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_A_2019.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2020,
+   "capitaluri": "137936674",
+   "profit": "4362952",
+   "datorii_scurt": "10373971",
+   "datorii_lung": "1614274",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_A_2020.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2021,
+   "capitaluri": "138819467",
+   "profit": "1629634",
+   "datorii_scurt": "12630140",
+   "datorii_lung": "1699920",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_A_2021.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2022,
+   "capitaluri": "93299267",
+   "profit": "2449517",
+   "datorii_scurt": "16561749",
+   "datorii_lung": "12449039",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_A_2022.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2023,
+   "capitaluri": "101404575",
+   "profit": "11767863",
+   "datorii_scurt": "15950079",
+   "datorii_lung": "7095070",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_A_2023.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2024,
+   "capitaluri": "109092871",
+   "profit": "10237307",
+   "datorii_scurt": "15849206",
+   "datorii_lung": "6276932",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_A_2024.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2025,
+   "capitaluri": "105312400",
+   "profit": "3862301",
+   "datorii_scurt": "21598494",
+   "datorii_lung": "5159435",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_A_2025.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2016,
+   "capitaluri": "130330881",
+   "profit": "4903474",
+   "datorii_lipsa": "ROCE: formular dinamic cu 112 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_A_2016.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2017,
+   "capitaluri": "133121619",
+   "profit": "4798066",
+   "datorii_lipsa": "ROCE: formular dinamic cu 112 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_A_2017.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2018,
+   "capitaluri": "137190295",
+   "profit": "4800356",
+   "datorii_scurt": "66902816",
+   "datorii_lung": "31568896",
+   "datorii_din": "https://bvb.ro/Bilanturi/ROCE/ROCE_A_2019.pdf",
+   "datorii_lipsa_in_formular": "ROCE: formular dinamic cu 114 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_A_2018.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2019,
+   "capitaluri": "137054252",
+   "profit": "370098",
+   "datorii_scurt": "72582026",
+   "datorii_lung": "21074478",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_A_2019.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2020,
+   "capitaluri": "138212543",
+   "profit": "869104",
+   "datorii_scurt": "65495112",
+   "datorii_lung": "14277940",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_A_2020.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2021,
+   "capitaluri": "134144881",
+   "profit": "-1447458",
+   "datorii_scurt": "86031873",
+   "datorii_lung": "12030164",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_A_2021.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2022,
+   "capitaluri": "160222957",
+   "profit": "51471690",
+   "datorii_scurt": "97429871",
+   "datorii_lung": "11825423",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_A_2022.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2023,
+   "capitaluri": "150816142",
+   "profit": "3313809",
+   "datorii_scurt": "66964950",
+   "datorii_lung": "14760973",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_A_2023.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2024,
+   "capitaluri": "142368615",
+   "profit": "-5992980",
+   "datorii_scurt": "79909445",
+   "datorii_lung": "5637270",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_A_2024.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2016,
+   "capitaluri": "1326900989",
+   "profit": "70001508",
+   "datorii_lipsa": "RRC: formular dinamic cu 112 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_A_2016.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2017,
+   "capitaluri": "2579458450",
+   "profit": "418336728",
+   "datorii_lipsa": "RRC: formular dinamic cu 112 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_A_2017.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2018,
+   "capitaluri": "2340153161",
+   "profit": "-230205630",
+   "datorii_scurt": "4570759280",
+   "datorii_lung": "558697539",
+   "datorii_din": "https://bvb.ro/Bilanturi/RRC/RRC_A_2019.pdf",
+   "datorii_lipsa_in_formular": "RRC: formular dinamic cu 114 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_A_2018.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2019,
+   "capitaluri": "1967984039",
+   "profit": "-352730468",
+   "datorii_scurt": "4922472621",
+   "datorii_lung": "687845187",
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_A_2019.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2020,
+   "capitaluri": "1335607145",
+   "profit": "-645823057",
+   "datorii_scurt": "5128254423",
+   "datorii_lung": "637158682",
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_A_2020.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2021,
+   "capitaluri": "2331807666",
+   "profit": "-450988114",
+   "datorii_scurt": "6779602558",
+   "datorii_lung": "760645619",
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_A_2021.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2022,
+   "capitaluri": "2919993039",
+   "profit": "666277159",
+   "datorii_scurt": "6632096896",
+   "datorii_lung": "269329627",
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_A_2022.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2023,
+   "capitaluri": "1962613686",
+   "profit": "-550355167",
+   "datorii_scurt": "6567561382",
+   "datorii_lung": "1247863135",
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_A_2023.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2024,
+   "capitaluri": "1483865797",
+   "profit": "-470813809",
+   "datorii_scurt": "6648619279",
+   "datorii_lung": "1368112910",
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_A_2024.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2025,
+   "capitaluri": "1824646341",
+   "profit": "268679025",
+   "datorii_scurt": "6591314510",
+   "datorii_lung": "1563994286",
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_A_2025.pdf"
+  },
+  {
+   "simbol": "SAFE",
+   "an": 2023,
+   "capitaluri": "34942401",
+   "profit": "9738449",
+   "datorii_scurt": "8139298",
+   "datorii_lung": "1082451",
+   "pdf": "https://bvb.ro/Bilanturi/SAFE/SAFE_A_2023.pdf"
+  },
+  {
+   "simbol": "SAFE",
+   "an": 2024,
+   "capitaluri": "48267951",
+   "profit": "13517262",
+   "datorii_scurt": "9125771",
+   "datorii_lung": "862203",
+   "pdf": "https://bvb.ro/Bilanturi/SAFE/SAFE_A_2024.pdf"
+  },
+  {
+   "simbol": "SAFE",
+   "an": 2025,
+   "capitaluri": "58561313",
+   "profit": "11920551",
+   "datorii_scurt": "12558298",
+   "datorii_lung": "1663895",
+   "pdf": "https://bvb.ro/Bilanturi/SAFE/SAFE_A_2025.pdf"
+  },
+  {
+   "simbol": "SFG",
+   "an": 2019,
+   "capitaluri": "629657633",
+   "profit": "31998285",
+   "datorii_scurt": "16478522",
+   "datorii_lung": "38422938",
+   "pdf": "https://bvb.ro/Bilanturi/SFG/SFG_A_2019.pdf"
+  },
+  {
+   "simbol": "SFG",
+   "an": 2021,
+   "capitaluri": "677151808",
+   "profit": "29798823",
+   "datorii_scurt": "45094937",
+   "datorii_lung": "38963419",
+   "pdf": "https://bvb.ro/Bilanturi/SFG/SFG_A_2021.pdf"
+  },
+  {
+   "simbol": "SFG",
+   "an": 2022,
+   "capitaluri": "667034207",
+   "profit": "43382686",
+   "datorii_scurt": "37903886",
+   "datorii_lung": "59501645",
+   "pdf": "https://bvb.ro/Bilanturi/SFG/SFG_A_2022.pdf"
+  },
+  {
+   "simbol": "SFG",
+   "an": 2023,
+   "capitaluri": "687673154",
+   "profit": "65657196",
+   "datorii_scurt": "17054787",
+   "datorii_lung": "40056690",
+   "pdf": "https://bvb.ro/Bilanturi/SFG/SFG_A_2023.pdf"
+  },
+  {
+   "simbol": "SFG",
+   "an": 2024,
+   "capitaluri": "691989249",
+   "profit": "88719532",
+   "datorii_scurt": "17411220",
+   "datorii_lung": "33894769",
+   "pdf": "https://bvb.ro/Bilanturi/SFG/SFG_A_2024.pdf"
+  },
+  {
+   "simbol": "SFG",
+   "an": 2025,
+   "capitaluri": "709304575",
+   "profit": "101511386",
+   "datorii_scurt": "15085583",
+   "datorii_lung": "30064105",
+   "pdf": "https://bvb.ro/Bilanturi/SFG/SFG_A_2025.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2016,
+   "capitaluri": "9676161422",
+   "profit": "1024579217",
+   "datorii_scurt": "944156139",
+   "datorii_lung": "354156757",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_A_2016.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2017,
+   "capitaluri": "9310876776",
+   "profit": "1854748378",
+   "datorii_scurt": "1277500963",
+   "datorii_lung": "0",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_A_2017.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2018,
+   "capitaluri": "7638952398",
+   "profit": "1360546709",
+   "datorii_scurt": "1219956194",
+   "datorii_lung": "0",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_A_2018.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2019,
+   "capitaluri": "7101494240",
+   "profit": "1046406623",
+   "datorii_scurt": "1037055905",
+   "datorii_lung": "0",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_A_2019.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2020,
+   "capitaluri": "7746264019",
+   "profit": "1278884673",
+   "datorii_scurt": "1088666060",
+   "datorii_lung": "4797563",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_A_2020.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2021,
+   "capitaluri": "8990007190",
+   "profit": "1962509237",
+   "datorii_scurt": "1978126601",
+   "datorii_lung": "7173779",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_A_2021.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2022,
+   "capitaluri": "10069188432",
+   "profit": "2531945414",
+   "datorii_scurt": "2477184018",
+   "datorii_lung": "1132623974",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_A_2022.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2023,
+   "capitaluri": "11392476377",
+   "profit": "2649276775",
+   "datorii_scurt": "3315151694",
+   "datorii_lung": "818812961",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_A_2023.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2024,
+   "capitaluri": "13950177301",
+   "profit": "3090696860",
+   "datorii_scurt": "1977257218",
+   "datorii_lung": "2978130929",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_A_2024.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2025,
+   "capitaluri": "16486249438",
+   "profit": "3138315979",
+   "datorii_scurt": "1804470602",
+   "datorii_lung": "5270417684",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_A_2025.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2016,
+   "capitaluri": "7506597832",
+   "profit": "112449451",
+   "datorii_scurt": "372223090",
+   "datorii_lung": "1251064841",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_A_2016.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2017,
+   "capitaluri": "7428145226",
+   "profit": "303876268",
+   "datorii_scurt": "417266454",
+   "datorii_lung": "1008752560",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_A_2017.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2018,
+   "capitaluri": "7179130611",
+   "profit": "410611215",
+   "datorii_scurt": "520867583",
+   "datorii_lung": "786612184",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_A_2018.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2019,
+   "capitaluri": "7334934060",
+   "profit": "535667264",
+   "datorii_scurt": "461272003",
+   "datorii_lung": "580651605",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_A_2019.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2020,
+   "capitaluri": "7519685249",
+   "profit": "699322229",
+   "datorii_scurt": "528928266",
+   "datorii_lung": "357005480",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_A_2020.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2021,
+   "capitaluri": "8365261327",
+   "profit": "1036261626",
+   "datorii_scurt": "583829919",
+   "datorii_lung": "232413865",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_A_2021.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2022,
+   "capitaluri": "10535504870",
+   "profit": "2764423452",
+   "datorii_scurt": "747577833",
+   "datorii_lung": "136729399",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_A_2022.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2023,
+   "capitaluri": "11755091169",
+   "profit": "2506518832",
+   "datorii_scurt": "849244852",
+   "datorii_lung": "103569059",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_A_2023.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2024,
+   "capitaluri": "12343231489",
+   "profit": "1708188496",
+   "datorii_scurt": "1242104766",
+   "datorii_lung": "71507714",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_A_2024.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2025,
+   "capitaluri": "15999875782",
+   "profit": "2398630260",
+   "datorii_scurt": "1073978801",
+   "datorii_lung": "842760028",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_A_2025.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2016,
+   "capitaluri": "26000813309",
+   "profit": "907853264",
+   "datorii_scurt": "3106216931",
+   "datorii_lung": "883966326",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_A_2016.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2017,
+   "capitaluri": "27560118459",
+   "profit": "2399947986",
+   "datorii_scurt": "3822020662",
+   "datorii_lung": "702504516",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_A_2017.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2018,
+   "capitaluri": "30313551060",
+   "profit": "3879650048",
+   "datorii_scurt": "5367407736",
+   "datorii_lung": "418361449",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_A_2018.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2019,
+   "capitaluri": "32350950623",
+   "profit": "3563589092",
+   "datorii_scurt": "5426778771",
+   "datorii_lung": "618039383",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_A_2019.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2020,
+   "capitaluri": "32012940116",
+   "profit": "1381578837",
+   "datorii_scurt": "5651344162",
+   "datorii_lung": "453366057",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_A_2020.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2021,
+   "capitaluri": "32869707478",
+   "profit": "2688416594",
+   "datorii_scurt": "8720343538",
+   "datorii_lung": "369171482",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_A_2021.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2022,
+   "capitaluri": "39143576653",
+   "profit": "10287553182",
+   "datorii_scurt": "8879536616",
+   "datorii_lung": "308373336",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_A_2022.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2023,
+   "capitaluri": "37930402732",
+   "profit": "3944059894",
+   "datorii_scurt": "8056194637",
+   "datorii_lung": "347330490",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_A_2023.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2024,
+   "capitaluri": "37621075425",
+   "profit": "4143914310",
+   "datorii_scurt": "7999006069",
+   "datorii_lung": "683411644",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_A_2024.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2025,
+   "capitaluri": "36669074978",
+   "profit": "3067559914",
+   "datorii_scurt": "9736686656",
+   "datorii_lung": "765591597",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_A_2025.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2016,
+   "capitaluri": "46298318",
+   "profit": "10873045",
+   "datorii_scurt": "58129469",
+   "datorii_lung": "7908998",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_A_2016.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2017,
+   "capitaluri": "60112656",
+   "profit": "13650921",
+   "datorii_scurt": "49466569",
+   "datorii_lung": "9329815",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_A_2017.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2018,
+   "capitaluri": "75345217",
+   "profit": "24847717",
+   "datorii_scurt": "25700043",
+   "datorii_lung": "3605269",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_A_2018.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2019,
+   "capitaluri": "81977347",
+   "profit": "21919302",
+   "datorii_scurt": "31578201",
+   "datorii_lung": "5725822",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_A_2019.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2020,
+   "capitaluri": "108315279",
+   "profit": "13342726",
+   "datorii_scurt": "32263282",
+   "datorii_lung": "8876894",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_A_2020.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2021,
+   "capitaluri": "120598948",
+   "profit": "11749227",
+   "datorii_scurt": "44327042",
+   "datorii_lung": "6044666",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_A_2021.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2022,
+   "capitaluri": "122751280",
+   "profit": "12189144",
+   "datorii_scurt": "46056565",
+   "datorii_lung": "12879973",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_A_2022.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2023,
+   "capitaluri": "146018653",
+   "profit": "11146661",
+   "datorii_scurt": "75048612",
+   "datorii_lung": "20275350",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_A_2023.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2024,
+   "capitaluri": "152477253",
+   "profit": "16158631",
+   "datorii_scurt": "81330971",
+   "datorii_lung": "19192713",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_A_2024.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2025,
+   "capitaluri": "146331575",
+   "profit": "2899421",
+   "datorii_scurt": "63981614",
+   "datorii_lung": "15690919",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_A_2025.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2016,
+   "capitaluri": "3107714413",
+   "profit": "272361543",
+   "datorii_scurt": "1038065321",
+   "datorii_lung": "532125001",
+   "datorii_din": "https://bvb.ro/Bilanturi/TEL/TEL_A_2017.pdf",
+   "datorii_lipsa_in_formular": "TEL: formular dinamic cu 112 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_A_2016.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2017,
+   "capitaluri": "2717631765",
+   "profit": "28267175",
+   "datorii_scurt": "1025688998",
+   "datorii_lung": "220222214",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_A_2017.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2018,
+   "capitaluri": "2809005489",
+   "profit": "81303373",
+   "datorii_scurt": "1068287167",
+   "datorii_lung": "199966532",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_A_2018.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2019,
+   "capitaluri": "3284128337",
+   "profit": "96030957",
+   "datorii_scurt": "633289708",
+   "datorii_lung": "259689304",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_A_2019.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2020,
+   "capitaluri": "3395499697",
+   "profit": "144956820",
+   "datorii_scurt": "946668657",
+   "datorii_lung": "220709148",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_A_2020.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2021,
+   "capitaluri": "3355101973",
+   "profit": "449891",
+   "datorii_scurt": "3081011165",
+   "datorii_lung": "219550342",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_A_2021.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2022,
+   "capitaluri": "3868502851",
+   "profit": "514572741",
+   "datorii_scurt": "3485665910",
+   "datorii_lung": "177751498",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_A_2022.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2023,
+   "capitaluri": "5190146109",
+   "profit": "213611306",
+   "datorii_scurt": "2293871267",
+   "datorii_lung": "323525826",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_A_2023.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2024,
+   "capitaluri": "5814974673",
+   "profit": "585924311",
+   "datorii_scurt": "3923148790",
+   "datorii_lung": "257744086",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_A_2024.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2025,
+   "capitaluri": "5965639591",
+   "profit": "359825194",
+   "datorii_scurt": "3603906252",
+   "datorii_lung": "215754156",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_A_2025.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2016,
+   "capitaluri": "3837701436",
+   "profit": "594564930",
+   "datorii_scurt": "231964655",
+   "datorii_lung": "70392977",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_A_2016.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2017,
+   "capitaluri": "3721150034",
+   "profit": "582061043",
+   "datorii_scurt": "217594788",
+   "datorii_lung": "138731285",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_A_2017.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2018,
+   "capitaluri": "3712731065",
+   "profit": "495675108",
+   "datorii_scurt": "330992105",
+   "datorii_lung": "243808299",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_A_2018.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2019,
+   "capitaluri": "3781940387",
+   "profit": "348259016",
+   "datorii_scurt": "331796329",
+   "datorii_lung": "738856587",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_A_2019.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2020,
+   "capitaluri": "3782141730",
+   "profit": "175000764",
+   "datorii_scurt": "522526584",
+   "datorii_lung": "1503166488",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_A_2020.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2021,
+   "capitaluri": "3889027037",
+   "profit": "186941472",
+   "datorii_scurt": "686709903",
+   "datorii_lung": "1770928622",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_A_2021.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2022,
+   "capitaluri": "4082745760",
+   "profit": "365754868",
+   "datorii_scurt": "686607453",
+   "datorii_lung": "1923808737",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_A_2022.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2023,
+   "capitaluri": "4123653277",
+   "profit": "168440520",
+   "datorii_scurt": "1062052915",
+   "datorii_lung": "1877597301",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_A_2023.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2024,
+   "capitaluri": "4278816797",
+   "profit": "392029950",
+   "datorii_scurt": "1231203030",
+   "datorii_lung": "3270768118",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_A_2024.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2025,
+   "capitaluri": "4845980504",
+   "profit": "788156576",
+   "datorii_scurt": "1145143759",
+   "datorii_lung": "3708854831",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_A_2025.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2016,
+   "capitaluri": "913829933",
+   "profit": "68799669",
+   "datorii_scurt": "31421046",
+   "datorii_lung": "33242135",
+   "pdf": "https://bvb.ro/Bilanturi/SIF3/SIF3_A_2016.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2017,
+   "capitaluri": "966707738",
+   "profit": "64234554",
+   "datorii_scurt": "42277480",
+   "datorii_lung": "39243315",
+   "datorii_din": "https://bvb.ro/Bilanturi/SIF3/SIF3_A_2018.pdf",
+   "datorii_lipsa_in_formular": "TRANSI: formular dinamic cu 105 rânduri în F10, formă neprobată pentru datorii",
+   "pdf": "https://bvb.ro/Bilanturi/SIF3/SIF3_A_2017.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2018,
+   "capitaluri": "968987536",
+   "profit": "66542892",
+   "datorii_scurt": "38263751",
+   "datorii_lung": "29031026",
+   "pdf": "https://bvb.ro/Bilanturi/SIF3/SIF3_A_2018.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2019,
+   "capitaluri": "1255546700",
+   "profit": "181797277",
+   "datorii_scurt": "30652398",
+   "datorii_lung": "52929271",
+   "pdf": "https://bvb.ro/Bilanturi/SIF3/SIF3_A_2019.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2020,
+   "capitaluri": "1170221247",
+   "profit": "34541912",
+   "datorii_scurt": "86307479",
+   "datorii_lung": "43662024",
+   "pdf": "https://bvb.ro/Bilanturi/SIF3/SIF3_A_2020.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2021,
+   "capitaluri": "1380162653",
+   "profit": "96611495",
+   "datorii_scurt": "56332788",
+   "datorii_lung": "51241052",
+   "pdf": "https://bvb.ro/Bilanturi/TRANSI/TRANSI_A_2021.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2022,
+   "capitaluri": "1358162931",
+   "profit": "63721738",
+   "datorii_scurt": "31684897",
+   "datorii_lung": "34139694",
+   "pdf": "https://bvb.ro/Bilanturi/TRANSI/TRANSI_A_2022.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2023,
+   "capitaluri": "1732766109",
+   "profit": "237041707",
+   "datorii_scurt": "32265393",
+   "datorii_lung": "58037159",
+   "pdf": "https://bvb.ro/Bilanturi/TRANSI/TRANSI_A_2023.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2024,
+   "capitaluri": "1830739498",
+   "profit": "48038205",
+   "datorii_scurt": "25303047",
+   "datorii_lung": "69984897",
+   "pdf": "https://bvb.ro/Bilanturi/TRANSI/TRANSI_A_2024.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2025,
+   "capitaluri": "2272777575",
+   "profit": "192118530",
+   "datorii_scurt": "41368737",
+   "datorii_lung": "123927618",
+   "pdf": "https://bvb.ro/Bilanturi/TRANSI/TRANSI_A_2025.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2016,
+   "capitaluri": "184322512",
+   "profit": "41511533",
+   "datorii_scurt": "33027047",
+   "datorii_lung": "13756056",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_A_2016.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2017,
+   "capitaluri": "190645994",
+   "profit": "14115945",
+   "datorii_scurt": "85285106",
+   "datorii_lung": "98341059",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_A_2017.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2018,
+   "capitaluri": "209082883",
+   "profit": "30034429",
+   "datorii_scurt": "188313003",
+   "datorii_lung": "70454580",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_A_2018.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2019,
+   "capitaluri": "219958543",
+   "profit": "9669152",
+   "datorii_scurt": "154861231",
+   "datorii_lung": "65044922",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_A_2019.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2020,
+   "capitaluri": "239464169",
+   "profit": "33104139",
+   "datorii_scurt": "149509567",
+   "datorii_lung": "57189734",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_A_2020.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2021,
+   "capitaluri": "580032554",
+   "profit": "323510441",
+   "datorii_scurt": "149473770",
+   "datorii_lung": "25779777",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_A_2021.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2022,
+   "capitaluri": "317286161",
+   "profit": "36003543",
+   "datorii_scurt": "166161355",
+   "datorii_lung": "32775441",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_A_2022.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2023,
+   "capitaluri": "343321570",
+   "profit": "25463947",
+   "datorii_scurt": "182690499",
+   "datorii_lung": "36048504",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_A_2023.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2024,
+   "capitaluri": "467979930",
+   "profit": "19723591",
+   "datorii_scurt": "207830767",
+   "datorii_lung": "82590496",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_A_2024.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2025,
+   "capitaluri": "497969215",
+   "profit": "29678161",
+   "datorii_scurt": "226693909",
+   "datorii_lung": "113059982",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_A_2025.pdf"
+  },
+  {
+   "simbol": "TTS",
+   "an": 2021,
+   "capitaluri": "184410658",
+   "profit": "32610965",
+   "datorii_scurt": "36036957",
+   "datorii_lung": "261433",
+   "pdf": "https://bvb.ro/Bilanturi/TTS/TTS_A_2021.pdf"
+  },
+  {
+   "simbol": "TTS",
+   "an": 2022,
+   "capitaluri": "247750517",
+   "profit": "81189859",
+   "datorii_scurt": "72978503",
+   "datorii_lung": "446969",
+   "pdf": "https://bvb.ro/Bilanturi/TTS/TTS_A_2022.pdf"
+  },
+  {
+   "simbol": "TTS",
+   "an": 2023,
+   "capitaluri": "369077801",
+   "profit": "151354834",
+   "datorii_scurt": "113178916",
+   "datorii_lung": "45854141",
+   "pdf": "https://bvb.ro/Bilanturi/TTS/TTS_A_2023.pdf"
+  },
+  {
+   "simbol": "TTS",
+   "an": 2024,
+   "capitaluri": "359781634",
+   "profit": "61981397",
+   "datorii_scurt": "55455472",
+   "datorii_lung": "37311554",
+   "pdf": "https://bvb.ro/Bilanturi/TTS/TTS_A_2024.pdf"
+  },
+  {
+   "simbol": "TTS",
+   "an": 2025,
+   "capitaluri": "360736795",
+   "profit": "28855162",
+   "datorii_scurt": "53905016",
+   "datorii_lung": "34691860",
+   "pdf": "https://bvb.ro/Bilanturi/TTS/TTS_A_2025.pdf"
+  }
+ ],
+ "necitite": [
+  {
+   "simbol": "AROBS",
+   "an": 2022,
+   "motiv": "AROBS: formular dinamic cu blocul „Indc” gol: []"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2016,
+   "motiv": "BNET: formular dinamic cu blocul „Indc” gol: []"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2017,
+   "motiv": "BNET: formular dinamic cu blocul „Indc” gol: []"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2018,
+   "motiv": "BNET: formular dinamic cu blocul „Indc” gol: []"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2019,
+   "motiv": "BNET: formular dinamic cu blocul „Indc” gol: []"
+  },
+  {
+   "simbol": "BVB",
+   "an": 2024,
+   "motiv": "negăsit pe bvb.ro (HTTP Error 404: Not Found)"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2025,
+   "motiv": "negăsit pe bvb.ro (HTTP Error 404: Not Found)"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2025,
+   "motiv": "ROCE: formularul anului 2025 spune niciun an"
+  },
+  {
+   "simbol": "SAFE",
+   "an": 2020,
+   "motiv": "SAFE: formular dinamic cu blocul „Indc” gol: []"
+  },
+  {
+   "simbol": "SAFE",
+   "an": 2021,
+   "motiv": "SAFE: formular dinamic cu blocul „Indc” gol: []"
+  },
+  {
+   "simbol": "SAFE",
+   "an": 2022,
+   "motiv": "SAFE: formular dinamic cu blocul „Indc” gol: []"
+  },
+  {
+   "simbol": "SFG",
+   "an": 2020,
+   "motiv": "SFG: formularul anului 2020 spune ['2019']"
+  }
+ ],
+ "an_cu_an": {
+  "egale": 882,
+  "diferite": [
+   {
+    "simbol": "ATB",
+    "an": 2021,
+    "ce": "profit",
+    "publicat": "26388049",
+    "un_an_mai_tarziu": "26388039"
+   },
+   {
+    "simbol": "BNET",
+    "an": 2023,
+    "ce": "profit",
+    "publicat": "618891",
+    "un_an_mai_tarziu": "-389692"
+   },
+   {
+    "simbol": "BRK",
+    "an": 2025,
+    "ce": "datorii_lung",
+    "publicat": "24689274",
+    "un_an_mai_tarziu": "24689272"
+   },
+   {
+    "simbol": "EL",
+    "an": 2025,
+    "ce": "datorii_scurt",
+    "publicat": "737701351",
+    "un_an_mai_tarziu": "737701353"
+   },
+   {
+    "simbol": "GREEN",
+    "an": 2025,
+    "ce": "capitaluri",
+    "publicat": "617742447",
+    "un_an_mai_tarziu": "586992382"
+   },
+   {
+    "simbol": "GREEN",
+    "an": 2025,
+    "ce": "profit",
+    "publicat": "795185",
+    "un_an_mai_tarziu": "2432286"
+   },
+   {
+    "simbol": "IMP",
+    "an": 2018,
+    "ce": "capitaluri",
+    "publicat": "431854275",
+    "un_an_mai_tarziu": "431171749"
+   },
+   {
+    "simbol": "IMP",
+    "an": 2022,
+    "ce": "datorii_scurt",
+    "publicat": "203050784",
+    "un_an_mai_tarziu": "203050783"
+   },
+   {
+    "simbol": "LION",
+    "an": 2022,
+    "ce": "capitaluri",
+    "publicat": "3416126285",
+    "un_an_mai_tarziu": "3396126285"
+   },
+   {
+    "simbol": "M",
+    "an": 2023,
+    "ce": "profit",
+    "publicat": "3606994",
+    "un_an_mai_tarziu": "3606995"
+   },
+   {
+    "simbol": "RRC",
+    "an": 2021,
+    "ce": "capitaluri",
+    "publicat": "1335607145",
+    "un_an_mai_tarziu": "1784638637"
+   },
+   {
+    "simbol": "RRC",
+    "an": 2021,
+    "ce": "profit",
+    "publicat": "-645823057",
+    "un_an_mai_tarziu": "-428499400"
+   },
+   {
+    "simbol": "SNG",
+    "an": 2018,
+    "ce": "capitaluri",
+    "publicat": "9310876776",
+    "un_an_mai_tarziu": "8952982124"
+   },
+   {
+    "simbol": "SNG",
+    "an": 2018,
+    "ce": "profit",
+    "publicat": "1854748378",
+    "un_an_mai_tarziu": "1802273583"
+   },
+   {
+    "simbol": "SNG",
+    "an": 2024,
+    "ce": "capitaluri",
+    "publicat": "11392476377",
+    "un_an_mai_tarziu": "11440302964"
+   },
+   {
+    "simbol": "SNG",
+    "an": 2024,
+    "ce": "profit",
+    "publicat": "2649276775",
+    "un_an_mai_tarziu": "2575048393"
+   },
+   {
+    "simbol": "SNG",
+    "an": 2024,
+    "ce": "datorii_scurt",
+    "publicat": "3315151694",
+    "un_an_mai_tarziu": "3264593885"
+   },
+   {
+    "simbol": "SNN",
+    "an": 2017,
+    "ce": "capitaluri",
+    "publicat": "7506597832",
+    "un_an_mai_tarziu": "7336045526"
+   },
+   {
+    "simbol": "SNN",
+    "an": 2017,
+    "ce": "profit",
+    "publicat": "112449451",
+    "un_an_mai_tarziu": "113195896"
+   },
+   {
+    "simbol": "SNN",
+    "an": 2017,
+    "ce": "datorii_scurt",
+    "publicat": "372223090",
+    "un_an_mai_tarziu": "410132749"
+   },
+   {
+    "simbol": "SNN",
+    "an": 2017,
+    "ce": "datorii_lung",
+    "publicat": "1251064841",
+    "un_an_mai_tarziu": "1219570180"
+   },
+   {
+    "simbol": "SNN",
+    "an": 2018,
+    "ce": "capitaluri",
+    "publicat": "7428145226",
+    "un_an_mai_tarziu": "7484116757"
+   },
+   {
+    "simbol": "SNN",
+    "an": 2018,
+    "ce": "profit",
+    "publicat": "303876268",
+    "un_an_mai_tarziu": "306542912"
+   },
+   {
+    "simbol": "TGN",
+    "an": 2018,
+    "ce": "capitaluri",
+    "publicat": "3721150034",
+    "un_an_mai_tarziu": "3769267920"
+   },
+   {
+    "simbol": "TGN",
+    "an": 2018,
+    "ce": "profit",
+    "publicat": "582061043",
+    "un_an_mai_tarziu": "583615804"
+   },
+   {
+    "simbol": "TGN",
+    "an": 2018,
+    "ce": "datorii_scurt",
+    "publicat": "217594788",
+    "un_an_mai_tarziu": "217594789"
+   },
+   {
+    "simbol": "TGN",
+    "an": 2018,
+    "ce": "datorii_lung",
+    "publicat": "138731285",
+    "un_an_mai_tarziu": "90613398"
+   },
+   {
+    "simbol": "TGN",
+    "an": 2024,
+    "ce": "capitaluri",
+    "publicat": "4123653277",
+    "un_an_mai_tarziu": "3960226089"
+   },
+   {
+    "simbol": "TGN",
+    "an": 2024,
+    "ce": "profit",
+    "publicat": "168440520",
+    "un_an_mai_tarziu": "185628370"
+   },
+   {
+    "simbol": "TGN",
+    "an": 2024,
+    "ce": "datorii_scurt",
+    "publicat": "1062052915",
+    "un_an_mai_tarziu": "1275094166"
+   },
+   {
+    "simbol": "TGN",
+    "an": 2024,
+    "ce": "datorii_lung",
+    "publicat": "1877597301",
+    "un_an_mai_tarziu": "1877597299"
+   },
+   {
+    "simbol": "TRANSI",
+    "an": 2025,
+    "ce": "profit",
+    "publicat": "48038205",
+    "un_an_mai_tarziu": "48058205"
+   },
+   {
+    "simbol": "TRP",
+    "an": 2019,
+    "ce": "capitaluri",
+    "publicat": "209082883",
+    "un_an_mai_tarziu": "209082355"
+   },
+   {
+    "simbol": "TRP",
+    "an": 2019,
+    "ce": "datorii_scurt",
+    "publicat": "188313003",
+    "un_an_mai_tarziu": "139786314"
+   },
+   {
+    "simbol": "TRP",
+    "an": 2019,
+    "ce": "datorii_lung",
+    "publicat": "70454580",
+    "un_an_mai_tarziu": "70453892"
+   }
+  ],
+  "egale_adaugate": {
+   "FP": 14
+  }
+ },
+ "adaugate": {
+  "GREEN": "2026-11-22",
+  "PTR": "2026-11-22",
+  "RRC": "2026-11-22",
+  "FP": "2026-11-25"
+ }
+}

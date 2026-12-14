@@ -1,0 +1,421 @@
+{
+ "simbol": "SFG",
+ "despre": "Cifrele scorului fundamental pe SFG (Sphera Franchise Group S.A.: restaurantele KFC, Pizza Hut și Taco Bell din România, KFC în Italia și Republica Moldova, Cioccolatitaliani în Italia; francizele Hard Rock Cafe și Wagamama, încă fără restaurante; 179 de restaurante pe 5.11.2026; plătește redevențe lui Yum!), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. A doua fișă din BET-XT după grupul BET, scrisă în două sesiuni: cifrele, cu paginile, în un document de lucru privat (4.12.2026); fișierul, testele și documentul, aici (4.12.2026). Paginile sunt ale fișierelor PDF (în română), în date/cache/documente-sfg/. Baza: grupul (tipul C în rezultate-la-zi.csv; profitul și capitalurile acționarilor SFG), și la rândurile 8–9 (bugetul se aprobă numai pe grup, ca la ONE); compania singură (un holding: trăiește din dividendele filialelor) la rândurile 26 și 30 (decizia din 19.11.2026). Cifrele sunt cu IFRS 16, ca la celelalte firme; firma își comentează rezultatele și bugetul fără el. Capitalurile proprii sunt mici pe hârtie: la listare grupul s-a contabilizat ca „achiziție inversă”, cu prima de capital −518,3 mil. (T3 2026, p. 27); de aici P/BV mare, îndatorarea și Altman (rândurile 15, 20–22, regula neschimbată, nota pe rând). Ultimul raport: trimestrul III 2026 (26.11.2026, neauditat). Hotărârea autorului (4.12.2026): vecinii AQ, CFH și WINE (consumul din România).",
+ "nume_in_stiri": [
+  "sphera"
+ ],
+ "vecini": [
+  "AQ",
+  "CFH",
+  "WINE"
+ ],
+ "baza": {
+  "8": "grupul: bugetul aprobat de acționari e numai cel consolidat („rezultatele preconizate a fi generate de către companie la nivel consolidat”), normalizat și fără IFRS 16",
+  "9": "grupul: bugetul aprobat de acționari e numai cel consolidat; realizatul pe aceeași bază (normalizat, fără IFRS 16), din coloana anului trecut a bugetului următor",
+  "14": "grupul (situațiile consolidate)",
+  "15": "grupul (situațiile consolidate)"
+ },
+ "perioade": {
+  "despre": "grupul, situațiile consolidate IFRS (cu IFRS 16: chiriile restaurantelor trecute ca leasing), lei; profitul = profitul atribuibil acționarilor SFG (fără partenerul de 20% din Moldova: profitul total al grupului pe 9 luni 2026, 22.875 mii, e puțin mai mare; T3 2026, p. 26); veniturile = „Vânzări în restaurante”, fără „Alte venituri în restaurante” (4.361 mii pe 9 luni 2026); profitul din exploatare = „Profit din activitățile de exploatare”. Comparativele, din raportul cel mai nou care arată perioada; se potrivesc cu raportul lor inițial (nicio retratare). Pe 2024 și 2025, cifrele auditate (preliminarele dădeau 92.913 și 57.514 mii; un document de lucru privat, „Perioadele”)",
+  "2021-12-31": {
+   "luni": 12,
+   "profit": 18425000,
+   "venit": 1000312000,
+   "exploatare": 37733000
+  },
+  "2022-12-31": {
+   "luni": 12,
+   "profit": 37557000,
+   "venit": 1322822000,
+   "exploatare": 61356000
+  },
+  "2023-12-31": {
+   "luni": 12,
+   "profit": 71186000,
+   "venit": 1469172000,
+   "exploatare": 108933000
+  },
+  "2024-03-31": {
+   "luni": 3,
+   "profit": 22427000,
+   "venit": 365924000,
+   "exploatare": 32115000
+  },
+  "2024-06-30": {
+   "luni": 6,
+   "profit": 40729000,
+   "venit": 740009000,
+   "exploatare": 62934000
+  },
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 70410000,
+   "venit": 1143447000,
+   "exploatare": 103701000
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 96776000,
+   "venit": 1548382000,
+   "exploatare": 144181000
+  },
+  "2025-03-31": {
+   "luni": 3,
+   "profit": 6443000,
+   "venit": 362587000,
+   "exploatare": 15282000
+  },
+  "2025-06-30": {
+   "luni": 6,
+   "profit": 6216000,
+   "venit": 745209000,
+   "exploatare": 29197000
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 31163000,
+   "venit": 1151110000,
+   "exploatare": 62915000
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 56335000,
+   "venit": 1570926000,
+   "exploatare": 101494000
+  },
+  "2026-03-31": {
+   "luni": 3,
+   "profit": 4371000,
+   "venit": 377951000,
+   "exploatare": 13285000
+  },
+  "2026-06-30": {
+   "luni": 6,
+   "profit": 6955000,
+   "venit": 754512000,
+   "exploatare": 33419000
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 22630000,
+   "venit": 1163839000,
+   "exploatare": 61315000
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 106124000,
+  "active": 748333000,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 27, „Total active”, coloana 30 septembrie 2026; capitalurile atribuibile acționarilor SFG, 106.124 mii (capitalul emis 580.102, prima de capital −518.312, rezultatul reportat 45.376; interesele fără control, 142 mii, în afară)"
+ },
+ "sursa_perioade": "grupul: raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 26 (9 luni 2026 și 2025) și p. 27 (capitalurile); raportul pe semestrul I 2026 (bvb.ro, 28.08.2026), p. 29; raportul pe trimestrul I 2026 (bvb.ro, 21.05.2026), p. 19; rapoartele pe trimestrul I, semestrul I și trimestrul III 2025 (comparativele pe 2024: p. 19, 27, 19); raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Ernst & Young (bvb.ro, 27.03.2026), p. 233 (2025 și 2024); raportul anual 2023, p. 67 (2023); raportul anual 2022, p. 60 (2022); raportul anual 2021, p. 66 (2021)",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, grupul (profitul atribuibil acționarilor SFG), cu aceleași definiții ca în `perioade`; amortizarea = cele trei rânduri din fluxul de numerar (drepturile de utilizare, adică leasingul, imobilizările corporale și cele necorporale, cu pierderile din depreciere); EBITDA = profitul din exploatare + amortizarea (pe 12 luni la 30.09.2026, 234.841 mii, cu IFRS 16). Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Fiecare perioadă, din raportul cel mai nou care o arată.",
+  "baza": "grupul",
+  "cumulate": {
+   "2024-03-31": {
+    "luni": 3,
+    "venit": 365924000,
+    "exploatare": 32115000,
+    "amortizare": 26903000,
+    "profit": 22427000,
+    "sursa": "raportul pe trimestrul I 2025 (bvb.ro, 14.05.2025), p. 19 și 22, coloana trei luni 2024, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont25/SFG_20250514184657_RO-SFG-T1-2025-vf-small.pdf"
+   },
+   "2024-06-30": {
+    "luni": 6,
+    "venit": 740009000,
+    "exploatare": 62934000,
+    "amortizare": 55228000,
+    "profit": 40729000,
+    "sursa": "raportul pe semestrul I 2025 (bvb.ro, 28.08.2025), p. 27 și 31, coloana șase luni 2024, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont25/SFG_20250828220715_SFG-S1-2025-RO-SML.pdf"
+   },
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 1143447000,
+    "exploatare": 103701000,
+    "amortizare": 84500000,
+    "profit": 70410000,
+    "sursa": "raportul pe trimestrul III 2025 (bvb.ro, 14.11.2025), p. 19 și 22, coloana nouă luni 2024, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont25/SFG_20251114190846_RO-SFG-T3-2025.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 1548382000,
+    "exploatare": 144181000,
+    "amortizare": 113536000,
+    "profit": 96776000,
+    "sursa": "raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Ernst & Young (bvb.ro, 27.03.2026), p. 233 și 237, coloana 2024, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/SFG_20260327181351_SFG-2025-Anual-RO.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 362587000,
+    "exploatare": 15282000,
+    "amortizare": 30023000,
+    "profit": 6443000,
+    "sursa": "raportul pe trimestrul I 2026 (bvb.ro, 21.05.2026), p. 19 și 22, coloana trei luni 2025, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/SFG_20260521211604_SFG-T1-2026-RO-vf.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 745209000,
+    "exploatare": 29197000,
+    "amortizare": 63956000,
+    "profit": 6216000,
+    "sursa": "raportul pe semestrul I 2026 (bvb.ro, 28.08.2026), p. 29 și 33, coloana șase luni 2025, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/SFG_20260828215716_SFG-S1-2026-RO.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 1151110000,
+    "exploatare": 62915000,
+    "amortizare": 96121000,
+    "profit": 31163000,
+    "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 26 și 29, coloana nouă luni 2025, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/SFG_20261126211045_SFG-T3-2026-RO-vf.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 1570926000,
+    "exploatare": 101494000,
+    "amortizare": 131060000,
+    "profit": 56335000,
+    "sursa": "raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Ernst & Young (bvb.ro, 27.03.2026), p. 233 și 237, coloana 2025, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/SFG_20260327181351_SFG-2025-Anual-RO.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 377951000,
+    "exploatare": 13285000,
+    "amortizare": 32802000,
+    "profit": 4371000,
+    "sursa": "raportul pe trimestrul I 2026 (bvb.ro, 21.05.2026), p. 19 și 22, coloana trei luni 2026, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/SFG_20260521211604_SFG-T1-2026-RO-vf.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 754512000,
+    "exploatare": 33419000,
+    "amortizare": 64312000,
+    "profit": 6955000,
+    "sursa": "raportul pe semestrul I 2026 (bvb.ro, 28.08.2026), p. 29 și 33, coloana șase luni 2026, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/SFG_20260828215716_SFG-S1-2026-RO.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 1163839000,
+    "exploatare": 61315000,
+    "amortizare": 100008000,
+    "profit": 22630000,
+    "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 26 și 29, coloana nouă luni 2026, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/SFG_20261126211045_SFG-T3-2026-RO-vf.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 38673462,
+  "sursa": "buletinul lunar BVB (numar-actiuni.json); raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 4 și 35: 38.673.462 acțiuni de 15 lei, capitalul social 580.101.930 lei, după anularea celor 125.878 de acțiuni răscumpărate (înregistrată la Depozitarul Central pe 17.02.2026; până atunci, 38.799.340); acțiuni proprii 44.210 (0,11%), pentru planul de acțiuni al directorilor"
+ },
+ "istoric": {
+  "despre": "profitul atribuibil acționarilor SFG și capitalurile lor pe ani, mil. lei, grupul, din rapoartele anuale: 2017, raportul anual 2018, p. 28–29; 2018 și 2019, raportul anual 2019, p. 11–12 (2019 și în raportul anual 2020, p. 75–76); 2020, raportul anual 2020, p. 75–76; 2021, raportul anual 2021, p. 66–67; 2022, raportul anual 2022, p. 60–61; 2023, raportul anual 2023, p. 67–68; 2024–2025, raportul anual 2025, p. 233–234 (2024 și în raportul anual 2024, p. 218–219). Listată pe 9.11.2017: 9 ani, nu 10. 2020, an cu pierdere (pandemia): fără P/E",
+  "ani": {
+   "2017": {
+    "profit": 31.304,
+    "capitaluri": 104.525
+   },
+   "2018": {
+    "profit": 24.057,
+    "capitaluri": 128.68
+   },
+   "2019": {
+    "profit": 55.226,
+    "capitaluri": 172.05
+   },
+   "2020": {
+    "profit": -9.689,
+    "capitaluri": 148.868
+   },
+   "2021": {
+    "profit": 18.425,
+    "capitaluri": 131.877
+   },
+   "2022": {
+    "profit": 37.557,
+    "capitaluri": 116.067
+   },
+   "2023": {
+    "profit": 71.186,
+    "capitaluri": 142.13
+   },
+   "2024": {
+    "profit": 96.776,
+    "capitaluri": 154.431
+   },
+   "2025": {
+    "profit": 56.335,
+    "capitaluri": 126.452
+   }
+  }
+ },
+ "randuri": {
+  "1": {
+   "sursa": "aceleași situații ca în `perioade`; 12 luni la 30.09.2026 = 2025 + 9 luni 2026 − 9 luni 2025; la 30.09.2025 = 2024 + 9 luni 2025 − 9 luni 2024. Pe 9 luni față de 9 luni: −27,4%. Cauzele, după firmă (T3 2026, p. 6–8): consumatorii mai prudenți (mai ales în T2), publicitatea mai mare (+17,9% în T3), restaurantele noi încă nematurizate, închiderile (șapte Pizza Hut, două în Italia) și pierderile din curs (creditele sunt în euro). Fără IFRS 16, profitul net pe 9 luni e 28,3 mil. (−25,5%; T3 2026, p. 3)"
+  },
+  "2": {
+   "sursa": "rândul „Vânzări în restaurante”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": -143.44,
+   "inainte_de_impozit": 64.61,
+   "ce": "pe 12 luni la 30.09.2026: profitul înainte de impozit 64,61 (32,88 + 71,08 − 39,34) minus banii din exploatare înainte de impozit 208,05 (191,16 + 16,89 impozitul plătit): banii depășesc profitul. Cu plata leasingului scăzută (73,59 pe 12 luni, trecută de IFRS 16 la finanțare), 134,46: tot peste",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 26 și 29 (cu comparativele pe 9 luni 2025); raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Ernst & Young (bvb.ro, 27.03.2026), p. 233 și 237",
+   "zi": "30.09.2026"
+  },
+  "4": {
+   "valori": [
+    5.73,
+    4.04,
+    2.92,
+    2.29,
+    3.46
+   ],
+   "ani": "2021–2025: 106,87 / 18,66; 153,43 / 37,95; 209,52 / 71,75; 223,22 / 97,39; 197,01 / 56,87 (profitul net al grupului, cu partenerul din Moldova); și cu plata leasingului scăzută, 2025: 2,26",
+   "sursa": "numerarul net din exploatare la profitul net, grupul: raportul anual 2022, p. 60 și 63; raportul anual 2023, p. 67 și 71; raportul anual 2024, p. 222; raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Ernst & Young (bvb.ro, 27.03.2026), p. 233 și 237",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "Ernst & Young Assurance Services (2023–2025): opinii fără rezerve, pe consolidate și pe individuale, numai „aspecte cheie de audit” (obișnuite), fără paragraf de evidențiere; nicio retratare în rapoartele anuale 2023–2025 (căutat pe tot textul)",
+   "bine": true,
+   "sursa": "rapoartele auditorului pe 2023, 2024 și 2025 (2025: scanat, citit prin OCR, p. 1–2)",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": 72700000,
+   "buget_anterior": 105200000,
+   "sursa": "grupul, bugetele consolidate aprobate de AGOA (profitul net normalizat, fără IFRS 16, mil. lei): 72,7 pe 2026 (bugetul 2026, spheragroup.com, p. 3; SFG-BVC-2026.pdf; aprobat de AGOA din 29.04.2026, hotărârea nr. 1, punctul 4, p. 2, cu 100% din voturi; SFG-BVC-2026-hotarare-AGOA.pdf) și 105,2 pe 2025 (bugetul 2025, p. 3). Aceleași cifre în bugete-2026.csv (agregatorul brokerului). Pe 22.09.2026, conducerea a revizuit estimarea pe 2026 la 50,0–65,0 mil. profit normalizat (−31,2% … −10,6% față de buget; vânzări 1.580–1.600 mil.; T3 2026, p. 16–17): nu e buget rectificat aprobat de acționari, deci regula ia bugetul aprobat (decizia autorului, datoria 33, ca la ONE). Cu media estimării, 57,5, rândul ar ieși tot −2 (−45,3%)",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "9": {
+   "realizat_pe_bugetat": [
+    0.9556,
+    1.0157,
+    0.6835
+   ],
+   "realizat_anterior": 71900000,
+   "ani": "2023–2025",
+   "sursa": "grupul, profitul net normalizat, fără IFRS 16, realizat (coloana anului trecut din bugetul următor, cum o pune firma lângă buget, ca la TTS) / bugetat: 2023, 79,7 / 83,4 (bugetul 2024, p. 3; bugetul 2023, p. 3); 2024, 97,2 / 95,7 (bugetul 2025, p. 3; bugetul 2024, p. 3); 2025, 71,9 / 105,2 (bugetul 2026, p. 3; bugetul 2025, p. 3). Trei ani, nu cinci: bugetele pe 2021 și 2022 dau numai EBITDA, fără profit. Pe IFRS (profitul atribuibil), 2025 ar fi 56,3 / 105,2 = 0,536: tot −3. Pe 9 luni 2026, profitul fără IFRS 16 e 28,3 mil. din 72,7 bugetat (39%; T3 2026, p. 3). Bugetul corectat (72,7 × 0,6835 = 49,7) iese chiar sub capătul de jos al estimării revizuite a conducerii (22.09.2026: 50,0–65,0 mil.; T3 2026, p. 17)",
+   "zi": "2023–2025"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "prețurile din restaurante le stabilește firma; nicio autoritate nu aprobă un venit pe o perioadă"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026"
+  },
+  "14": {
+   "sursa": "istoricul din fișierul firmei (2017–2025, grupul)"
+  },
+  "15": {
+   "sursa": "istoricul din fișierul firmei (2017–2025, grupul). P/BV-ul mare vine din contabilizarea listării ca „achiziție inversă” (prima de capital −518,3 mil.): regula neschimbată, nota aici"
+  },
+  "16": {
+   "datorii_nete": 439.32,
+   "minoritari": 0.14,
+   "ebitda_12": 234.84,
+   "sursa": "datoriile nete la 30.09.2026 = creditele bancare (110,52 pe termen lung + 48,83 curente) + leasingul (260,21 + 73,32) − numerarul și depozitele (53,56) = 439,32; fără leasing, 105,79 (datoria netă bancară; firma dă 0,99 × EBITDA fără IFRS 16 la 30.06.2026, transcrierea conferinței pe S1 2026, p. 5). Interesele fără control, 0,14. EBITDA pe 12 luni = profitul din exploatare 99,89 (61,32 + 101,49 − 62,92) + amortizarea 134,95 (100,01 + 131,06 − 96,12) = 234,84, cu IFRS 16 (chiriile ies din EBITDA, iar leasingul intră în datorie). raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 26, 27 și 29; raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Ernst & Young (bvb.ro, 27.03.2026), p. 233 și 237"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16, cu leasingul (fără el, și fără IFRS 16 la EBITDA, ar fi sub 1: +2)",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 4.68,
+   "ce": "pe 12 luni la 30.09.2026: 99,89 profitul din exploatare / 21,33 dobânzile plătite (16,08 + 21,95 − 16,70; cu dobânda leasingului)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 29; raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Ernst & Young (bvb.ro, 27.03.2026), p. 237",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 6.04,
+   "ce": "30.09.2026: 642,07 datorii / 106,27 capitalurile totale (fără leasing, 308,54 / 106,27 = 2,90); capitalurile sunt mici din prima de capital negativă (−518,31), urmă a contabilizării listării: regula neschimbată, nota aici",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 27",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 0.34,
+   "ce": "30.09.2026: 91,41 active curente / 265,32 datorii curente (cu 73,32 leasing curent); restaurantele încasează pe loc și plătesc furnizorii la termen",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 27",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": -0.26,
+   "ce": "30.09.2026: 6,56 × (−0,2324) + 3,26 × 0,0606 + 6,72 × 0,1335 + 1,05 × 0,1655 (capitalul de lucru −173,91, rezultatul reportat 45,38 și profitul din exploatare pe 12 luni 99,89, la activele totale 748,33; capitalurile totale 106,27 la datoriile totale 642,07); tras în jos de leasing și de prima de capital negativă: regula neschimbată, nota aici",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 27; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "fără rating de credit al firmei (în raportul anual 2025 apar numai ratingurile băncilor, p. 269)",
+   "bine": null,
+   "sursa": "raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Ernst & Young (bvb.ro, 27.03.2026), tot textul",
+   "zi": "4.12.2026"
+  },
+  "24": {
+   "valoare": 100,
+   "cifra": "toate creditele bancare sunt în euro (EURIBOR 3M + marjă; 148,69 mil. la 31.12.2025), iar „Grupul nu are aranjamente formale pentru reducerea riscului valutar”: 100% din credite; 1,4% pe euro = −5,9 mil. la profitul înainte de impozit",
+   "sursa": "raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Ernst & Young (bvb.ro, 27.03.2026), p. 263–264 și 268–269",
+   "zi": "31.12.2025"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "numerar_liber": {
+    "2023": 61.89,
+    "2024": 108.0,
+    "2025": 85.41
+   },
+   "filiale": {
+    "2023": 0.0,
+    "2024": 4.96,
+    "2025": 5.25
+   },
+   "dividende_platite": 222.37,
+   "sursa": "compania singură (un holding: trăiește din dividendele filialelor, 106,76 mil. în 2025): numerarul net din exploatare − plățile pentru imobilizări corporale și necorporale: 2023, 62.560 − 668 mii (raportul anual 2024, p. 273); 2024, 108.560 − 561; 2025, 85.935 − 526 (raportul anual 2025, p. 289). Filialele: 2024, împrumuturi date 4,96; 2025, împrumuturi date 5,65, rambursate 0,60, investiții în filiale 0,20 (5,25). Dividendele plătite: 63.751 + 79.784 + 78.835 mii (aceleași pagini)",
+   "zi": "2025"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile acționarilor SFG la 30.09.2026 (mici din prima de capital negativă: ROE-ul iese mare)"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1, veniturile ca la rândul 2"
+  },
+  "30": {
+   "cifra": "nimeni nu are peste 50%; Radu Dimofte, „beneficiar final real al companiei-mamă”, controlează 48,01% prin Shaletia Ventures (29,64%) și Wellkept Group (18,37%) și, la adunările cu prezență de ~89%, are majoritatea voturilor exprimate; dividendele pe 2024 (1,09 + 1,04 lei) și pe 2025 (1,06 + 0,932 lei) s-au plătit cu numerarul liber al companiei pozitiv după filiale. Din 28.10.2026, dividendele cer acordul scris al UniCredit (AGEA, punctul 6)",
+   "numerar_liber": {
+    "2024": 108.0,
+    "2025": 85.41
+   },
+   "filiale": {
+    "2024": 4.96,
+    "2025": 5.25
+   },
+   "sursa": "numerarul liber și filialele, ca la rândul 26; acționarii, raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 26.11.2026), p. 35, și raportul anual 2025, situațiile financiare consolidate IFRS, auditate de Ernst & Young (bvb.ro, 27.03.2026), p. 278; dividendele, „Info dividend” bvb.ro și hotărârile AGOA din 29.04.2026 (nr. 2, p. 2) și 28.10.2026 (nr. 1); condiția UniCredit, convocatorul AGEA din 28.10.2026, p. 3",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 3.0,
+   "cifra": "3,00% (persoanele fizice, 30.06.2026, 1.161.041 acțiuni; la 17.02.2026, 3,20%)",
+   "sursa": "bvb.ro, fila „Emitent” (sursa: emitentul, 30.06.2026)",
+   "zi": "30.06.2026"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "10": "fără rating, deci fără prognoza unei agenții; analiștii, necitiți. Estimarea revizuită a conducerii pe 2026 (22.09.2026: profit normalizat 50,0–65,0 mil., EBITDA fără IFRS 16 130–145 mil.; T3 2026, p. 16–17) e a firmei, nu a analiștilor (ca la TTS)",
+  "12": "cel mai mare proiect din ultimii 10 ani, neales: candidații sunt KFC Italia (din 2017; pierdere netă 4,4 mil. lei în 2025, cu închideri; raportul anual 2025, p. 34), planul de deschideri din bugete (pe 2025, 7 restaurante noi din 13 planificate; pe 2026, 21 planificate, rețeaua de la 178 la 179 până pe 5.11.2026) și Cioccolatitaliani (20 de locații în 5 ani din 2025; 2 deschise la 30.09.2026). Niciunul n-are un plan scris cu cost și termen de comparat cu realizarea; întârzierea la Cioccolatitaliani e sub 2 ani"
+ }
+}

@@ -1,0 +1,805 @@
+{
+ "sursa": "API brokerului: `DailyValues` cu simbolul gol, pe fiecare zi; `Symbol` pe fiecare titlu",
+ "zile": [
+  "2026-10-12",
+  "2026-11-06"
+ ],
+ "piete": [
+  "REGS"
+ ],
+ "simboluri_vazute": 625,
+ "titluri": [
+  {
+   "simbol": "AAG",
+   "nume": "Aages",
+   "isin": "ROAAGEACNOR7",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ALR",
+   "nume": "ALRO S.A.",
+   "isin": "ROALROACNOR0",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ALT",
+   "nume": "ALTUR S.A.",
+   "isin": "ROALTCACNOR1",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ALU",
+   "nume": "Alumil Rom Industry",
+   "isin": "ROALUMACNOR8",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "AQ",
+   "nume": "Aquila Part Prod Com",
+   "isin": "RO7066ZEA1R9",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ARM",
+   "nume": "Armatura",
+   "isin": "ROARMAACNOR7",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "AROBS",
+   "nume": "Arobs Transilvania Software",
+   "isin": "ROWMR49B0RG5",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ARS",
+   "nume": "Aerostar",
+   "isin": "ROAEROACNOR5",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ARTE",
+   "nume": "Artego Jiu",
+   "isin": "ROARTEACNOR4",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ATB",
+   "nume": "Antibiotice",
+   "isin": "ROATBIACNOR9",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "BCM",
+   "nume": "Casa de Bucovina-Club de Munte",
+   "isin": "ROBUCMACNOR5",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "BKBETETF",
+   "nume": "Fondul Deschis de Investitii ETF BET Brk",
+   "isin": "ROI5QA8H0ES9",
+   "piata": "REGS",
+   "fel": "etf",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "BNET",
+   "nume": "Bittnet Systems Bucuresti",
+   "isin": "ROBNETACNOR1",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "BRD",
+   "nume": "BRD - Groupe Societe Generale",
+   "isin": "ROBRDBACNOR2",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "BRK",
+   "nume": "Ssif Brk Financial Group",
+   "isin": "ROBRKOACNOR0",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "BRM",
+   "nume": "Bermas",
+   "isin": "ROBEMAACNOR3",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "BTBETRETF",
+   "nume": "Fdi Bt Index Romania ETF BET-Tr",
+   "isin": "ROGEF1KGQBE5",
+   "piata": "REGS",
+   "fel": "etf",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "BTF",
+   "nume": "F.i.a.i.r. BET Fi Index Invest",
+   "isin": "ROFIIN0000T6",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "BUCV",
+   "nume": "Bucur Bucuresti",
+   "isin": "ROBUCVACNOR6",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "BVB",
+   "nume": "SC Bursa de Valori Bucuresti",
+   "isin": "ROBVBAACNOR0",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "CAOR",
+   "nume": "SIF Hoteluri",
+   "isin": "ROCAORACNOR9",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "CBC",
+   "nume": "Carbochim",
+   "isin": "ROCBCHACNOR3",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "CFH",
+   "nume": "Cris-Tim Family Holding",
+   "isin": "ROM2TZIHW2M4",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "CMCM",
+   "nume": "Comcm Constanta",
+   "isin": "ROCMCMACNOR0",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "CMF",
+   "nume": "Comelf",
+   "isin": "ROCMBFACNOR6",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "CMP",
+   "nume": "Compa",
+   "isin": "ROCMPSACNOR9",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "CNTE",
+   "nume": "Conted Dorohoi",
+   "isin": "ROCNTEACNOR9",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "COMI",
+   "nume": "Condmag",
+   "isin": "ROCOMIACNOR3",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "COTE",
+   "nume": "Conpet Ploiesti",
+   "isin": "ROCOTEACNOR7",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "CRC",
+   "nume": "Chimcomplex Borzesti Onesti",
+   "isin": "ROCHOBACNOR8",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "DIGI",
+   "nume": "Digi Communications",
+   "isin": "NL0012294474",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "EAI",
+   "nume": "Electro-Alfa International",
+   "isin": "RO249YW1FZP5",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "EBS",
+   "nume": "Erste Group Bank Ag",
+   "isin": "AT0000652011",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ECT",
+   "nume": "Grupul Industrial Electrocontact",
+   "isin": "ROELBOACNOR6",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "EFO",
+   "nume": "Turism, Hoteluri, Restaurante Marea Neagra",
+   "isin": "ROEFRIACNOR6",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "EL",
+   "nume": "Societatea Energetica Electrica",
+   "isin": "ROELECACNOR5",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ELGS",
+   "nume": "AETA SA",
+   "isin": "ROELGSACNOR6",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ELJ",
+   "nume": "Electroaparataj",
+   "isin": "ROELJBACNOR6",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ELMA",
+   "nume": "Electromagnetica Bucuresti",
+   "isin": "ROELMAACNOR2",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ENP",
+   "nume": "Compania Energopetrol",
+   "isin": "ROENPCACNOR7",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "EVER",
+   "nume": "Evergent Investments",
+   "isin": "ROSIFBACNOR0",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "FP",
+   "nume": "Fondul Proprietatea",
+   "isin": "ROFPTAACNOR5",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "GIBEFETF",
+   "nume": "Fondul Deschis de Investitii Globinvest Energy&financials ETF",
+   "isin": "ROX7TXYKFM40",
+   "piata": "REGS",
+   "fel": "etf",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "GIBXTETF",
+   "nume": "Fdi Globinvest BET-Xt ETF",
+   "isin": "ROVI0N2LBO40",
+   "piata": "REGS",
+   "fel": "etf",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "GREEN",
+   "nume": "Green Tech International",
+   "isin": "ROY8LUD7G9C1",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "H2O",
+   "nume": "S.p.e.e.h. Hidroelectrica",
+   "isin": "RO4Q0Z5RO1B6",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "IARV",
+   "nume": "Iar Brasov",
+   "isin": "ROIARVACNOR1",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ICBETNETF",
+   "nume": "Intercapital BET-Trn Ucits ETF",
+   "isin": "HRICAMFBTRB1",
+   "piata": "REGS",
+   "fel": "etf",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ICCROETF",
+   "nume": "Intercapital Crobex10tr Ucits ETF",
+   "isin": "HRICAMFC10C4",
+   "piata": "REGS",
+   "fel": "etf",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ICGROETF",
+   "nume": "Intercap EUR Ro Gbond 5-10 yr Ucits ETF",
+   "isin": "HRICAMFRGBB8",
+   "piata": "REGS",
+   "fel": "etf",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ICSLOETF",
+   "nume": "Intercapital Sbitop Tr Ucits ETF",
+   "isin": "HRICAMFSBTC7",
+   "piata": "REGS",
+   "fel": "etf",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ICWIGETF",
+   "nume": "Intercapital Poland Wig30tr Ucits ETF",
+   "isin": "HRICAMUPW3B6",
+   "piata": "REGS",
+   "fel": "etf",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "IMP",
+   "nume": "Impact Developer & Contractor",
+   "isin": "ROIMPCACNOR0",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "INFINITY",
+   "nume": "Infinity Capital Investments",
+   "isin": "ROSIFEACNOR4",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "LION",
+   "nume": "Lion Capital",
+   "isin": "ROSIFAACNOR2",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "LONG",
+   "nume": "Longshield Investment Group",
+   "isin": "ROSIFDACNOR6",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "M",
+   "nume": "Medlife",
+   "isin": "ROMEDLACNOR6",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "MECF",
+   "nume": "Mecanica Ceahlau",
+   "isin": "ROMECFACNOR0",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "MFC",
+   "nume": "Mf Capital",
+   "isin": "ROMECEACNOR3",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "NAPO",
+   "nume": "SC de Constructii Napoca Cluj Napoca",
+   "isin": "RONAPOACNOR0",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "NC",
+   "nume": "Novere Capital",
+   "isin": "ROX9GQFJ81G8",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "OIL",
+   "nume": "Oil Terminal",
+   "isin": "ROOILTACNOR9",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ONE",
+   "nume": "One United Properties",
+   "isin": "ROJ8YZPDHWW8",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "PBK",
+   "nume": "Patria Bank",
+   "isin": "ROBACRACNOR6",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "PE",
+   "nume": "Premier Energy Plc",
+   "isin": "CY0200900914",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "PPL",
+   "nume": "Promateris",
+   "isin": "ROPRLAACNOR7",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "PREB",
+   "nume": "Prebet Aiud",
+   "isin": "ROPREBACNOR0",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "PREH",
+   "nume": "Prefab Bucuresti",
+   "isin": "ROPREHACNOR7",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "PTENGETF",
+   "nume": "Fdi ETF Energie Patria-Tradeville",
+   "isin": "ROR9ULE5VKA1",
+   "piata": "REGS",
+   "fel": "etf",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "PTR",
+   "nume": "Rompetrol Well Services",
+   "isin": "ROPESAACNOR0",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "RMAH",
+   "nume": "Farmaceutica Remedia  Deva",
+   "isin": "RORMAHACNOR2",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ROC1",
+   "nume": "Roca Industry Holdingrock1",
+   "isin": "RO9FY9SRFU46",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "ROCE",
+   "nume": "Romcarbon  Buzau",
+   "isin": "ROROCEACNOR1",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "RPH",
+   "nume": "Ropharma Brasov",
+   "isin": "ROIAFRACNOR4",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "RRC",
+   "nume": "Rompetrol Rafinare",
+   "isin": "ROPTRMACNOR5",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "SAFE",
+   "nume": "Safetech Innovations",
+   "isin": "RO0MDTLNZV25",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "SFG",
+   "nume": "Sphera Franchise Group",
+   "isin": "ROSFGPACNOR4",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "SMTL",
+   "nume": "Simtel Team",
+   "isin": "RONLG8JKKYH3",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "SNG",
+   "nume": "S.n.g.n. Romgaz",
+   "isin": "ROSNGNACNOR3",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "SNN",
+   "nume": "Nuclearelectrica",
+   "isin": "ROSNNEACNOR8",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "SNO",
+   "nume": "Santierul Naval Orsova",
+   "isin": "ROSAUVACNOR4",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "SNP",
+   "nume": "OMV Petrom",
+   "isin": "ROSNPPACNOR9",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "SOCP",
+   "nume": "SOCEP S.A.",
+   "isin": "ROSOCPACNOR5",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "STK",
+   "nume": "Stk Emergent",
+   "isin": "ROFIIN000015",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "STZ",
+   "nume": "Sinteza",
+   "isin": "ROSTZOACNOR8",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "TBK",
+   "nume": "Transilvania Broker de Asigurare",
+   "isin": "ROTBKAACNOR5",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "TBM",
+   "nume": "Turbomecanica",
+   "isin": "ROTBMBACNOR9",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "TEL",
+   "nume": "C.n.t.e.e. Transelectrica",
+   "isin": "ROTSELACNOR9",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "TGN",
+   "nume": "S.n.t.g.n. Transgaz",
+   "isin": "ROTGNTACNOR8",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "TLV",
+   "nume": "Banca Transilvania",
+   "isin": "ROTLVAACNOR1",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "TRANSI",
+   "nume": "Transilvania Investments Alliance",
+   "isin": "ROSIFCACNOR8",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "TRIP",
+   "nume": "Christian '76 Tour",
+   "isin": "ROE1N5GQPH38",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "TRP",
+   "nume": "Teraplast",
+   "isin": "ROTRPLACNOR7",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "TTS",
+   "nume": "Transport Trade Services",
+   "isin": "ROYCRRK66RD8",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "TVBETETF",
+   "nume": "Fdi ETF BET Patria-Tradeville",
+   "isin": "ROETF0000019",
+   "piata": "REGS",
+   "fel": "etf",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "UAM",
+   "nume": "UAMT S.A.",
+   "isin": "ROUAMTACNOR1",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "UZT",
+   "nume": "UZTEL S.A.",
+   "isin": "ROUZTEACNOR5",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "VNC",
+   "nume": "Vrancart",
+   "isin": "ROVRJUACNOR7",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  },
+  {
+   "simbol": "WINE",
+   "nume": "Purcari Wineries Public Company Limited",
+   "isin": "CY0107600716",
+   "piata": "REGS",
+   "fel": "actiune",
+   "moneda": "RON"
+  }
+ ]
+}

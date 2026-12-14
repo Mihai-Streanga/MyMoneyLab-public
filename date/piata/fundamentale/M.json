@@ -1,0 +1,333 @@
+{
+ "simbol": "M",
+ "despre": "Cifrele scorului fundamental pe M (Med Life SA, București: rețeaua privată de sănătate MedLife — clinici, spitale, laboratoare, stomatologie, abonamente pentru firme, farmacii), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. Prima fișă a pasului 3 al planului autorului (acțiunile deținute), scrisă pe 25.11.2026; cifrele, cu paginile, în un document de lucru privat Paginile sunt ale fișierelor PDF. Baza: grupul (situațiile consolidate IFRS-UE, partea acționarilor MedLife), ca rândul din rezultate-la-zi.csv; bugetele (8, 9), compania singură, cum le aprobă AGOA; dividendul: MedLife n-a plătit dividend acționarilor ei.",
+ "nume_in_stiri": [
+  "medlife",
+  "med life"
+ ],
+ "vecini": [],
+ "baza": {
+  "14": "grupul (situațiile consolidate)",
+  "15": "grupul (situațiile consolidate)"
+ },
+ "perioade": {
+  "despre": "grupul, situațiile consolidate IFRS-UE, profitul atribuibil proprietarilor Grupului (fără interesele care nu controlează: −15,1 mil. pe 2025, −5,1 pe 9 luni 2026); veniturile = „Venituri din contracte cu clienții” (fără „Alte venituri operaționale”); profitul din exploatare = „Profit operațional”",
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 25149661,
+   "venit": 1978668707,
+   "exploatare": 112927259
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 25035987,
+   "venit": 2715574711,
+   "exploatare": 140408371
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 4682747,
+   "venit": 2361915728,
+   "exploatare": 122692182
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 11266998,
+   "venit": 3173518743,
+   "exploatare": 158994730
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": -19721287,
+   "venit": 2638764528,
+   "exploatare": 142313756
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 432361268,
+  "active": 3405102390,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 20.11.2026), p. 9, „Total active”, coloana 30 septembrie 2026"
+ },
+ "sursa_perioade": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 20.11.2026), p. 9 (capitalurile atribuibile) și p. 10 (9 luni 2026 și 2025); raportul pe trimestrul III 2025 (bvb.ro, 14.11.2025), p. 8 (9 luni 2024); raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 31.03.2026), p. 162 (2025 și 2024)",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre: perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, grupul (situațiile consolidate IFRS-UE). Veniturile = „Venituri din contracte cu clienții”; amortizarea = „Amortizare, depreciere și ajustări de valoare ale imobilizărilor”; rezultatul din exploatare = „Profit operațional”; profitul = partea „Proprietarilor Grupului”; EBITDA = rezultatul din exploatare + amortizarea. Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Fiecare perioadă, din raportul cel mai nou care o are (anul trecut, din coloana de comparație). Paginile sunt ale fișierelor PDF.",
+  "baza": "grupul",
+  "cumulate": {
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 1978668707,
+    "exploatare": 112927259,
+    "amortizare": 177009205,
+    "profit": 25149661,
+    "sursa": "raportul pe trimestrul III 2025, situațiile consolidate (bvb.ro, 14.11.2025), p. 8, coloana 9 luni 2024",
+    "pdf": "https://bvb.ro/infocont/infocont25/M_20251113182955_MED-LIFE-Q3-2025-IFRS-Consolidated-RO.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 2715574711,
+    "exploatare": 140408371,
+    "amortizare": 254592721,
+    "profit": 25035987,
+    "sursa": "raportul anual 2025, situațiile consolidate (bvb.ro, 31.03.2026), p. 162, coloana 2024",
+    "pdf": "https://bvb.ro/infocont/infocont26/M_20260330235945_RO-Raport-anual-2025-final-Ro-combined.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 777633321,
+    "exploatare": 43975697,
+    "amortizare": 69092758,
+    "profit": 13377405,
+    "sursa": "raportul pe trimestrul I 2026, situațiile consolidate (bvb.ro, 29.05.2026), p. 10, coloana trimestrul I 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/M_20260528223206_MED-LIFE-Q1-2026-IFRS-Consolidated-RO.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 1573957005,
+    "exploatare": 84307467,
+    "amortizare": 141854374,
+    "profit": -2561023,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 28.08.2026), p. 9, coloana semestrul I 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/M_20260827212101_MED-LIFE-H1-2026-IFRS-Consolidated-RO.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 2361915728,
+    "exploatare": 122692182,
+    "amortizare": 215699965,
+    "profit": 4682747,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 20.11.2026), p. 10, coloana 9 luni 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/M_20261120082548_MED-LIFE-9mo-2026-IFRS-Consolidated-RO-v1.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 3173518743,
+    "exploatare": 158994730,
+    "amortizare": 285792831,
+    "profit": 11266998,
+    "sursa": "raportul anual 2025, situațiile consolidate (bvb.ro, 31.03.2026), p. 162, coloana 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/M_20260330235945_RO-Raport-anual-2025-final-Ro-combined.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 853140353,
+    "exploatare": 42520629,
+    "amortizare": 77260187,
+    "profit": 9782644,
+    "sursa": "raportul pe trimestrul I 2026, situațiile consolidate (bvb.ro, 29.05.2026), p. 10, coloana trimestrul I 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/M_20260528223206_MED-LIFE-Q1-2026-IFRS-Consolidated-RO.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 1738986990,
+    "exploatare": 86257266,
+    "amortizare": 155699905,
+    "profit": -27799153,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 28.08.2026), p. 9, coloana semestrul I 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/M_20260827212101_MED-LIFE-H1-2026-IFRS-Consolidated-RO.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 2638764528,
+    "exploatare": 142313756,
+    "amortizare": 235317769,
+    "profit": -19721287,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 20.11.2026), p. 10, coloana 9 luni 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/M_20261120082548_MED-LIFE-9mo-2026-IFRS-Consolidated-RO-v1.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 531481968,
+  "sursa": "bvb.ro, pagina M, fila „Emitent”, structura acționariatului la 30.06.2026 (531.481.968, total; neschimbat de la majorarea din 2023, 132.870.492 → 531.481.968, aceeași filă)"
+ },
+ "istoric": {
+  "despre": "profitul atribuibil proprietarilor Grupului și capitalurile atribuibile, pe ani, mil. lei, grupul (situațiile consolidate IFRS-UE, fiecare an din cel mai nou raport anual care îl arată): 2016, raportul anual 2018 (bvb.ro, 23.04.2019), p. 30 și 49; 2017, raportul anual 2019 (bvb.ro, 24.04.2020), p. 29 și 49; 2018, raportul anual 2020 (bvb.ro, 29.04.2021), p. 30 și 50; 2019, raportul anual 2021 (bvb.ro, 29.04.2022), p. 28 și 46 (retratat: în raportul pe 2019, 16,55 profitul și 187,09 capitalurile); 2020, raportul anual 2021, p. 65 și 64; 2021, raportul anual 2022 (bvb.ro, 28.04.2023), p. 77 și 76; 2022, raportul anual 2023 (bvb.ro, 30.04.2024), p. 96 și 95; 2023, raportul anual 2024 (bvb.ro, 30.04.2025), p. 247 și 246; 2024–2025, raportul anual 2025, p. 162 și 161. 2016–2019, din tabelele pe 3 ani ale raportului administratorilor. Formularele MF ale companiei singure nu se folosesc: compania face un sfert din vânzările grupului (2025: profitul ei 8,75 mil., al grupului 11,27)",
+  "ani": {
+   "2016": {
+    "profit": -5.11,
+    "capitaluri": 81.5465
+   },
+   "2017": {
+    "profit": 4.3827,
+    "capitaluri": 152.0366
+   },
+   "2018": {
+    "profit": 13.3703,
+    "capitaluri": 159.3508
+   },
+   "2019": {
+    "profit": 13.6113,
+    "capitaluri": 184.1485
+   },
+   "2020": {
+    "profit": 56.7029,
+    "capitaluri": 241.2735
+   },
+   "2021": {
+    "profit": 102.6139,
+    "capitaluri": 338.1094
+   },
+   "2022": {
+    "profit": 32.1731,
+    "capitaluri": 416.7808
+   },
+   "2023": {
+    "profit": 3.6843,
+    "capitaluri": 415.2913
+   },
+   "2024": {
+    "profit": 25.036,
+    "capitaluri": 432.6258
+   },
+   "2025": {
+    "profit": 11.267,
+    "capitaluri": 483.9717
+   }
+  }
+ },
+ "randuri": {
+  "2": {
+   "sursa": "„Venituri din contracte cu clienții”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": 0,
+   "inainte_de_impozit": 19.1376,
+   "ce": "profitul înainte de impozit minus banii generați din exploatare (înainte de dobânzi și impozit), 2025: 19,14 − 328,79 = −309,65, deci zero; diferența mare vine din amortizare (285,8) și din dobânzi (96,6), care scad profitul fără să scadă banii din exploatare",
+   "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 31.03.2026), p. 163",
+   "zi": "2025"
+  },
+  "4": {
+   "valori": [
+    2.22,
+    5.74,
+    49.81,
+    11.41,
+    19.77
+   ],
+   "ani": "2021–2025: 227,40 / 102,61; 184,62 / 32,17; 183,51 / 3,68; 285,62 / 25,04; 222,70 / 11,27",
+   "sursa": "numerarul net din exploatare, fiecare an din cel mai nou raport anual care îl arată: 2021, raportul anual 2022 (bvb.ro, 28.04.2023), p. 78; 2022, raportul anual 2023 (bvb.ro, 30.04.2024), p. 97; 2023, raportul anual 2024 (bvb.ro, 30.04.2025), p. 248; 2024–2025, raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 31.03.2026), p. 163; profitul, istoricul de mai sus",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "opinie fără rezerve pe 2025 și 2024 (Deloitte Audit, auditor din 2024); pe 2023, Ernst & Young Assurance Services (pagina opiniei e imagine, necitită); nicio retratare a profitului sau a capitalurilor în ultimii 3 ani (anul trecut din fiecare raport anual 2023–2025 = cifra din raportul de dinainte); în raportul pe 2023 s-a refăcut numai rezultatul pe acțiune pe 2022, după acțiunile gratuite din 2023",
+   "bine": true,
+   "sursa": "raportul anual 2025, raportul auditorului, p. 153; raportul anual 2024 (bvb.ro, 30.04.2025), p. 389; raportul anual 2023 (bvb.ro, 30.04.2024), p. 85 și 96",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": 23465771,
+   "buget_anterior": 26235927,
+   "sursa": "compania singură, bugetele aprobate de AGOA (rezultatul net, lei): 23.465.771 pe 2026 (Bugetul pentru anul 2026, Med Life S.A., medlife.ro, relația cu investitorii, AGA din 30 aprilie 2026, p. 2) și 26.235.927 pe 2025 (Bugetul 2025, AGA din 29 aprilie 2025, p. 2, imagine, citită pe captură). Bugetul grupului pe 2026, ca informație: 35,93 mil. rezultatul net (cu interesele fără control; același în bugete-2026.csv, din agregatorul brokerului)",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "9": {
+   "realizat_pe_bugetat": [
+    2.1985,
+    0.0921,
+    3.6961,
+    1.419,
+    0.3337
+   ],
+   "realizat_anterior": 8754920,
+   "ani": "2021–2025",
+   "sursa": "compania singură, rezultatul net realizat (formularele MF; același în coloana „auditate” a bugetului de anul următor) / bugetat (BVC aprobat de AGOA, medlife.ro, relația cu investitorii, adunările generale): 2021, 55.484 / 25.237 mii lei; 2022, 3.607 / 39.182 mii lei; 2023, 16.734 / 4.527 mii lei; 2024, 22.496 / 15.854 mii lei; 2025, 8.755 / 26.236 mii lei (bugetele pe 2022, 2023 și 2025, p. 2, imagini, citite pe captură; 2021 și 2024, p. 2)",
+   "zi": "2021–2025"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "MedLife nu e firmă reglementată: 51% din venituri vin de la persoane fizice și 15% de la firme, la prețurile ei; 34% vin prin Casa Națională de Asigurări de Sănătate (CNAS), pe tarifele și plafoanele ei, dar nu ca venit aprobat pe o perioadă, ca la rețelele de energie (raportul anual 2025, p. 38)"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026"
+  },
+  "14": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul firmei (2016–2025, grupul)"
+  },
+  "15": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul firmei (2016–2025, grupul)"
+  },
+  "16": {
+   "datorii_nete": 1866.99,
+   "minoritari": 57.98,
+   "ebitda_12": 484.03,
+   "sursa": "datoriile nete la 30.09.2026 = creditele (1.487,95 pe termen lung + 120,93 porțiunea curentă) + descoperirea de cont (28,50) + leasingul (299,47 + 126,54) − numerarul (196,40) = 1.866,99; interesele care nu controlează, 57,98; EBITDA pe 12 luni = profitul din exploatare 178,62 (158,99 − 122,69 + 142,31) + amortizarea 305,41 (285,79 − 215,70 + 235,32); raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 20.11.2026), p. 9–10; raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 31.03.2026), p. 162"
+  },
+  "17": {
+   "sursa": "fără vecini: MedLife e singura rețea privată de servicii medicale la BVB (Antibiotice, Biofarm și Zentiva fac medicamente, nu servicii)"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 2.07,
+   "ce": "pe 12 luni la 30.09.2026: 178,62 profitul din exploatare / 86,21 dobânzi plătite (82,70 − 45,30 + 48,82); cu dobânzile din contul de profit („Costul finanțării”, 107,85 pe 12 luni), 1,66",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 20.11.2026), p. 10–11; raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 31.03.2026), p. 162–163",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 6.74,
+   "ce": "grupul, 30.09.2026: 2.914,76 / 432,36 (capitalurile atribuibile); din datorii, credite și leasing 2.063,38",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 20.11.2026), p. 9",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 0.78,
+   "ce": "30.09.2026: 804,09 / 1.028,41",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 20.11.2026), p. 9",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": 0.07,
+   "ce": "30.09.2026: 6,56 × −0,066 + 3,26 × −0,003 + 6,72 × 0,052 + 1,05 × 0,148 (capitalul de lucru −224,32, rezultatul reportat −9,95 și profitul din exploatare pe 12 luni 178,62, la activele totale 3.405,10; capitalurile atribuibile la datoriile totale)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 20.11.2026), p. 9; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "fără rating public (căutat pe tot textul raportului anual 2025: numai ratingurile băncilor, la riscul de credit)",
+   "bine": null,
+   "sursa": "raportul anual 2025 (bvb.ro, 31.03.2026), p. 215 și 281",
+   "zi": "25.11.2026"
+  },
+  "24": {
+   "valoare": 96.8,
+   "cifra": "96,8% în euro la 31.12.2025: creditul sindicalizat (1.453,23 din 1.456,22 mil. lei, EURIBOR, scadent 2027–2031) și trei credite bilaterale (11,31 din 55,97); fără instrumente de acoperire, numai acoperirea „naturală” a abonamentelor în euro (raportul anual 2025, p. 58); pe 9 luni 2026, diferențele de curs au costat 61,7 mil.",
+   "sursa": "raportul anual 2025 (bvb.ro, 31.03.2026), p. 47–48 și 58; raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE, neauditate (bvb.ro, 20.11.2026), p. 11",
+   "zi": "31.12.2025"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile atribuibile la 30.09.2026"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1, veniturile ca la rândul 2"
+  },
+  "30": {
+   "cifra": "nimeni n-a cerut dividend: MedLife n-a plătit dividend acționarilor ei; profitul merge la rezerve, „în vederea reinvestirii” (raportul anual 2025, p. 204). Familia fondatoare controlează firma împreună: Mihaela Cristescu (14,04%) și fiii ei, Mihail Marcu (12,46%) și Nicolae Marcu, peste 25% (raportul anual 2025, p. 166); fondul de pensii NN 13,00%, alte firme 46,35%, persoanele fizice 14,14% (30.06.2026)",
+   "bine": true,
+   "sursa": "bvb.ro, pagina M, fila „Emitent”, structura acționariatului din 30.06.2026; raportul anual 2025 (bvb.ro, 31.03.2026), p. 166 și 204",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 14.14,
+   "cifra": "14,14% (75.136.496 acțiuni la persoane fizice, fără cei doi fondatori numiți; 30.06.2026; la 31.12.2025, 14,00%)",
+   "sursa": "bvb.ro, pagina M, fila „Emitent”, structura acționariatului (sursa: emitentul), din 30.06.2026 și din 31.12.2025",
+   "zi": "30.06.2026"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "10": "fără rating, deci fără prognoza unei agenții; analiștii, necitiți",
+  "12": "cel mai mare proiect din ultimii 10 ani, neales: creșterea vine din zeci de achiziții de clinici și din extinderi de spitale, nu dintr-un proiect cu plan și termen",
+  "17": "MedLife e singura rețea privată de servicii medicale la BVB: n-are vecini",
+  "26": "fără dividend: MedLife n-a plătit dividend acționarilor ei (numai filialele, intereselor care nu controlează: 1,40 mil. în 2023, 2,07 în 2024, 3,70 în 2025; rapoartele anuale 2024, p. 248, și 2025, p. 163); regula măsoară din ce bani se plătește dividendul, deci n-are ce măsura",
+  "27": "fără dividend: nicio plată în „Info dividend” bvb.ro; profitul merge la rezerve (raportul anual 2025, p. 204)"
+ }
+}

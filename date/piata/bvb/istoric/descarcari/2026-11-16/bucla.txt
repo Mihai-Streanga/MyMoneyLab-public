@@ -1,0 +1,374 @@
+Datele pe disc: după închidere (seara): 16.11.2026, la 19:03, 76 de emisiuni; după deschidere (dimineața): 16.11.2026, la 10:19, 76 de emisiuni; la cerere: 12.11.2026, la 15:44, 23 de emisiuni.
+
+Bucla seară → dimineață, ședința din 16.11.2026: ordinele din analiza de seară pe datele până la 13.11.2026, față de tranzacțiile ședinței (ziua întreagă); 76 de emisiuni descărcate dimineața. Fără verdicte și fără recomandări.
+
+Pe variante, din 76 de emisiuni: atinse în ședință față de media procentelor prezise de seară pe aceleași emisiuni (cât de des a fost atinsă limita pe istoric).
+    la ref.:  desch. 30 din 76 (prezis 44%), în zi 35 din 76 (prezis 53%)
+    −0,1%:    desch. 12 din 76 (prezis 21%), în zi 20 din 76 (prezis 33%)
+    −0,25%:   desch. 9 din 76 (prezis 15%), în zi 16 din 76 (prezis 25%)
+    −0,5%:    desch. 4 din 76 (prezis 9%), în zi 8 din 76 (prezis 14%)
+    −1%:      desch. 2 din 76 (prezis 3%), în zi 4 din 76 (prezis 6%)
+
+Pe fiecare emisiune:
+  R2706A: referința 100,4710 (13.11.2026); prima tranzacție 100,4749 la 11:20:14; minimul 100,4749; 492 de titluri.
+     la ref. limita 100,4710: desch. nu (prezis 63%), în zi nu (prezis 75%)
+       −0,1% limita 100,3705: desch. nu (prezis 23%), în zi nu (prezis 42%)
+      −0,25% limita 100,2198: desch. nu (prezis 11%), în zi nu (prezis 23%)
+       −0,5% limita 99,9686: desch. nu (prezis 1%), în zi nu (prezis 4%)
+         −1% limita 99,4662: desch. nu (prezis 0%), în zi nu (prezis 0%)
+  R2706B: referința 100,9000 (13.11.2026); prima tranzacție 100,5352 la 10:00:00 (licitația de deschidere); minimul 100,5352; 80 de titluri.
+     la ref. limita 100,9000: desch. da (prezis 65%), în zi da (prezis 79%)
+       −0,1% limita 100,7991: desch. da (prezis 26%), în zi da (prezis 47%)
+      −0,25% limita 100,6477: desch. da (prezis 19%), în zi da (prezis 33%)
+       −0,5% limita 100,3955: desch. nu (prezis 7%), în zi nu (prezis 14%)
+         −1% limita 99,8910: desch. nu (prezis 1%), în zi nu (prezis 2%)
+  R2707B: referința 100,4500 (13.11.2026); prima tranzacție 100,5250 la 10:00:00 (licitația de deschidere); minimul 100,5250; 539 de titluri.
+     la ref. limita 100,4500: desch. nu (prezis 59%), în zi nu (prezis 68%)
+       −0,1% limita 100,3495: desch. nu (prezis 23%), în zi nu (prezis 38%)
+      −0,25% limita 100,1988: desch. nu (prezis 12%), în zi nu (prezis 25%)
+       −0,5% limita 99,9477: desch. nu (prezis 3%), în zi nu (prezis 8%)
+         −1% limita 99,4455: desch. nu (prezis 0%), în zi nu (prezis 0%)
+  R2707C: referința 100,1000 (13.11.2026); prima tranzacție 100,1000 la 10:00:00 (licitația de deschidere); minimul 100,0001; 892 de titluri.
+     la ref. limita 100,1000: desch. da (prezis 72%), în zi da (prezis 81%)
+       −0,1% limita 99,9999: desch. nu (prezis 42%), în zi nu (prezis 64%)
+      −0,25% limita 99,8497: desch. nu (prezis 24%), în zi nu (prezis 34%)
+       −0,5% limita 99,5995: desch. nu (prezis 9%), în zi nu (prezis 15%)
+         −1% limita 99,0990: desch. nu (prezis 1%), în zi nu (prezis 4%)
+  R2708A: referința 100,1990 (13.11.2026); prima tranzacție 100,1989 la 11:36:38; minimul 100,1989; 839 de titluri.
+     la ref. limita 100,1990: desch. da (prezis 59%), în zi da (prezis 72%)
+       −0,1% limita 100,0988: desch. nu (prezis 28%), în zi nu (prezis 41%)
+      −0,25% limita 99,9485: desch. nu (prezis 14%), în zi nu (prezis 22%)
+       −0,5% limita 99,6980: desch. nu (prezis 4%), în zi nu (prezis 8%)
+         −1% limita 99,1970: desch. nu (prezis 0%), în zi nu (prezis 1%)
+  R2708B: referința 100,7000 (12.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R2709A: referința 100,3720 (13.11.2026); prima tranzacție 99,9708 la 16:32:44; minimul 99,9600; 533 de titluri.
+     la ref. limita 100,3720: desch. da (prezis 55%), în zi da (prezis 70%)
+       −0,1% limita 100,2716: desch. da (prezis 24%), în zi da (prezis 40%)
+      −0,25% limita 100,1210: desch. da (prezis 17%), în zi da (prezis 27%)
+       −0,5% limita 99,8701: desch. nu (prezis 4%), în zi nu (prezis 13%)
+         −1% limita 99,3682: desch. nu (prezis 0%), în zi nu (prezis 1%)
+  R2709B: referința 101,1800 (13.11.2026); prima tranzacție 100,9000 la 13:51:58; minimul 100,9000; 10 titluri.
+     la ref. limita 101,1800: desch. da (prezis 55%), în zi da (prezis 73%)
+       −0,1% limita 101,0788: desch. da (prezis 30%), în zi da (prezis 44%)
+      −0,25% limita 100,9270: desch. da (prezis 19%), în zi da (prezis 30%)
+       −0,5% limita 100,6741: desch. nu (prezis 4%), în zi nu (prezis 7%)
+         −1% limita 100,1682: desch. nu (prezis 0%), în zi nu (prezis 0%)
+  R2710A: referința 99,9500 (13.11.2026); prima tranzacție 99,9500 la 10:09:15; minimul 99,9500; 819 titluri.
+     la ref. limita 99,9500: desch. da (prezis 65%), în zi da (prezis 78%)
+       −0,1% limita 99,8500: desch. nu (prezis 34%), în zi nu (prezis 53%)
+      −0,25% limita 99,7001: desch. nu (prezis 25%), în zi nu (prezis 43%)
+       −0,5% limita 99,4502: desch. nu (prezis 4%), în zi nu (prezis 9%)
+         −1% limita 98,9505: desch. nu (prezis 0%), în zi nu (prezis 0%)
+  R2710B: referința 101,1500 (13.11.2026); prima tranzacție 101,0010 la 10:19:47; minimul 100,9580; 263 de titluri.
+     la ref. limita 101,1500: desch. da (prezis 59%), în zi da (prezis 76%)
+       −0,1% limita 101,0488: desch. da (prezis 29%), în zi da (prezis 49%)
+      −0,25% limita 100,8971: desch. nu (prezis 17%), în zi nu (prezis 33%)
+       −0,5% limita 100,6442: desch. nu (prezis 4%), în zi nu (prezis 9%)
+         −1% limita 100,1385: desch. nu (prezis 0%), în zi nu (prezis 1%)
+  R2711A: referința 99,8220 (11.11.2026); prima tranzacție 100,0030 la 14:59:45; minimul 100,0030; 3 titluri.
+     la ref. limita 99,8220: desch. nu (prezis 41%), în zi nu (prezis 51%)
+       −0,1% limita 99,7221: desch. nu (prezis 23%), în zi nu (prezis 33%)
+      −0,25% limita 99,5724: desch. nu (prezis 14%), în zi nu (prezis 20%)
+       −0,5% limita 99,3228: desch. nu (prezis 9%), în zi nu (prezis 14%)
+         −1% limita 98,8237: desch. nu (prezis 0%), în zi nu (prezis 2%)
+  R2711B: referința 100,9000 (13.11.2026); prima tranzacție 101,1000 la 10:00:00 (licitația de deschidere); minimul 100,5100; 322 de titluri.
+     la ref. limita 100,9000: desch. nu (prezis 47%), în zi da (prezis 58%)
+       −0,1% limita 100,7991: desch. nu (prezis 24%), în zi da (prezis 36%)
+      −0,25% limita 100,6477: desch. nu (prezis 16%), în zi da (prezis 25%)
+       −0,5% limita 100,3955: desch. nu (prezis 6%), în zi nu (prezis 10%)
+         −1% limita 99,8910: desch. nu (prezis 0%), în zi nu (prezis 0%)
+  R2712A: referința 99,5000 (13.11.2026); prima tranzacție 99,0560 la 10:09:41; minimul 99,0560; 295 de titluri.
+     la ref. limita 99,5000: desch. da (prezis 35%), în zi da (prezis 43%)
+       −0,1% limita 99,4005: desch. da (prezis 17%), în zi da (prezis 25%)
+      −0,25% limita 99,2512: desch. da (prezis 12%), în zi da (prezis 18%)
+       −0,5% limita 99,0025: desch. nu (prezis 9%), în zi nu (prezis 13%)
+         −1% limita 98,5050: desch. nu (prezis 1%), în zi nu (prezis 1%)
+  R2712D: referința 100,5450 (13.11.2026); prima tranzacție 100,3500 la 13:38:34; minimul 100,3500; 100 de titluri.
+     la ref. limita 100,5450: desch. da (prezis 54%), în zi da (prezis 60%)
+       −0,1% limita 100,4444: desch. da (prezis 23%), în zi da (prezis 32%)
+      −0,25% limita 100,2936: desch. nu (prezis 16%), în zi nu (prezis 23%)
+       −0,5% limita 100,0422: desch. nu (prezis 4%), în zi nu (prezis 9%)
+         −1% limita 99,5395: desch. nu (prezis 0%), în zi nu (prezis 1%)
+  R2801A: referința 98,9999 (13.11.2026); prima tranzacție 98,9999 la 10:28:33; minimul 98,6001; 1243 de titluri.
+     la ref. limita 98,9999: desch. da (prezis 40%), în zi da (prezis 47%)
+       −0,1% limita 98,9009: desch. nu (prezis 21%), în zi da (prezis 30%)
+      −0,25% limita 98,7524: desch. nu (prezis 16%), în zi da (prezis 22%)
+       −0,5% limita 98,5049: desch. nu (prezis 7%), în zi nu (prezis 10%)
+         −1% limita 98,0099: desch. nu (prezis 1%), în zi nu (prezis 3%)
+  R2801B: referința 100,4599 (13.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R2802A: referința 100,5000 (13.11.2026); prima tranzacție 100,6000 la 10:00:00 (licitația de deschidere); minimul 100,6000; 2 titluri.
+     la ref. limita 100,5000: desch. nu (prezis 50%), în zi nu (prezis 65%)
+       −0,1% limita 100,3995: desch. nu (prezis 19%), în zi nu (prezis 37%)
+      −0,25% limita 100,2487: desch. nu (prezis 12%), în zi nu (prezis 25%)
+       −0,5% limita 99,9975: desch. nu (prezis 2%), în zi nu (prezis 8%)
+         −1% limita 99,4950: desch. nu (prezis 1%), în zi nu (prezis 1%)
+  R2802B: referința 99,6501 (13.11.2026); prima tranzacție 99,6600 la 14:55:17; minimul 99,6500; 65 de titluri.
+     la ref. limita 99,6501: desch. nu (prezis 45%), în zi da (prezis 49%)
+       −0,1% limita 99,5504: desch. nu (prezis 23%), în zi nu (prezis 28%)
+      −0,25% limita 99,4009: desch. nu (prezis 17%), în zi nu (prezis 21%)
+       −0,5% limita 99,1518: desch. nu (prezis 10%), în zi nu (prezis 13%)
+         −1% limita 98,6535: desch. nu (prezis 1%), în zi nu (prezis 3%)
+  R2802C: referința 98,3012 (13.11.2026); prima tranzacție 98,4000 la 16:15:33; minimul 98,4000; 17 titluri.
+     la ref. limita 98,3012: desch. nu (prezis 33%), în zi nu (prezis 35%)
+       −0,1% limita 98,2028: desch. nu (prezis 20%), în zi nu (prezis 24%)
+      −0,25% limita 98,0554: desch. nu (prezis 16%), în zi nu (prezis 21%)
+       −0,5% limita 97,8096: desch. nu (prezis 10%), în zi nu (prezis 14%)
+         −1% limita 97,3181: desch. nu (prezis 4%), în zi nu (prezis 5%)
+  R2803A: referința 100,3499 (13.11.2026); prima tranzacție 100,3499 la 10:38:23; minimul 100,3400; 462 de titluri.
+     la ref. limita 100,3499: desch. da (prezis 39%), în zi da (prezis 54%)
+       −0,1% limita 100,2495: desch. nu (prezis 16%), în zi nu (prezis 30%)
+      −0,25% limita 100,0990: desch. nu (prezis 14%), în zi nu (prezis 22%)
+       −0,5% limita 99,8481: desch. nu (prezis 4%), în zi nu (prezis 6%)
+         −1% limita 99,3464: desch. nu (prezis 0%), în zi nu (prezis 0%)
+  R2803B: referința 99,5663 (13.11.2026); prima tranzacție 99,5900 la 12:52:31; minimul 99,5900; 48 de titluri.
+     la ref. limita 99,5663: desch. nu (prezis 49%), în zi nu (prezis 58%)
+       −0,1% limita 99,4667: desch. nu (prezis 23%), în zi nu (prezis 31%)
+      −0,25% limita 99,3173: desch. nu (prezis 18%), în zi nu (prezis 22%)
+       −0,5% limita 99,0684: desch. nu (prezis 9%), în zi nu (prezis 11%)
+         −1% limita 98,5706: desch. nu (prezis 1%), în zi nu (prezis 1%)
+  R2803C: referința 97,6400 (11.11.2026); prima tranzacție 97,6703 la 14:46:26; minimul 96,1500; 1523 de titluri.
+     la ref. limita 97,6400: desch. nu (prezis 41%), în zi da (prezis 46%)
+       −0,1% limita 97,5423: desch. nu (prezis 23%), în zi da (prezis 28%)
+      −0,25% limita 97,3959: desch. nu (prezis 17%), în zi da (prezis 24%)
+       −0,5% limita 97,1518: desch. nu (prezis 9%), în zi da (prezis 14%)
+         −1% limita 96,6636: desch. nu (prezis 4%), în zi da (prezis 5%)
+  R2804A: referința 99,8000 (13.11.2026); prima tranzacție 99,9999 la 15:37:07; minimul 99,9999; 827 de titluri.
+     la ref. limita 99,8000: desch. nu (prezis 38%), în zi nu (prezis 46%)
+       −0,1% limita 99,7002: desch. nu (prezis 23%), în zi nu (prezis 28%)
+      −0,25% limita 99,5505: desch. nu (prezis 17%), în zi nu (prezis 21%)
+       −0,5% limita 99,3010: desch. nu (prezis 10%), în zi nu (prezis 14%)
+         −1% limita 98,8020: desch. nu (prezis 1%), în zi nu (prezis 1%)
+  R2804B: referința 100,1000 (13.11.2026); prima tranzacție 100,1200 la 10:00:00 (licitația de deschidere); minimul 100,1200; 38 de titluri.
+     la ref. limita 100,1000: desch. nu (prezis 64%), în zi nu (prezis 80%)
+       −0,1% limita 99,9999: desch. nu (prezis 17%), în zi nu (prezis 43%)
+      −0,25% limita 99,8497: desch. nu (prezis 9%), în zi nu (prezis 23%)
+       −0,5% limita 99,5995: desch. nu (prezis 4%), în zi nu (prezis 7%)
+         −1% limita 99,0990: desch. nu (prezis 0%), în zi nu (prezis 1%)
+  R2804C: referința 99,1600 (13.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R2805A: referința 101,9000 (11.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R2805B: referința 99,5500 (13.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R2805C: referința 99,1988 (12.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R2806A: referința 99,0000 (13.11.2026); prima tranzacție 99,0000 la 14:43:46; minimul 97,2500; 500 de titluri.
+     la ref. limita 99,0000: desch. da (prezis 39%), în zi da (prezis 41%)
+       −0,1% limita 98,9010: desch. nu (prezis 16%), în zi da (prezis 23%)
+      −0,25% limita 98,7525: desch. nu (prezis 11%), în zi da (prezis 20%)
+       −0,5% limita 98,5050: desch. nu (prezis 6%), în zi da (prezis 12%)
+         −1% limita 98,0100: desch. nu (prezis 3%), în zi da (prezis 7%)
+  R2806B: referința 99,2512 (11.11.2026); prima tranzacție 99,4031 la 10:43:32; minimul 99,4031; 1 titluri.
+     la ref. limita 99,2512: desch. nu (prezis 41%), în zi nu (prezis 47%)
+       −0,1% limita 99,1519: desch. nu (prezis 16%), în zi nu (prezis 23%)
+      −0,25% limita 99,0030: desch. nu (prezis 9%), în zi nu (prezis 15%)
+       −0,5% limita 98,7549: desch. nu (prezis 4%), în zi nu (prezis 6%)
+         −1% limita 98,2586: desch. nu (prezis 1%), în zi nu (prezis 2%)
+  R2807A: referința 98,0100 (13.11.2026); prima tranzacție 98,0100 la 12:17:26; minimul 98,0020; 212 titluri.
+     la ref. limita 98,0100: desch. da (prezis 38%), în zi da (prezis 43%)
+       −0,1% limita 97,9119: desch. nu (prezis 17%), în zi nu (prezis 21%)
+      −0,25% limita 97,7649: desch. nu (prezis 16%), în zi nu (prezis 20%)
+       −0,5% limita 97,5199: desch. nu (prezis 15%), în zi nu (prezis 19%)
+         −1% limita 97,0299: desch. nu (prezis 9%), în zi nu (prezis 13%)
+  R2807B: referința 99,6000 (13.11.2026); prima tranzacție 99,5504 la 13:44:13; minimul 99,5504; 280 de titluri.
+     la ref. limita 99,6000: desch. da (prezis 48%), în zi da (prezis 64%)
+       −0,1% limita 99,5004: desch. nu (prezis 24%), în zi nu (prezis 38%)
+      −0,25% limita 99,3510: desch. nu (prezis 21%), în zi nu (prezis 29%)
+       −0,5% limita 99,1020: desch. nu (prezis 6%), în zi nu (prezis 13%)
+         −1% limita 98,6040: desch. nu (prezis 1%), în zi nu (prezis 5%)
+  R2808A: referința 98,9000 (12.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R2808B: referința 99,9000 (13.11.2026); prima tranzacție 99,9000 la 11:28:57; minimul 99,9000; 72 de titluri.
+     la ref. limita 99,9000: desch. da (prezis 54%), în zi da (prezis 66%)
+       −0,1% limita 99,8001: desch. nu (prezis 15%), în zi nu (prezis 33%)
+      −0,25% limita 99,6502: desch. nu (prezis 7%), în zi nu (prezis 20%)
+       −0,5% limita 99,4005: desch. nu (prezis 3%), în zi nu (prezis 7%)
+         −1% limita 98,9010: desch. nu (prezis 2%), în zi nu (prezis 3%)
+  R2809A: referința 97,8025 (11.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R2809B: referința 99,9500 (13.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R2810A: referința 98,7500 (13.11.2026); prima tranzacție 98,7500 la 12:55:40; minimul 98,7500; 119 titluri.
+     la ref. limita 98,7500: desch. da (prezis 76%), în zi da (prezis 86%)
+       −0,1% limita 98,6512: desch. nu (prezis 24%), în zi nu (prezis 38%)
+      −0,25% limita 98,5031: desch. nu (prezis 14%), în zi nu (prezis 24%)
+       −0,5% limita 98,2562: desch. nu (prezis 5%), în zi nu (prezis 14%)
+         −1% limita 97,7625: desch. nu (prezis 0%), în zi nu (prezis 5%)
+  R2810B: referința 100,6850 (13.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R2906A: referința 100,4900 (09.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R2907A: referința 100,6000 (10.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R2908C: referința 100,0000 (12.11.2026); prima tranzacție 100,1000 la 12:26:14; minimul 100,1000; 70 de titluri.
+     la ref. limita 100,0000: desch. nu (prezis 25%), în zi nu (prezis 26%)
+       −0,1% limita 99,9000: desch. nu (prezis 15%), în zi nu (prezis 18%)
+      −0,25% limita 99,7500: desch. nu (prezis 12%), în zi nu (prezis 16%)
+       −0,5% limita 99,5000: desch. nu (prezis 10%), în zi nu (prezis 13%)
+         −1% limita 99,0000: desch. nu (prezis 4%), în zi nu (prezis 9%)
+  R2909A: referința 101,9000 (28.10.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R2910C: referința 100,1000 (13.11.2026); prima tranzacție 100,1000 la 14:15:23; minimul 100,1000; 1 titluri.
+     la ref. limita 100,1000: desch. da (prezis 30%), în zi da (prezis 35%)
+       −0,1% limita 99,9999: desch. nu (prezis 15%), în zi nu (prezis 20%)
+      −0,25% limita 99,8497: desch. nu (prezis 14%), în zi nu (prezis 18%)
+       −0,5% limita 99,5995: desch. nu (prezis 9%), în zi nu (prezis 14%)
+         −1% limita 99,0990: desch. nu (prezis 5%), în zi nu (prezis 7%)
+  R2911A: referința 101,0000 (13.11.2026); prima tranzacție 99,7500 la 13:04:55; minimul 99,7500; 20 de titluri.
+     la ref. limita 101,0000: desch. da (prezis 26%), în zi da (prezis 29%)
+       −0,1% limita 100,8990: desch. da (prezis 17%), în zi da (prezis 21%)
+      −0,25% limita 100,7475: desch. da (prezis 15%), în zi da (prezis 18%)
+       −0,5% limita 100,4950: desch. da (prezis 12%), în zi da (prezis 14%)
+         −1% limita 99,9900: desch. da (prezis 7%), în zi da (prezis 8%)
+  R2912C: referința 99,9799 (12.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R3001A: referința 99,9000 (12.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R3002A: referința 100,9700 (13.11.2026); prima tranzacție 100,7000 la 11:22:39; minimul 100,7000; 105 titluri.
+     la ref. limita 100,9700: desch. da (prezis 50%), în zi da (prezis 83%)
+       −0,1% limita 100,8690: desch. da (prezis 21%), în zi da (prezis 58%)
+      −0,25% limita 100,7175: desch. da (prezis 12%), în zi da (prezis 34%)
+       −0,5% limita 100,4651: desch. nu (prezis 1%), în zi nu (prezis 10%)
+         −1% limita 99,9603: desch. nu (prezis 0%), în zi nu (prezis 0%)
+  R3002C: referința 98,0997 (09.11.2026); prima tranzacție 98,0995 la 10:00:00 (licitația de deschidere); minimul 98,0995; 1 titluri.
+     la ref. limita 98,0997: desch. da (prezis 17%), în zi da (prezis 18%)
+       −0,1% limita 98,0016: desch. nu (prezis 9%), în zi nu (prezis 11%)
+      −0,25% limita 97,8544: desch. nu (prezis 9%), în zi nu (prezis 11%)
+       −0,5% limita 97,6092: desch. nu (prezis 6%), în zi nu (prezis 8%)
+         −1% limita 97,1187: desch. nu (prezis 2%), în zi nu (prezis 5%)
+  R3003A: referința 100,2000 (13.11.2026); prima tranzacție 100,2200 la 15:03:24; minimul 100,2000; 930 de titluri.
+     la ref. limita 100,2000: desch. nu (prezis 51%), în zi da (prezis 71%)
+       −0,1% limita 100,0998: desch. nu (prezis 24%), în zi nu (prezis 44%)
+      −0,25% limita 99,9495: desch. nu (prezis 17%), în zi nu (prezis 35%)
+       −0,5% limita 99,6990: desch. nu (prezis 9%), în zi nu (prezis 15%)
+         −1% limita 99,1980: desch. nu (prezis 1%), în zi nu (prezis 1%)
+  R3003C: referința 96,7001 (11.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R3004A: referința 100,0000 (13.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R3004C: referința 99,9000 (11.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R3005A: referința 100,5900 (13.11.2026); prima tranzacție 99,9000 la 10:26:34; minimul 99,9000; 10 titluri.
+     la ref. limita 100,5900: desch. da (prezis 43%), în zi da (prezis 47%)
+       −0,1% limita 100,4894: desch. da (prezis 20%), în zi da (prezis 27%)
+      −0,25% limita 100,3385: desch. da (prezis 17%), în zi da (prezis 25%)
+       −0,5% limita 100,0870: desch. da (prezis 12%), în zi da (prezis 17%)
+         −1% limita 99,5841: desch. nu (prezis 8%), în zi nu (prezis 11%)
+  R3005C: referința 98,8999 (10.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R3006A: referința 100,0000 (12.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R3007A: referința 97,7000 (13.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R3008A: referința 99,9999 (10.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R3009A: referința 99,7500 (10.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R3010A: referința 98,6700 (13.11.2026); prima tranzacție 98,6700 la 14:34:29; minimul 98,6700; 5 titluri.
+     la ref. limita 98,6700: desch. da (prezis 77%), în zi da (prezis 85%)
+       −0,1% limita 98,5713: desch. nu (prezis 31%), în zi nu (prezis 62%)
+      −0,25% limita 98,4233: desch. nu (prezis 23%), în zi nu (prezis 46%)
+       −0,5% limita 98,1766: desch. nu (prezis 23%), în zi nu (prezis 38%)
+         −1% limita 97,6833: desch. nu (prezis 8%), în zi nu (prezis 31%)
+  R3106A: referința 101,4489 (12.11.2026); prima tranzacție 101,8989 la 10:00:00 (licitația de deschidere); minimul 101,8989; 532 de titluri.
+     la ref. limita 101,4489: desch. nu (prezis 56%), în zi nu (prezis 69%)
+       −0,1% limita 101,3474: desch. nu (prezis 25%), în zi nu (prezis 42%)
+      −0,25% limita 101,1952: desch. nu (prezis 19%), în zi nu (prezis 32%)
+       −0,5% limita 100,9416: desch. nu (prezis 9%), în zi nu (prezis 19%)
+         −1% limita 100,4344: desch. nu (prezis 1%), în zi nu (prezis 5%)
+  R3107A: referința 101,1099 (13.11.2026); prima tranzacție 101,1000 la 10:19:39; minimul 101,0000; 59 de titluri.
+     la ref. limita 101,1099: desch. da (prezis 50%), în zi da (prezis 69%)
+       −0,1% limita 101,0087: desch. nu (prezis 28%), în zi da (prezis 52%)
+      −0,25% limita 100,8571: desch. nu (prezis 23%), în zi nu (prezis 41%)
+       −0,5% limita 100,6043: desch. nu (prezis 11%), în zi nu (prezis 23%)
+         −1% limita 100,0988: desch. nu (prezis 0%), în zi nu (prezis 7%)
+  R3108A: referința 100,8500 (12.11.2026); prima tranzacție 101,0000 la 10:00:00 (licitația de deschidere); minimul 101,0000; 81 de titluri.
+     la ref. limita 100,8500: desch. nu (prezis 50%), în zi nu (prezis 59%)
+       −0,1% limita 100,7491: desch. nu (prezis 25%), în zi nu (prezis 37%)
+      −0,25% limita 100,5978: desch. nu (prezis 22%), în zi nu (prezis 31%)
+       −0,5% limita 100,3457: desch. nu (prezis 12%), în zi nu (prezis 19%)
+         −1% limita 99,8415: desch. nu (prezis 4%), în zi nu (prezis 8%)
+  R3109A: referința 100,6999 (13.11.2026); prima tranzacție 100,6999 la 10:00:00 (licitația de deschidere); minimul 100,6999; 48 de titluri.
+     la ref. limita 100,6999: desch. da (prezis 58%), în zi da (prezis 65%)
+       −0,1% limita 100,5992: desch. nu (prezis 20%), în zi nu (prezis 32%)
+      −0,25% limita 100,4481: desch. nu (prezis 15%), în zi nu (prezis 25%)
+       −0,5% limita 100,1964: desch. nu (prezis 9%), în zi nu (prezis 14%)
+         −1% limita 99,6929: desch. nu (prezis 3%), în zi nu (prezis 4%)
+  R3110A: referința 101,0500 (12.11.2026); prima tranzacție 101,0000 la 10:06:04; minimul 101,0000; 139 de titluri.
+     la ref. limita 101,0500: desch. da (prezis 49%), în zi da (prezis 63%)
+       −0,1% limita 100,9489: desch. nu (prezis 24%), în zi nu (prezis 46%)
+      −0,25% limita 100,7973: desch. nu (prezis 21%), în zi nu (prezis 41%)
+       −0,5% limita 100,5447: desch. nu (prezis 13%), în zi nu (prezis 22%)
+         −1% limita 100,0395: desch. nu (prezis 2%), în zi nu (prezis 5%)
+  R3111A: referința 99,9000 (13.11.2026); prima tranzacție 100,1999 la 11:51:48; minimul 100,1995; 7 titluri.
+     la ref. limita 99,9000: desch. nu (prezis 52%), în zi nu (prezis 62%)
+       −0,1% limita 99,8001: desch. nu (prezis 30%), în zi nu (prezis 42%)
+      −0,25% limita 99,6502: desch. nu (prezis 24%), în zi nu (prezis 35%)
+       −0,5% limita 99,4005: desch. nu (prezis 13%), în zi nu (prezis 20%)
+         −1% limita 98,9010: desch. nu (prezis 4%), în zi nu (prezis 7%)
+  R3112A: referința 99,4999 (13.11.2026); prima tranzacție 99,5000 la 12:19:49; minimul 99,5000; 4 titluri.
+     la ref. limita 99,4999: desch. nu (prezis 46%), în zi nu (prezis 57%)
+       −0,1% limita 99,4004: desch. nu (prezis 26%), în zi nu (prezis 37%)
+      −0,25% limita 99,2511: desch. nu (prezis 21%), în zi nu (prezis 30%)
+       −0,5% limita 99,0024: desch. nu (prezis 17%), în zi nu (prezis 25%)
+         −1% limita 98,5049: desch. nu (prezis 10%), în zi nu (prezis 14%)
+  R3201A: referința 99,0900 (13.11.2026); prima tranzacție 99,2999 la 10:33:35; minimul 98,5000; 294 de titluri.
+     la ref. limita 99,0900: desch. nu (prezis 70%), în zi da (prezis 83%)
+       −0,1% limita 98,9909: desch. nu (prezis 48%), în zi da (prezis 68%)
+      −0,25% limita 98,8422: desch. nu (prezis 30%), în zi da (prezis 57%)
+       −0,5% limita 98,5945: desch. nu (prezis 20%), în zi da (prezis 34%)
+         −1% limita 98,0991: desch. nu (prezis 6%), în zi nu (prezis 12%)
+  R3202A: referința 98,0975 (12.11.2026); prima tranzacție 98,2370 la 14:35:39; minimul 98,2370; 100 de titluri.
+     la ref. limita 98,0975: desch. nu (prezis 58%), în zi nu (prezis 72%)
+       −0,1% limita 97,9994: desch. nu (prezis 29%), în zi nu (prezis 45%)
+      −0,25% limita 97,8522: desch. nu (prezis 21%), în zi nu (prezis 36%)
+       −0,5% limita 97,6070: desch. nu (prezis 12%), în zi nu (prezis 23%)
+         −1% limita 97,1165: desch. nu (prezis 2%), în zi nu (prezis 4%)
+  R3203A: referința 97,2790 (13.11.2026); fără tranzacții în ședință: nicio limită atinsă.
+  R3204A: referința 99,4898 (13.11.2026); prima tranzacție 99,4799 la 11:23:07; minimul 98,9501; 20 de titluri.
+     la ref. limita 99,4898: desch. da (prezis 64%), în zi da (prezis 78%)
+       −0,1% limita 99,3903: desch. nu (prezis 32%), în zi da (prezis 57%)
+      −0,25% limita 99,2410: desch. nu (prezis 22%), în zi da (prezis 44%)
+       −0,5% limita 98,9923: desch. nu (prezis 13%), în zi da (prezis 25%)
+         −1% limita 98,4949: desch. nu (prezis 4%), în zi nu (prezis 11%)
+  R3205A: referința 99,4000 (12.11.2026); prima tranzacție 99,3000 la 13:11:17; minimul 99,3000; 101 titluri.
+     la ref. limita 99,4000: desch. da (prezis 30%), în zi da (prezis 30%)
+       −0,1% limita 99,3006: desch. da (prezis 14%), în zi da (prezis 17%)
+      −0,25% limita 99,1515: desch. nu (prezis 14%), în zi nu (prezis 17%)
+       −0,5% limita 98,9030: desch. nu (prezis 11%), în zi nu (prezis 14%)
+         −1% limita 98,4060: desch. nu (prezis 6%), în zi nu (prezis 6%)
+  R3606A: referința 99,4000 (13.11.2026); prima tranzacție 98,6203 la 10:00:00 (licitația de deschidere); minimul 98,6203; 20 de titluri.
+     la ref. limita 99,4000: desch. da (prezis 44%), în zi da (prezis 49%)
+       −0,1% limita 99,3006: desch. da (prezis 26%), în zi da (prezis 37%)
+      −0,25% limita 99,1515: desch. da (prezis 22%), în zi da (prezis 32%)
+       −0,5% limita 98,9030: desch. da (prezis 20%), în zi da (prezis 24%)
+         −1% limita 98,4060: desch. nu (prezis 7%), în zi nu (prezis 10%)
+  R3607A: referința 98,5000 (12.11.2026); prima tranzacție 99,6398 la 14:34:32; minimul 99,6398; 52 de titluri.
+     la ref. limita 98,5000: desch. nu (prezis 41%), în zi nu (prezis 44%)
+       −0,1% limita 98,4015: desch. nu (prezis 24%), în zi nu (prezis 27%)
+      −0,25% limita 98,2537: desch. nu (prezis 21%), în zi nu (prezis 23%)
+       −0,5% limita 98,0075: desch. nu (prezis 14%), în zi nu (prezis 15%)
+         −1% limita 97,5150: desch. nu (prezis 12%), în zi nu (prezis 12%)
+  R3608A: referința 98,0350 (13.11.2026); prima tranzacție 98,6799 la 14:33:47; minimul 98,6799; 230 de titluri.
+     la ref. limita 98,0350: desch. nu (prezis 56%), în zi nu (prezis 67%)
+       −0,1% limita 97,9369: desch. nu (prezis 31%), în zi nu (prezis 51%)
+      −0,25% limita 97,7899: desch. nu (prezis 25%), în zi nu (prezis 44%)
+       −0,5% limita 97,5448: desch. nu (prezis 15%), în zi nu (prezis 31%)
+         −1% limita 97,0546: desch. nu (prezis 3%), în zi nu (prezis 13%)
+  R3609A: referința 99,7775 (11.11.2026); prima tranzacție 97,1616 la 10:55:01; minimul 96,0003; 308 titluri.
+     la ref. limita 99,7775: desch. da (prezis 59%), în zi da (prezis 61%)
+       −0,1% limita 99,6777: desch. da (prezis 22%), în zi da (prezis 29%)
+      −0,25% limita 99,5280: desch. da (prezis 15%), în zi da (prezis 22%)
+       −0,5% limita 99,2786: desch. da (prezis 10%), în zi da (prezis 17%)
+         −1% limita 98,7797: desch. da (prezis 5%), în zi da (prezis 5%)
+  R3610A: referința 100,2799 (13.11.2026); prima tranzacție 100,2748 la 10:00:00 (licitația de deschidere); minimul 100,0001; 35 de titluri.
+     la ref. limita 100,2799: desch. da (prezis 48%), în zi da (prezis 71%)
+       −0,1% limita 100,1796: desch. nu (prezis 14%), în zi da (prezis 62%)
+      −0,25% limita 100,0292: desch. nu (prezis 5%), în zi da (prezis 52%)
+       −0,5% limita 99,7785: desch. nu (prezis 5%), în zi nu (prezis 24%)
+         −1% limita 99,2771: desch. nu (prezis 0%), în zi nu (prezis 5%)
+
+A doua jumătate, dimineață → închidere: pe 15 emisiuni cu tranzacții până la descărcarea de dimineață (10:19:27), limitele încă neatinse atunci, cu procentul prezis pentru restul ședinței (ziua întreagă descărcată).
+  R2706B: la ref. atinsă dimineața; −0,1% atinsă dimineața; −0,25% atinsă dimineața; −0,5% prezis 28% → nu; −1% prezis 6% → nu.
+  R2707B: la ref. prezis 31% → nu; −0,1% prezis 23% → nu; −0,25% prezis 8% → nu; −0,5% prezis 3% → nu; −1% prezis 0% → nu.
+  R2707C: la ref. atinsă dimineața; −0,1% prezis 37% → nu; −0,25% prezis 15% → nu; −0,5% prezis 5% → nu; −1% prezis 1% → nu.
+  R2710A: la ref. atinsă dimineața; −0,1% prezis 35% → nu; −0,25% prezis 24% → nu; −0,5% prezis 4% → nu; −1% prezis 0% → nu.
+  R2711B: la ref. prezis 21% → da; −0,1% prezis 15% → da; −0,25% prezis 7% → da; −0,5% prezis 1% → nu; −1% prezis 0% → nu.
+  R2712A: la ref. atinsă dimineața; −0,1% atinsă dimineața; −0,25% atinsă dimineața; −0,5% prezis 25% → nu; −1% prezis 12% → nu.
+  R2802A: la ref. prezis 41% → nu; −0,1% prezis 32% → nu; −0,25% prezis 16% → nu; −0,5% prezis 6% → nu; −1% prezis 1% → nu.
+  R2804B: la ref. prezis 52% → nu; −0,1% prezis 38% → nu; −0,25% prezis 16% → nu; −0,5% prezis 6% → nu; −1% prezis 1% → nu.
+  R3002C: la ref. atinsă dimineața; −0,1% prezis 12% → nu; −0,25% prezis 10% → nu; −0,5% prezis 10% → nu; −1% prezis 5% → nu.
+  R3106A: la ref. prezis 15% → nu; −0,1% prezis 12% → nu; −0,25% prezis 9% → nu; −0,5% prezis 3% → nu; −1% prezis 0% → nu.
+  R3108A: la ref. prezis 27% → nu; −0,1% prezis 23% → nu; −0,25% prezis 15% → nu; −0,5% prezis 9% → nu; −1% prezis 2% → nu.
+  R3109A: la ref. atinsă dimineața; −0,1% prezis 25% → nu; −0,25% prezis 19% → nu; −0,5% prezis 6% → nu; −1% prezis 2% → nu.
+  R3110A: la ref. atinsă dimineața; −0,1% prezis 42% → nu; −0,25% prezis 35% → nu; −0,5% prezis 20% → nu; −1% prezis 6% → nu.
+  R3606A: la ref. atinsă dimineața; −0,1% atinsă dimineața; −0,25% atinsă dimineața; −0,5% atinsă dimineața; −1% prezis 22% → nu.
+  R3610A: la ref. atinsă dimineața; −0,1% prezis 68% → da; −0,25% prezis 64% → da; −0,5% prezis 36% → nu; −1% prezis 9% → nu.
+  Pe variante, limitele neatinse dimineața: atinse după descărcare față de media prezisă.
+    la ref.:  1 din 6 (prezis 31%)
+    −0,1%:    2 din 12 (prezis 30%)
+    −0,25%:   2 din 12 (prezis 20%)
+    −0,5%:    0 din 14 (prezis 12%)
+    −1%:      0 din 15 (prezis 4%)
+  Prezisul numără și minutele de la începutul zilei, pe care descărcarea de dimineață le-a văzut deja: e o margine de sus.
+
+Formulele: desch. = prima tranzacție a ședinței ≤ limita; în zi = minimul tranzacțiilor ≤ limita; prezis = procentul din analiza de seară, din zilele istoricului cu limita pusă la fel. Atinsă nu înseamnă executată. Dintr-o ședință nu iese o regulă.

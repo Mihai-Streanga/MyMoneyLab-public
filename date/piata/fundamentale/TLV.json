@@ -1,0 +1,194 @@
+{
+ "simbol": "TLV",
+ "familia": "banca",
+ "despre": "Cifrele scorului fundamental pe TLV (Banca Transilvania SA, Cluj-Napoca: cea mai mare bancă din România după active; grupul cuprinde BT Leasing, BT Capital Partners, BT Asset Management, Salt Bank, BRD Pensii (din noiembrie 2025) și Victoriabank în Republica Moldova), transcrise din rapoartele băncii; regulile sunt în fundamental_scor.py, aceleași pe orice firmă, cu rândurile băncilor (familia „banca”, aprobate de autor pe 25.11.2026: un document de lucru privat). Sumele în lei la „perioade”, în mil. lei în rest. Fișa a treia a pasului 3 al planului autorului, scrisă pe 25.11.2026; cifrele, cu paginile, în un document de lucru privat Paginile sunt ale fișierelor PDF. Baza: grupul (situațiile consolidate, partea acționarilor Băncii), ca rândul din rezultate-la-zi.csv; bugetele (8, 9) și dividendul (27, 30), banca singură. Fără „pe_trimestre”: EBITDA și profitul din exploatare n-au sens la o bancă.",
+ "nume_in_stiri": [
+  "banca transilvania"
+ ],
+ "vecini": [
+  "BRD"
+ ],
+ "baza": {
+  "2": "grupul: „Venituri operaționale” (dobânzile nete + comisioanele nete + restul)",
+  "14": "grupul (situațiile consolidate)",
+  "15": "grupul (situațiile consolidate)",
+  "34": "banca singură la rata NPL (pe grup nu e publicată); grupul la acoperire (stadiul 3)",
+  "35": "banca singură: raportul nu dă cifra grupului"
+ },
+ "perioade": {
+  "despre": "grupul, situațiile consolidate IFRS, profitul net al grupului atribuibil acționarilor Băncii; veniturile = „Venituri operaționale” (venitul operațional net: dobânzile nete + comisioanele nete + tranzacționarea + câștigurile din active financiare − contribuția la fondurile de garantare și rezoluție + alte venituri din exploatare), definiția băncii a rândului 2. Profitul pe 2024 cuprinde câștigul din achiziția OTP Bank România (815,7 mil., „Câștig din achiziții”, în afara veniturilor operaționale), cel pe 2025, pe al achizițiilor din 2025 (121,4 mil.)",
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 3752796000,
+   "venit": 7229342000
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 4554834000,
+   "venit": 10061399000
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 3188683000,
+   "venit": 8466698000
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 4478867000,
+   "venit": 11660547000
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 3724922000,
+   "venit": 9930588000
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 24406804000,
+  "active": 242164849000,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile interimare sumarizate consolidate și individuale, neauditate (bvb.ro, 20.11.2026), p. 10–11, „Total active” și „Capitaluri proprii atribuibile acționarilor Băncii” (cu 2.530,7 mil. instrumentele AT1, „Alte instrumente de capital”), coloana Grup, 30/09/2026"
+ },
+ "sursa_perioade": "raportul pe trimestrul III 2026, situațiile interimare sumarizate consolidate și individuale, neauditate (bvb.ro, 20.11.2026), p. 7–8 (9 luni 2026 și 2025) și p. 11 (capitalurile atribuibile); raportul pe trimestrul III 2025 (bvb.ro, 10.11.2025), p. 6 (9 luni 2024); raportul anual 2025, situațiile consolidate și individuale IFRS, auditate (bvb.ro, 27.03.2026), p. 691 (2025 și 2024)",
+ "actiuni": {
+  "bucati": 1247586650,
+  "sursa": "bvb.ro, pagina TLV, fila „Emitent”, structura acționariatului (Depozitarul Central, 20.07.2026): 1.247.586.650, după acțiunile gratuite din profitul pe 2025 (1.090.322.225 + 157.264.425; RA 2025, p. 31); același număr în buletinul lunar BVB (numar_actiuni.py)"
+ },
+ "istoric": {
+  "despre": "profitul net al grupului atribuibil acționarilor Băncii și capitalurile proprii atribuibile, pe ani, mil. lei, grupul (situațiile consolidate IFRS, fiecare an din raportul anual al lui sau al anului de după, pe bvb.ro): 2016 și 2017, raportul anual 2017 (bvb.ro, 26.04.2018), p. 131 și 133; 2018 și 2019, raportul anual 2019 (bvb.ro, 30.04.2020), p. 141 și 144; 2020 și 2021, raportul anual 2021 (bvb.ro, 29.04.2022), p. 208 și 211; 2022, raportul anual 2023 (bvb.ro, 26.04.2024), p. 258 și 261; 2023 și 2024, raportul anual 2024 (bvb.ro, 29.04.2025), p. 478 și 481 (2023, aceleași ca în raportul anual 2023); 2025, raportul anual 2025 (bvb.ro, 27.03.2026), p. 691 și 694 (2024, aceleași ca în raportul anual 2024). Capitalurile pe 2025 cuprind instrumentele AT1 emise în 2025 (2.530,8 mil.)",
+  "ani": {
+   "2016": {
+    "profit": 1272.422,
+    "capitaluri": 6134.5
+   },
+   "2017": {
+    "profit": 1239.452,
+    "capitaluri": 7125.422
+   },
+   "2018": {
+    "profit": 1249.74,
+    "capitaluri": 7587.536
+   },
+   "2019": {
+    "profit": 1781.39,
+    "capitaluri": 8831.242
+   },
+   "2020": {
+    "profit": 1380.148,
+    "capitaluri": 10021.303
+   },
+   "2021": {
+    "profit": 1983.335,
+    "capitaluri": 10092.282
+   },
+   "2022": {
+    "profit": 2404.376,
+    "capitaluri": 8918.866
+   },
+   "2023": {
+    "profit": 2889.718,
+    "capitaluri": 13223.992
+   },
+   "2024": {
+    "profit": 4554.834,
+    "capitaluri": 16617.54
+   },
+   "2025": {
+    "profit": 4478.867,
+    "capitaluri": 22410.059
+   }
+  }
+ },
+ "randuri": {
+  "2": {
+   "sursa": "„Venituri operaționale”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "7": {
+   "cifra": "Deloitte Audit, opinie fără rezerve pe 2025, 2024 și 2023 (situațiile consolidate și individuale); nicio retratare a profitului sau a capitalurilor găsită (anul trecut din fiecare raport anual = cifra raportului de dinainte: 2023 în RA 2024, 2024 în RA 2025)",
+   "bine": true,
+   "sursa": "raportul anual 2025 (bvb.ro, 27.03.2026), p. 876 (raportul auditorului, text recunoscut); raportul anual 2024 (bvb.ro, 29.04.2025), p. 667 (imagine, citită pe captură); raportul anual 2023 (bvb.ro, 26.04.2024), p. 444",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": 4345000000,
+   "buget_anterior": 3918000000,
+   "sursa": "banca singură, profitul net bugetat: 4.345 mil. pe 2026 (raportul anual 2025, bvb.ro, 27.03.2026, p. 86–87, „Buget propunere 2026”) și 3.918 mil. pe 2025 (același raport, p. 66, coloana „Propunere”)",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "9": {
+   "realizat_pe_bugetat": [
+    1.3973,
+    1.0352,
+    1.0659,
+    1.1769,
+    1.0452
+   ],
+   "realizat_anterior": 4095290000,
+   "ani": "2021–2025",
+   "sursa": "banca singură, realizat / bugetat, din tabelul „Obiective cantitative: Propunere / Realizări” al fiecărui raport anual: 2025, 4.095 / 3.918 (RA 2025, p. 66); 2024, 3.532 / 3.001 (RA 2024, p. 50); 2023, 2.491 / 2.337 (RA 2023, p. 51); 2022, 2.178 / 2.104 (RA 2022, bvb.ro, 27.04.2023, p. 43); 2021, profitul brut, 1.783 / 1.276 (RA 2021, p. 37: profitul net bugetat nu e în tabel); realizatul pe 2025, 4.095.290 mii lei (RA 2025, p. 691, coloana Banca)",
+   "zi": "2021–2025"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026"
+  },
+  "14": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul băncii (2016–2025, grupul)"
+  },
+  "15": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul băncii (2016–2025, grupul)"
+  },
+  "23": {
+   "cifra": "amestecat: Moody’s a urcat în noiembrie 2025 ratingul de emitent pe termen lung la Baa2 (de la Baa3; perspectiva, stabilă, de la pozitivă) și pe al depozitelor la Baa1, dar cu perspectiva negativă (de la pozitivă); Fitch a confirmat BBB- (ratingul de viabilitate bbb-), la nivelul țării, a cărei perspectivă e negativă; nicio acțiune nouă în raportul pe trimestrul III 2026",
+   "bine": null,
+   "sursa": "raportul anual 2025 (bvb.ro, 27.03.2026), p. 55 și 101",
+   "zi": "25.11.2026"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile atribuibile la 30.09.2026"
+  },
+  "30": {
+   "cifra": "fără acționar majoritar (persoanele juridice 72,33%, fizice 27,67%; Depozitarul Central, 20.07.2026); dividendul în numerar pe 2025, 1.400,0 mil. (34% din profitul băncii, 4.095,3), pe 2024, 1.589,3 (45% din 3.531,7): sub profitul anului; după distribuirea pe 2025, ratele de capital ale băncii rămân 18,62% (nivelul 1 de bază) și 23,56% (totală), față de 14% minimul legal cu amortizoarele (8% + 6%), fără cerința Pilonului 2",
+   "bine": true,
+   "sursa": "raportul anual 2025 (bvb.ro, 27.03.2026), p. 31 (propunerea pe 2025) și p. 794 (cerințele); raportul anual 2024 (bvb.ro, 29.04.2025), p. 33 (propunerea pe 2024); bvb.ro, pagina TLV, fila „Emitent”",
+   "zi": "2024–2025"
+  },
+  "31": {
+   "valoare": 27.67,
+   "cifra": "persoanele fizice 27,67% (345.152.992 din 1.247.586.650 acțiuni; Depozitarul Central, 20.07.2026)",
+   "sursa": "bvb.ro, pagina TLV, fila „Emitent”, structura acționariatului",
+   "zi": "20.07.2026"
+  },
+  "33": {
+   "cet1": 16.57,
+   "total": 22.67,
+   "cerinta_lipsa": "cerința Pilonului 2 (partea pusă de BNR peste minim, pe bancă) nu e în raportul pe trimestrul III 2026, nici în raportul anual 2025 (căutat „SREP”, „Pilonul 2”, „cerința globală”, „amortizor”: numai minimul legal și amortizoarele, p. 794); e în tabelul EU KM1 al raportului „Cerințe de publicare” de pe bancatransilvania.ro, care refuză descărcarea automată (403)",
+   "ce": "grupul, 30.09.2026, cum le publică banca; minimul legal 8% + amortizoarele 6% (2,5% conservare + 2,5% O-SII + 0% risc sistemic + 1% anticiclic)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare sumarizate consolidate și individuale, neauditate (bvb.ro, 20.11.2026), p. 3 și 64–66 (tabelul „Rata fondurilor proprii de nivel 1 de bază”, solvabilitatea)",
+   "zi": "30.09.2026"
+  },
+  "34": {
+   "npl": 2.47,
+   "provizioane": 2849.686,
+   "neperformante": 4150.278,
+   "ce": "rata NPL a băncii singure, definiția EBA (pe grup nu e publicată); acoperirea, grupul: provizioanele creditelor depreciate (stadiul 3) la creditele depreciate, fiindcă raportul nu dă acoperirea după definiția EBA; stadiul 3 e foarte aproape de „neperformant”, dar nu identic. „Gradul de acoperire cu provizioane totale”, 182,2% (p. 86), e altă măsură: toate provizioanele, la creditele proaste",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare sumarizate consolidate și individuale, neauditate (bvb.ro, 20.11.2026), p. 3 și 86 (rata NPL), p. 68 (coloana „Stadiul 3”)",
+   "zi": "30.09.2026"
+  },
+  "35": {
+   "cir": 43.64,
+   "cir_fara_taxa": 37.21,
+   "ce": "banca singură, 9 luni 2026, cum îl publică banca",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare sumarizate consolidate și individuale, neauditate (bvb.ro, 20.11.2026), p. 3",
+   "zi": "30.09.2026"
+  }
+ },
+ "necitite": {
+  "10": "nicio prognoză publică de profit a unei agenții de rating: Moody’s și Fitch descriu profilul de risc, fără cifre (RA 2025, p. 101); analiștii, necitiți",
+  "12": "cel mai mare proiect din ultimii 10 ani e achiziția OTP Bank România (2024, fuzionată în 2025); costul și termenul integrării, față de cele anunțate la achiziție, necitite"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "sursa": "API-ul brokerului (istoricul, tranzacțiile)",
+ "comenzi": "DailyValues, Trades",
+ "formule": "Pret mediu = Σ preț × volum / Σ volum (Trades); Var. = închiderea / închiderea precedentă − 1 (prima zi pe REGT: față de 100); Valoare (tranzacții) = volum × (preț + dobânda la decontare), dobânda la 4 zecimale, brutul la ban; titlurile fără dobândă (acțiuni, ETF-uri, lista fara_dobanda): toate trei fișierele de pe pagina bvb.ro, verificate pe DailyValues",
+ "registru": "pagina bvb.ro, gvMMOrderBook (Level2 omite niveluri bid)",
+ "modul": "descarca_api.py",
+ "fara_dobanda": [
+  "BRD",
+  "FP",
+  "M",
+  "SNN",
+  "TGN",
+  "TRP",
+  "TVBETETF"
+ ],
+ "fara_dobanda_sursa": "pagina bvb.ro: istoricul, registrul și tranzacțiile, câte una pe execuție (Trades comasează execuțiile unui ordin la prețul ultimului nivel); verificate pe DailyValues",
+ "descarcat": "2026-11-19T19:05:11",
+ "simboluri": {
+  "BRD": 1,
+  "FP": 1,
+  "M": 1,
+  "SNN": 1,
+  "TGN": 1,
+  "TRP": 1,
+  "TVBETETF": 1
+ }
+}

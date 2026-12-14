@@ -1,0 +1,1492 @@
+{
+ "sursa": "bvb.ro, pagina acțiunii, tabul „Informatii financiare”, tabelul „Documente”",
+ "citit": "2026-11-22",
+ "nota": "Ziua = cel mai vechi rând „raport anual «an»” de după sfârșitul anului; regula și ce nu acoperă: publicare.py. Lipsă: 1 mai al anului următor.",
+ "zile": {
+  "ALR": {
+   "2016": {
+    "zi": "2017-04-28",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-27",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-25",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-28",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-29",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-28",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-25",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-26",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-29",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-04-28",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "AQ": {
+   "2021": {
+    "zi": "2022-04-29",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-30",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-27",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "AROBS": {
+   "2021": {
+    "zi": "2022-05-31",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Raport Anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-30",
+    "titlu": "Raport Anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-29",
+    "titlu": "Raport Anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-26",
+    "titlu": "Raport Anual 2025"
+   }
+  },
+  "ATB": {
+   "2016": {
+    "zi": "2017-04-06",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-26",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-18",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-09",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-21",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-27",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-27",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-17",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-16",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-27",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "BNET": {
+   "2016": {
+    "zi": "2017-04-28",
+    "titlu": "Raport Anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-27",
+    "titlu": "Raport Anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-25",
+    "titlu": "Raport Anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-30",
+    "titlu": "Raport Anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-28",
+    "titlu": "Raport Anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-21",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Document de inregistrare Universal &amp; Raport Anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-26",
+    "titlu": "Document de inregistrare universal &amp; Raport Anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-29",
+    "titlu": "Document de inregistrare universal &amp; Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-30",
+    "titlu": "Document de inregistrare Universal &amp; Raport anual 2025"
+   }
+  },
+  "BRD": {
+   "2016": {
+    "zi": "2017-04-20",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-19",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-18",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-23",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-22",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-28",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-27",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-25",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-24",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-18",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "BRK": {
+   "2016": {
+    "zi": "2017-04-27",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-10-05",
+    "titlu": "Rezultate financiare anuale consolidate 2017"
+   },
+   "2018": {
+    "zi": "2019-04-25",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-27",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-28",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-27",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-25",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-27",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "BVB": {
+   "2016": {
+    "zi": "2017-04-13",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-17",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-25",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-29",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-19",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-28",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-26",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-24",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-29",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-27",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "CFH": {
+   "2025": {
+    "zi": "2026-04-20",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "CMP": {
+   "2016": {
+    "zi": "2017-04-25",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-27",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-25",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-28",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-23",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-29",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-27",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-26",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-25",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-04-07",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "COTE": {
+   "2016": {
+    "zi": "2017-04-27",
+    "titlu": "Raport Anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-27",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-24",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-30",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-29",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-29",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-26",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-26",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "DIGI": {
+   "2017": {
+    "zi": "2018-05-02",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-30",
+    "titlu": "Raport Anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-30",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-06",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-11-28",
+    "titlu": "Disponibilitatea versiunii in limba romana a Raportului Anual pentru 2021"
+   },
+   "2022": {
+    "zi": "2023-07-05",
+    "titlu": "Disponibilitate raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-05-02",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-04-30",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "EAI": {
+   "2025": {
+    "zi": "2026-04-28",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "EBS": {},
+  "EL": {
+   "2016": {
+    "zi": "2017-04-28",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-30",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-30",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-30",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-29",
+    "titlu": "Raport Anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-21",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Raport anual 2022 - Format ESEF"
+   },
+   "2023": {
+    "zi": "2024-04-29",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-27",
+    "titlu": "Raport Anual 2025"
+   }
+  },
+  "ELGS": {
+   "2016": {
+    "zi": "2017-04-26",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-30",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-25",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-08-05",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-26",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-05-02",
+    "titlu": "Raport Anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Raport Anual Individual 2022 - Format ESEF"
+   },
+   "2023": {
+    "zi": "2024-04-29",
+    "titlu": "Raport Anual 2023"
+   },
+   "2024": {
+    "zi": "2025-05-05",
+    "titlu": "Raport Anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-27",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "EVER": {
+   "2016": {
+    "zi": "2017-04-05",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-27",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-18",
+    "titlu": "Raport Anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-27",
+    "titlu": "Raport Anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-29",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-28",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-27",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-29",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-29",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-26",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "GREEN": {
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-27",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "H2O": {
+   "2023": {
+    "zi": "2024-04-30",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-26",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "IMP": {
+   "2016": {
+    "zi": "2017-04-28",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-27",
+    "titlu": "Raport Anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-25",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-29",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-23",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-28",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-30",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-27",
+    "titlu": "Raport anual 2025 (fara raportul auditorului independent)"
+   }
+  },
+  "INFINITY": {
+   "2016": {
+    "zi": "2017-04-05",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-25",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-24",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-28",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-28",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-28",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-27",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-29",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-29",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-20",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "LION": {
+   "2016": {
+    "zi": "2017-04-20",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-27",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-23",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-27",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-26",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-28",
+    "titlu": "Raportul anual pentru exercitiul financiar 2021"
+   },
+   "2022": {
+    "zi": "2023-04-27",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-29",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-24",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-27",
+    "titlu": "Raport anual 2025 - fara raport de audit si ESEF"
+   }
+  },
+  "LONG": {
+   "2016": {
+    "zi": "2017-04-27",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-27",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-23",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-24",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-29",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-29",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-30",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-24",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "M": {
+   "2016": {
+    "zi": "2017-04-28",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-27",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-23",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-24",
+    "titlu": "Raport Anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-29",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-29",
+    "titlu": "Raport anual 2021 - format ESEF"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-30",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-31",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "OIL": {
+   "2016": {
+    "zi": "2017-04-27",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-26",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-25",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-24",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-27",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-28",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-29",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-29",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-27",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "ONE": {
+   "2021": {
+    "zi": "2022-04-27",
+    "titlu": "Raport Anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-26",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-26",
+    "titlu": "Raport anual 2023 - format ESEF"
+   },
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-27",
+    "titlu": "Raport Anual 2025"
+   }
+  },
+  "PE": {
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-04-30",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "PTR": {
+   "2016": {
+    "zi": "2017-04-27",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-27",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-24",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-28",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-27",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-27",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-27",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-26",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-29",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-27",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "ROCE": {
+   "2016": {
+    "zi": "2017-04-27",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-26",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-24",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-29",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-28",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-28",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-27",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-29",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-29",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-04-20",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "RRC": {
+   "2016": {
+    "zi": "2017-04-28",
+    "titlu": "Raport Anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-27",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-25",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-30",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-29",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-29",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-29",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-30",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "SAFE": {
+   "2020": {
+    "zi": "2021-04-16",
+    "titlu": "Raport Anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-19",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-25",
+    "titlu": "Raport Anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-18",
+    "titlu": "Raport Anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-25",
+    "titlu": "Raport Anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-24",
+    "titlu": "Raport Anual 2025"
+   }
+  },
+  "SFG": {
+   "2018": {
+    "zi": "2019-04-30",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-02",
+    "titlu": "Rezultate financiare anuale auditate 2019; Stabilire data AGA"
+   },
+   "2020": {
+    "zi": "2021-04-29",
+    "titlu": "Raport Anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-29",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-26",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport Anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-27",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "SNG": {
+   "2016": {
+    "zi": "2017-04-26",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-27",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-25",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-23",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-28",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-29",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-27",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-26",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-26",
+    "titlu": "Completare Raport anual 2025"
+   }
+  },
+  "SNN": {
+   "2016": {
+    "zi": "2017-04-25",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-26",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-24",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-28",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-27",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-29",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-27",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-26",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-25",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-25",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "SNP": {
+   "2016": {
+    "zi": "2017-04-26",
+    "titlu": "Raport anual 2016 si Raport asupra platilor catre guverne"
+   },
+   "2017": {
+    "zi": "2018-04-27",
+    "titlu": "Raport anual 2017 si Raport asupra platilor catre guverne"
+   },
+   "2018": {
+    "zi": "2019-04-19",
+    "titlu": "Raport anual si plati catre guverne 2018"
+   },
+   "2019": {
+    "zi": "2020-04-27",
+    "titlu": "Raport anual si plati catre guverne 2019"
+   },
+   "2020": {
+    "zi": "2021-04-27",
+    "titlu": "Raport anual si plati catre guverne 2020"
+   },
+   "2021": {
+    "zi": "2022-04-28",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-26",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-24",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-24",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-19",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "TBM": {
+   "2016": {
+    "zi": "2017-04-26",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-27",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-25",
+    "titlu": "Raport Anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-27",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-28",
+    "titlu": "Raport Anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-29",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-30",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-27",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "TEL": {
+   "2016": {
+    "zi": "2017-04-27",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-06-04",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-24",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-29",
+    "titlu": "Raport anual 2019 in limba engleza (forma completa)"
+   },
+   "2020": {
+    "zi": "2021-06-23",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-29",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-30",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-06-11",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-26",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "TGN": {
+   "2016": {
+    "zi": "2017-04-27",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-27",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-24",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-27",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-27",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-28",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-27",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-24",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-29",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-04-21",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "TLV": {
+   "2016": {
+    "zi": "2017-04-27",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-26",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-25",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-30",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-29",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-29",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-27",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-26",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-29",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-27",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "TRANSI": {
+   "2016": {
+    "zi": "2017-04-28",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-27",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-24",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-05-22",
+    "titlu": "Raport anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-28",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-28",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-24",
+    "titlu": "Raport anual 2022 si invitatie conferinta investitori si analisti"
+   },
+   "2023": {
+    "zi": "2024-04-22",
+    "titlu": "Raport anual 2023 si invitatie teleconferinta cu investitori si analisti"
+   },
+   "2024": {
+    "zi": "2025-04-28",
+    "titlu": "Raport anual 2024 si invitatie conferinta cu investitori si analisti"
+   },
+   "2025": {
+    "zi": "2026-03-26",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "TRP": {
+   "2016": {
+    "zi": "2017-04-27",
+    "titlu": "Raport anual 2016"
+   },
+   "2017": {
+    "zi": "2018-04-27",
+    "titlu": "Raport anual 2017"
+   },
+   "2018": {
+    "zi": "2019-04-25",
+    "titlu": "Raport anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-29",
+    "titlu": "Raport Anual 2019"
+   },
+   "2020": {
+    "zi": "2021-04-28",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-28",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-26",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-29",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-27",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "TTS": {
+   "2021": {
+    "zi": "2022-04-29",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-04-30",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-03-31",
+    "titlu": "Raport anual 2025"
+   }
+  },
+  "WINE": {
+   "2018": {
+    "zi": "2019-04-01",
+    "titlu": "Raport Anual 2018"
+   },
+   "2019": {
+    "zi": "2020-04-06",
+    "titlu": "Rezultate financiare anuale 2019"
+   },
+   "2020": {
+    "zi": "2021-04-05",
+    "titlu": "Raport anual 2020"
+   },
+   "2021": {
+    "zi": "2022-04-05",
+    "titlu": "Raport anual 2021"
+   },
+   "2022": {
+    "zi": "2023-04-28",
+    "titlu": "Raport anual 2022"
+   },
+   "2023": {
+    "zi": "2024-05-01",
+    "titlu": "Raport anual 2023"
+   },
+   "2024": {
+    "zi": "2025-04-30",
+    "titlu": "Raport anual 2024"
+   },
+   "2025": {
+    "zi": "2026-04-30",
+    "titlu": "Raport anual 2025"
+   }
+  }
+ }
+}

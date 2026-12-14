@@ -1,0 +1,344 @@
+{
+ "simbol": "SNN",
+ "despre": "Cifrele scorului fundamental pe SNN, transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. Prima fișă după planul fișelor pe firme (un document de lucru privat, pasul 5), scrisă pe 20.11.2026: rândurile care cer alte rapoarte decât cele trei citite rămân în „necitite”, cu motivul.",
+ "nume_in_stiri": [
+  "nuclearelectrica",
+  "snn"
+ ],
+ "vecini": [
+  "H2O",
+  "EL"
+ ],
+ "baza": {
+  "11": "compania, ca emitent (licența de producere ANRE)"
+ },
+ "perioade": {
+  "despre": "grupul (fără interese fără control: tot profitul e al acționarilor SNN); veniturile = „Total venituri” (vânzarea și transportul energiei, fără „Alte venituri”); profitul din exploatare = „Rezultat din exploatare”; anii din raportul anual 2025, perioadele de 9 luni din rapoartele pe trimestrul III 2026 și 2025",
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 1263776416,
+   "venit": 3304904020,
+   "exploatare": 1307302881
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 1688594272,
+   "venit": 4672072116,
+   "exploatare": 1714857774
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 1576522349,
+   "venit": 4084161298,
+   "exploatare": 1648050545
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 2342265564,
+   "venit": 5627125828,
+   "exploatare": 2400373028
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 1047231246,
+   "venit": 3384589127,
+   "exploatare": 1023582368
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 15781533333,
+  "active": 18827898767,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile interimare consolidate (bvb.ro, 19.11.2026), p. 72, „Total active”, coloana 30 septembrie 2026"
+ },
+ "sursa_perioade": "grupul: raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 19.11.2026), p. 72–74; raportul pe trimestrul III 2025 (bvb.ro, 13.11.2025), p. 67; raportul anual 2025, situațiile consolidate (bvb.ro, 25.03.2026), p. 947",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”, 22.11.2026): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, grupul (situația consolidată a contului de profit și pierdere, în lei). Veniturile = „Total venituri” (vânzarea și transportul energiei, fără „Alte venituri”), ca în „perioade”; amortizarea = „Deprecierea și amortizarea”; rezultatul din exploatare = „Rezultat din exploatare” („Profit din exploatare” în rapoartele pe trimestrul I și semestrul I); profitul = „Profitul perioadei” (fără interese fără control); EBITDA = rezultatul din exploatare + deprecierea și amortizarea. Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Fiecare perioadă, din raportul cel mai nou care o are (anul trecut, din coloana de comparație); nicio retratare între rapoarte. Paginile sunt ale fișierelor PDF.",
+  "baza": "grupul",
+  "pe_pagina": "",
+  "cumulate": {
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 3304904020,
+    "exploatare": 1307302881,
+    "amortizare": 499879612,
+    "profit": 1263776416,
+    "sursa": "raportul pe trimestrul III 2025, situațiile consolidate (bvb.ro, 13.11.2025), p. 67, coloana 9 luni 2024",
+    "pdf": "https://bvb.ro/infocont/infocont25/SNN_20251113133221_Raport-T3-2025-integrat-RO.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 4672072116,
+    "exploatare": 1714857774,
+    "amortizare": 677280403,
+    "profit": 1688594272,
+    "sursa": "raportul anual 2025, situațiile consolidate (bvb.ro, 25.03.2026), p. 947, coloana 2024",
+    "pdf": "https://bvb.ro/infocont/infocont26/SNN_20260325110136_RC-Raport-2025-integrat-RO.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 1446039272,
+    "exploatare": 543480122,
+    "amortizare": 176686423,
+    "profit": 522674232,
+    "sursa": "raportul pe trimestrul I 2026, situațiile consolidate (bvb.ro, 21.05.2026), p. 65, coloana 3 luni 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/SNN_20260521135555_Raport-T1-2026-integrat-RO.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 2645116332,
+    "exploatare": 821964019,
+    "amortizare": 356648251,
+    "profit": 826910137,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 13.08.2026), p. 88, coloana 6 luni 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/SNN_20260813134000_Raport-S1-merged-RO.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 4084161298,
+    "exploatare": 1648050545,
+    "amortizare": 539057628,
+    "profit": 1576522349,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 19.11.2026), p. 73, coloana 9 luni 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/SNN_20261119133336_Raport-T3-2026-integrat-RO.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 5627125828,
+    "exploatare": 2400373028,
+    "amortizare": 725832865,
+    "profit": 2342265564,
+    "sursa": "raportul anual 2025, situațiile consolidate (bvb.ro, 25.03.2026), p. 947, coloana 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/SNN_20260325110136_RC-Raport-2025-integrat-RO.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 1583870291,
+    "exploatare": 933523835,
+    "amortizare": 208468140,
+    "profit": 851546956,
+    "sursa": "raportul pe trimestrul I 2026, situațiile consolidate (bvb.ro, 21.05.2026), p. 65, coloana 3 luni 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/SNN_20260521135555_Raport-T1-2026-integrat-RO.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 2716002807,
+    "exploatare": 1120654996,
+    "amortizare": 424291907,
+    "profit": 1079630144,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 13.08.2026), p. 88, coloana 6 luni 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/SNN_20260813134000_Raport-S1-merged-RO.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 3384589127,
+    "exploatare": 1023582368,
+    "amortizare": 642558041,
+    "profit": 1047231246,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 19.11.2026), p. 73, coloana 9 luni 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/SNN_20261119133336_Raport-T3-2026-integrat-RO.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 301643894,
+  "sursa": "raportul anual 2025, p. 386 (structura acționariatului); prețurile ajustate le aduc pe toți anii la acest număr"
+ },
+ "istoric": {
+  "despre": "profitul și capitalurile pe ani, mil. lei, compania singură (formularele MF de pe bvb.ro, fundamentale.json); grupul diferă puțin (2025: 2.342,3 mil. profitul grupului, față de 2.398,6 al companiei)",
+  "ani": {
+   "2016": {
+    "profit": 112.4,
+    "capitaluri": 7506.6
+   },
+   "2017": {
+    "profit": 303.9,
+    "capitaluri": 7428.1
+   },
+   "2018": {
+    "profit": 410.6,
+    "capitaluri": 7179.1
+   },
+   "2019": {
+    "profit": 535.7,
+    "capitaluri": 7334.9
+   },
+   "2020": {
+    "profit": 699.3,
+    "capitaluri": 7519.7
+   },
+   "2021": {
+    "profit": 1036.3,
+    "capitaluri": 8365.3
+   },
+   "2022": {
+    "profit": 2764.4,
+    "capitaluri": 10535.5
+   },
+   "2023": {
+    "profit": 2506.5,
+    "capitaluri": 11755.1
+   },
+   "2024": {
+    "profit": 1708.2,
+    "capitaluri": 12343.2
+   },
+   "2025": {
+    "profit": 2398.6,
+    "capitaluri": 15999.9
+   }
+  }
+ },
+ "randuri": {
+  "2": {
+   "sursa": "„Total venituri”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": 0,
+   "inainte_de_impozit": 2727.6,
+   "ce": "profitul înainte de impozit minus banii din exploatare înainte de impozit și dobânzi, 2025: 2.727,6 − 3.058,6 = −331,0, deci zero",
+   "sursa": "raportul anual 2025, situațiile consolidate (bvb.ro, 25.03.2026), p. 951",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "PKF Finconta, opinie cu rezervă pe 2025 (situațiile consolidate, ca și cele individuale): costurile capitalizate pentru Unitățile 3 și 4, 273,96 mil. lei, fără probe de audit suficiente",
+   "bine": false,
+   "sursa": "raportul anual 2025, raportul auditorului pe situațiile consolidate, p. 1031 (pe cele individuale, p. 938)",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": 2064611000,
+   "buget_anterior": 1680200000,
+   "sursa": "compania, bugetele inițiale aprobate de acționari (profitul net, rândul 26 al BVC): 2.064.611 mii lei pe 2026 (hotărârea AGOA nr. 4 din 28.05.2026; SNN-BVC-2026-rectificat-anexa1.pdf, nuclearelectrica.ro, p. 1, coloana bugetului aprobat; rectificat pe 29.10.2026 la 1.177.864, care rămâne pe fișă ca informație: autorul, 30.11.2026, „inițial”) și 1.680,2 mil. pe 2025 (SNN-BVC-2025-anexa1.pdf, AGOA 3/09.04.2025, rândul 26)",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "9": {
+   "realizat_pe_bugetat": [
+    1.8426,
+    1.2842,
+    1.6109,
+    1.3429,
+    1.4276
+   ],
+   "realizat_anterior": 2398600000,
+   "ani": "2021–2025",
+   "sursa": "compania, profitul net realizat (formularele MF) / bugetat (BVC inițial, nuclearelectrica.ro, rândul 26, `date/piata/bugete/SNN-BVC-«an»-*.pdf`): 2021, 1.036,3 / 562,4 (bugetul aprobat din BVC rectificat 2021, Anexa 1 EN, coloana 4); 2022, 2.764,4 / 2.152,7 (17.01.2022); 2023, 2.506,5 / 1.556,0; 2024, 1.708,2 / 1.272,0; 2025, 2.398,6 / 1.680,2 (AGOA 3/09.04.2025). Firma și-a depășit bugetul în fiecare an",
+   "zi": "2021–2025"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "SNN vinde energia pe piața concurențială (raportul anual 2025, p. 386): nu are venit aprobat de autoritate"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026"
+  },
+  "14": {
+   "baza": "compania singură (formularele MF)",
+   "sursa": "istoricul din fișierul firmei"
+  },
+  "15": {
+   "baza": "compania singură (formularele MF)",
+   "sursa": "istoricul din fișierul firmei"
+  },
+  "16": {
+   "datorii_nete": -361.3,
+   "minoritari": 0,
+   "ebitda_12": 2605.2,
+   "sursa": "datoriile nete la 30.09.2026 = împrumuturile (1.074,6 + 11,9) + leasingul (17,2 + 7,0) − numerarul (1.470,4) − depozitele (1,6) = −361,3 (titlurile de stat, 1.870,9 la active financiare, neadunate); EBITDA pe 12 luni = profitul din exploatare 1.775,9 + amortizarea 829,3 (725,8 + 642,6 − 539,1); raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 19.11.2026) și raportul anual 2025, situațiile consolidate (bvb.ro, 25.03.2026)"
+  },
+  "17": {
+   "sursa": "vecinii: producătorii și distribuitorii de energie electrică de pe BVB (H2O, EL)"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 90.4,
+   "ce": "pe 12 luni la 30.09.2026: 1.775,9 / 19,6 dobânzi plătite (4,6 + 15,0 − 0)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 19.11.2026), p. 77; raportul anual 2025, situațiile consolidate (bvb.ro, 25.03.2026), p. 951",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 0.19,
+   "ce": "grupul, 30.09.2026: 3.046,4 / 15.781,5",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 19.11.2026), p. 72",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 2.7,
+   "ce": "30.09.2026: 3.374,4 / 1.248,9",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 19.11.2026), p. 72",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": 8.61,
+   "ce": "30.09.2026: 6,56 × 0,113 + 3,26 × 0,552 + 6,72 × 0,094 + 1,05 × 5,18",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 19.11.2026), p. 72; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "Fitch, BBB−, perspectivă negativă, confirmat pe 17.12.2025, anunțat de SNN pe 18.12.2025 (perspectiva urmează ratingul țării)",
+   "bine": false,
+   "sursa": "raportul anual 2025, p. 108 și 853; raportul pe trimestrul III 2026 (bvb.ro, 19.11.2026), p. 32–33: neschimbat la 30.09.2026",
+   "zi": "17.12.2025"
+  },
+  "24": {
+   "valoare": 100,
+   "cifra": "toate creditele în valută (1.086,5 mil. lei): în euro, BEI (80 mil. trase din 145) și sindicatul condus de J.P. Morgan, la EnergoNuclear (80 mil.); în dolari, U.S. Exim, la EnergoNuclear (47,6 mil. USD, 216,4 mil. lei); acoperirea cursului nemenționată în raport. Creditul de 540 mil. euro al SNN (J.P. Morgan) s-a tras pe 26.10.2026, după data bilanțului",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 19.11.2026), nota 15, p. 101–102",
+   "zi": "30.09.2026"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "numerar_liber": {
+    "2023": 1006.0,
+    "2024": 1602.2,
+    "2025": 556.3
+   },
+   "filiale": {
+    "2023": 96.4,
+    "2024": 648.5,
+    "2025": 1008.1
+   },
+   "dividende_platite": 2947.2,
+   "sursa": "compania singură: numerarul din exploatare − plățile pentru imobilizări necorporale și corporale, ca la TGN (2023: 2.445,0 − 13,8 − 1.425,2, situațiile individuale din raportul anual 2023, nuclearelectrica.ro, 20.03.2024, p. 356 a PDF-ului; 2024 și 2025, raportul anual 2025, p. 851). Filialele și asociații: 2023, 40,0 (investiții în filiale) + 15,0 (în asociați) + 19,4 și 22,0 (creșterea împrumuturilor date filialelor și asociaților, din soldurile notei 8, p. 393; restul rândului „Active financiare evaluate la cost amortizat”, 571,3, sunt obligațiunile CEC Bank și Banca Transilvania, cumpărate în 2023); 2024, 648,5, și 2025, 1.008,1, împrumuturi (EnergoNuclear, FPCU Feldioara, RoPower Nuclear; fără obligațiuni cumpărate în 2024–2025, raportul anual 2025, p. 892–894). Dividendele plătite, din fluxul de finanțare: 1.181,1 (2023, p. 356 din raportul anual 2023) + 1.031,9 (2024) + 734,3 (2025, „plăți de dividende nete”, p. 851 din raportul anual 2025); total 2.947,2 (datoria 32, 30.11.2026)",
+   "zi": "2025"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile la 30.09.2026"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1"
+  },
+  "30": {
+   "cifra": "statul (82,50%): dividendul pe 2024, 815,2 mil., și pe 2025, 1.179,6 mil. (3,910684 lei pe acțiune, plătit în 2026)",
+   "numerar_liber": {
+    "2024": 1602.2,
+    "2025": 556.3
+   },
+   "filiale": {
+    "2024": 648.5,
+    "2025": 1008.1
+   },
+   "sursa": "raportul anual 2025, situațiile individuale (bvb.ro, 25.03.2026), p. 851: numerarul din exploatare − plățile pentru imobilizări necorporale și corporale, ca la TGN (2025: 2.812,9 − 8,6 − 2.248,0; 2024: 2.178,3 − 9,8 − 566,2); filialele și asociații, „Active financiare evaluate la cost amortizat”, împrumuturi date (2025: EnergoNuclear, Unitățile 3 și 4, +392,0, FPCU Feldioara +3,9, restul la RoPower Nuclear, asociat 50%; p. 893–894); grupul, cu Unitățile 3 și 4, −274,0 pe 2025 (2.865,9 − 3.139,9, p. 951); dividendul, „Info dividend” bvb.ro",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 3.95,
+   "cifra": "3,95% (persoanele fizice, 11.920.615 acțiuni; raportul anual 2025)",
+   "sursa": "raportul anual 2025, p. 386",
+   "zi": "31.12.2025"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "4": "banii din exploatare / profitul, numai 2 din 5 ani citiți (2024: 2.189,7 / 1.688,6 = 1,30; 2025: 2.865,9 / 2.342,3 = 1,22); 2021–2023, din rapoartele anuale 2022 și 2023, necitite",
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani (creanțe, cheltuieli generale); nefăcut încă",
+  "10": "comunicatul Fitch din raportul anual nu dă cifrele prognozei; de citit raportul agenției",
+  "12": "cel mai mare proiect (retehnologizarea Unității 1, Unitățile 3 și 4): costul și termenul față de plan, necitite"
+ }
+}

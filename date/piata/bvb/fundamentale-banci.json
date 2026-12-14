@@ -1,0 +1,197 @@
+{
+ "sursa": [
+  "https://www.bancatransilvania.ro/relatii-investitori/aga?an={an}",
+  "https://www.brd.ro/despre-brd/investitori-si-actionari/aga-brd/aga-arhiva"
+ ],
+ "citit": "2026-11-08",
+ "nota": "Lei (rapoartele: mii de lei); situațiile individuale ale băncii; profitul net cu semn; pagina = pagina din fișierul PDF. Formula și gardianul: fundamentale_banci.py.",
+ "cifre": [
+  {
+   "simbol": "BRD",
+   "an": 2016,
+   "capitaluri": "6367183000",
+   "profit": "728281000",
+   "pagina_capitaluri": 5,
+   "pagina_profit": 3,
+   "pdf": "https://www.brd.ro/_files/pdf/2.1%20BRD_IFRS_CONSO_INDIV_2016%20RO%20semnate-2.pdf"
+  },
+  {
+   "simbol": "BRD",
+   "an": 2017,
+   "capitaluri": "7028387000",
+   "profit": "1380384000",
+   "pagina_capitaluri": 2,
+   "pagina_profit": 3,
+   "pdf": "https://www.brd.ro/_files/pdf/2.1%20BRD_IFRS_CONSO_INDIV_2017%20RO.PDF"
+  },
+  {
+   "simbol": "BRD",
+   "an": 2018,
+   "capitaluri": "7327409000",
+   "profit": "1545989000",
+   "pagina_capitaluri": 2,
+   "pagina_profit": 3,
+   "pdf": "https://www.brd.ro/_files/pdf/2.1%20Situatii%20financiare%2031.12.2018%20romana%20site.pdf"
+  },
+  {
+   "simbol": "BRD",
+   "an": 2019,
+   "capitaluri": "7895288000",
+   "profit": "1528523000",
+   "pagina_capitaluri": 2,
+   "pagina_profit": 3,
+   "pdf": "https://www.brd.ro/_files/pdf/170320/BRD_IFRS_Situatii_fin_dec._2019_RO.pdf"
+  },
+  {
+   "simbol": "BRD",
+   "an": 2020,
+   "capitaluri": "9472143000",
+   "profit": "951565000",
+   "pagina_capitaluri": 2,
+   "pagina_profit": 3,
+   "pdf": "https://www.brd.ro/_files/pdf/BRD_IFRS_Decembrie_2020_RO.pdf"
+  },
+  {
+   "simbol": "BRD",
+   "an": 2021,
+   "capitaluri": "9539338000",
+   "profit": "1279256000",
+   "pagina_capitaluri": 2,
+   "pagina_profit": 3,
+   "pdf": "https://www.brd.ro/_files/pdf/BRD_IFRS_Decembrie_31.12.2021_RO.pdf"
+  },
+  {
+   "simbol": "BRD",
+   "an": 2022,
+   "capitaluri": "6577036000",
+   "profit": "1285938000",
+   "pagina_capitaluri": 2,
+   "pagina_profit": 3,
+   "pdf": "https://www.brd.ro/_files/pdf/2.1%20BRD_IFRS_Decembrie%202022%20RO.pdf"
+  },
+  {
+   "simbol": "BRD",
+   "an": 2023,
+   "capitaluri": "8465023000",
+   "profit": "1634180000",
+   "pagina_capitaluri": 2,
+   "pagina_profit": 3,
+   "pdf": "https://www.brd.ro/_files/pdf/BRD_IFRS_Decembrie%202023%20RO.pdf"
+  },
+  {
+   "simbol": "BRD",
+   "an": 2024,
+   "capitaluri": "9023941000",
+   "profit": "1474824000",
+   "pagina_capitaluri": 3,
+   "pagina_profit": 4,
+   "pdf": "https://www.brd.ro/sites/default/files/_files/pdf/2.1%20BRD_IFRS_December%202024%20RO.pdf"
+  },
+  {
+   "simbol": "BRD",
+   "an": 2025,
+   "capitaluri": "10151536000",
+   "profit": "1498657000",
+   "pagina_capitaluri": 18,
+   "pagina_profit": 15,
+   "pdf": "https://www.brd.ro/sites/default/files/_files/pdf/pachet%20BRD_IFRS_December%202025%20RO_semnat.pdf"
+  },
+  {
+   "simbol": "TLV",
+   "an": 2016,
+   "capitaluri": "5984088000",
+   "profit": "1228440000",
+   "pagina_capitaluri": 5,
+   "pagina_profit": 3,
+   "pdf": "https://www.bancatransilvania.ro/files/app/media/relatii-investitori/aga/2017/Situatii%20Consolidate%20si%20Individuale%20la%2031%20decembrie%202016/bt_ifrs_individual_si_consolidat_ro_31.12.2016_final.pdf"
+  },
+  {
+   "simbol": "TLV",
+   "an": 2017,
+   "capitaluri": "6970073000",
+   "profit": "1185979000",
+   "pagina_capitaluri": 5,
+   "pagina_profit": 3,
+   "pdf": "https://www.bancatransilvania.ro/files/app/media/relatii-investitori/aga/2018/Situatii%20financiare%20Consolidate%20si%20Individuale%20la%2031%20decembrie%202017/bt_ifrs_individual_si_consolidat_decembrie_2017.pdf"
+  },
+  {
+   "simbol": "TLV",
+   "an": 2018,
+   "capitaluri": "7411216000",
+   "profit": "1219391000",
+   "pagina_capitaluri": 7,
+   "pagina_profit": 4,
+   "pdf": "https://www.bancatransilvania.ro/files/app/media/relatii-investitori/aga/2019/Situatii%20financiare%20Consolidate%20si%20Individuale%20la%2031%20decembrie%202018/situatiile_financiare_individuale_si_consolidate_la_31_decembrie_2018.pdf"
+  },
+  {
+   "simbol": "TLV",
+   "an": 2019,
+   "capitaluri": "8496443000",
+   "profit": "1620512000",
+   "pagina_capitaluri": 6,
+   "pagina_profit": 3,
+   "pdf": "https://www.bancatransilvania.ro/files/app/media/relatii-investitori/aga/2020/Situatii%20financiare%20Consolidate%20si%20Individuale%20la%2031%20decembrie%202019/5.situatiile_financiare_individuale_si_consolidate_la_31_decembrie_2019.pdf"
+  },
+  {
+   "simbol": "TLV",
+   "an": 2020,
+   "capitaluri": "9522869000",
+   "profit": "1197305000",
+   "pagina_capitaluri": 6,
+   "pagina_profit": 3,
+   "pdf": "https://www.bancatransilvania.ro/files/app/media/relatii-investitori/aga/2021/Situatii-financiare-Consolidate-si-Individuale-la-31-decembrie-2020/Situatiile-financiare-individuale-si-consolidate-la-31-decembrie-2020.pdf"
+  },
+  {
+   "simbol": "TLV",
+   "an": 2021,
+   "capitaluri": "9353125000",
+   "profit": "1782704000",
+   "pagina_capitaluri": 6,
+   "pagina_profit": 3,
+   "pdf": "https://www.bancatransilvania.ro/files/app/media/relatii-investitori/aga/2022/Situatii-Financiare-Consolidate-si-Individuale-31.12.2021/Situatii-financiare-anuale-consolidate-si-individuale-31.12.2021.pdf"
+  },
+  {
+   "simbol": "TLV",
+   "an": 2022,
+   "capitaluri": "7958177000",
+   "profit": "2177999000",
+   "pagina_capitaluri": 6,
+   "pagina_profit": 3,
+   "pdf": "https://www.bancatransilvania.ro/files/app/media/relatii-investitori/aga/2023/Situatii-Financiare-Consolidate-si-Individuale-31.12.2022/Situatii-financiare-anuale-consolidate-si-individuale.pdf"
+  },
+  {
+   "simbol": "TLV",
+   "an": 2023,
+   "capitaluri": "11829366000",
+   "profit": "2490572000",
+   "pagina_capitaluri": 6,
+   "pagina_profit": 3,
+   "pdf": "https://www.bancatransilvania.ro/files/app/media/relatii-investitori/aga/2024/Situatii-Financiare-Consolidate-si-Individuale-la-31-decembrie-2023/Situatii-financiare-anuale-consolidate-si-individuale.pdf"
+  },
+  {
+   "simbol": "TLV",
+   "an": 2024,
+   "capitaluri": "14219105000",
+   "profit": "3531678000",
+   "pagina_capitaluri": 6,
+   "pagina_profit": 3,
+   "pdf": "https://www.bancatransilvania.ro/files/app/media/relatii-investitori/aga/2025/Situatii-Financiare-Consolidate-si-Individuale-la-31-decembrie-2024/Situatii-financiare-anuale-consolidate-si-individuale.pdf"
+  },
+  {
+   "simbol": "TLV",
+   "an": 2025,
+   "capitaluri": "20092025000",
+   "profit": "4095290000",
+   "pagina_capitaluri": 6,
+   "pagina_profit": 3,
+   "pdf": "https://www.bancatransilvania.ro/files/app/media/Relatii-Investitori/Adunare-Generala-Actionari/2026/Situatii-Financiare-Consolidate-Individuale-31-decembrie-2025/Situatii-financiare-anuale-consolidate-si-individuale.pdf"
+  }
+ ],
+ "an_cu_an": {
+  "egale": 36,
+  "diferite": []
+ },
+ "tabel_bvb": {
+  "egale": 12
+ }
+}

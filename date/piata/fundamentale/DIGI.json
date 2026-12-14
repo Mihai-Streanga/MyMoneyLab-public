@@ -1,0 +1,328 @@
+{
+ "simbol": "DIGI",
+ "despre": "Cifrele scorului fundamental pe DIGI (Digi Communications N.V.), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. Prima fișă din BET-XT după BET-FI (ordinea autorului), scrisă pe 3.12.2026 în două sesiuni: cifrele, cu paginile, în un document de lucru privat; fișierul, testele și documentul, aici. Paginile sunt ale fișierelor PDF (versiunile în română). Digi Communications N.V. e un holding din Olanda: operatorul (televiziune, internet, telefonie fixă și mobilă) e în filiale (România, Spania, Portugalia, Italia, Anglia; Belgia, asociat), iar compania nu depune formularele MF; deci totul pe grup, ca la PE. Grupul raportează în euro: perioadele, capitalurile și sumele din rânduri sunt trecute în lei la un singur curs, 5,2785 (BNR, 30.09.2026, ziua ultimului bilanț), ca o creștere să nu fie mișcarea cursului (ca la PE); istoricul pe ani, la cursul de la sfârșitul fiecărui an (fundamentale-grupuri.json). Ultimul raport: trimestrul III 2026 (13.11.2026).",
+ "nume_in_stiri": [
+  "digi communications",
+  "digi",
+  "rcs & rds"
+ ],
+ "vecini": [],
+ "baza": {
+  "14": "grupul (Digi Communications N.V. e un holding, fără formulare MF)",
+  "15": "grupul (Digi Communications N.V. e un holding, fără formulare MF)",
+  "26": "grupul (Digi Communications N.V. e un holding: banii vin din filiale)",
+  "30": "grupul (Digi Communications N.V. e un holding, ca la rândul 26)"
+ },
+ "perioade": {
+  "despre": "grupul, situațiile consolidate IFRS-UE, profitul atribuibil proprietarilor Societății (fără interesele minoritare: 257,6 mil. euro în capitaluri la 30.09.2026); veniturile = rândul „Venituri”, fără „Alte câștiguri” (407,2 mil. euro pe 2024, vânzarea rețelei de fibră din Spania; 19,9 pe 9 luni 2026); profitul din exploatare = rândul firmei, cu „Alte câștiguri” și „Alte cheltuieli”; mii euro × 5,2785 (BNR, 30.09.2026), rotunjit la leu. Comparativele, din raportul cel mai nou care arată perioada: 9 luni 2024 din raportul pe trimestrul III 2025 (366.896; în raportul pe trimestrul III 2024, 365.983); 2024 din raportul anual 2025, retratat (386.531; în raportul anual 2024, 389.192)",
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 1936660536,
+   "venit": 7435574860,
+   "exploatare": 2893531180
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 2040303884,
+   "venit": 10157422828,
+   "exploatare": 3136062420
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 116797370,
+   "venit": 8644741970,
+   "exploatare": 727525098
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": -431348463,
+   "venit": 11700275594,
+   "exploatare": 840199959
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": -286052472,
+   "venit": 9625381700,
+   "exploatare": 710950608
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 6037358274,
+  "active": 25096332654,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile interimare consolidate IFRS-UE, neauditate (bvb.ro, 13.11.2026), p. 24, „Total active”, coloana 30 septembrie 2026: 4.754.444 mii euro × 5,2785 (BNR, 30.09.2026, cursul fișei); capitalurile atribuibile proprietarilor Societății, 1.143.764 (p. 24)"
+ },
+ "sursa_perioade": "grupul: raportul pe trimestrul III 2026, situațiile interimare consolidate IFRS-UE, neauditate (bvb.ro, 13.11.2026), p. 26–27 (9 luni 2026 și 2025); raportul pe trimestrul III 2025, situațiile interimare consolidate IFRS-UE (bvb.ro, 14.11.2025), p. 30–31 (9 luni 2024); raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 30.04.2026, versiunea în română), p. 351–352 (2025 și 2024, retratat); mii euro × 5,2785 (BNR, 30.09.2026)",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, grupul (situațiile consolidate IFRS-UE, în mii euro), cu aceleași definiții ca în `perioade`; amortizarea = amortizarea imobilizărilor corporale și a drepturilor de utilizare + a celor necorporale + ajustările pentru pierderi de valoare, din fluxul de numerar (suma pe care firma o adună la EBITDA; raportul pe trimestrul III 2026, p. 12); EBITDA = rezultatul din exploatare + amortizarea; mii euro × 5,2785 (BNR, 30.09.2026), rotunjit la leu. Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Fiecare perioadă, din raportul cel mai nou care o arată.",
+  "baza": "grupul",
+  "cumulate": {
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 7435574860,
+    "exploatare": 2893531180,
+    "amortizare": 1850172314,
+    "profit": 1936660536,
+    "sursa": "raportul pe trimestrul III 2025, situațiile interimare consolidate IFRS-UE (bvb.ro, 14.11.2025), p. 30–31, coloana nouă luni 2024, mii euro",
+    "pdf": "https://bvb.ro/infocont/infocont25/DIGI_20251114080829_DIGI-Raport-financiar-T3-2025.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 10157422828,
+    "exploatare": 3136062420,
+    "amortizare": 2556636196,
+    "profit": 2040303884,
+    "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 30.04.2026, versiunea în română), p. 351–352, coloana 2024, retratat, mii euro",
+    "pdf": "https://bvb.ro/infocont/infocont26/DIGI_20260430231544_Digi-Communications-N-V---Raport-Anual-2025.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 2794786281,
+    "exploatare": 245038527,
+    "amortizare": 765034119,
+    "profit": 31327898,
+    "sursa": "raportul pe trimestrul I 2026, situațiile interimare consolidate IFRS-UE (bvb.ro, 15.05.2026), p. 23–24, coloana trei luni 2025, mii euro",
+    "pdf": "https://bvb.ro/infocont/infocont26/DIGI_20260515075233_Digi-Raport-financiar-T1-2026.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 5683967978,
+    "exploatare": 411036795,
+    "amortizare": 1539390069,
+    "profit": 26614197,
+    "sursa": "raportul pe semestrul I 2026, situațiile interimare consolidate IFRS-UE (bvb.ro, 14.08.2026), p. 28–29, coloana șase luni 2025, mii euro",
+    "pdf": "https://bvb.ro/infocont/infocont26/DIGI_20260814073631_Digi---Raport-financiar-S1-2026.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 8644741970,
+    "exploatare": 727525098,
+    "amortizare": 2271507462,
+    "profit": 116797370,
+    "sursa": "raportul pe trimestrul III 2026, situațiile interimare consolidate IFRS-UE, neauditate (bvb.ro, 13.11.2026), p. 26–27, coloana nouă luni 2025, mii euro",
+    "pdf": "https://bvb.ro/infocont/infocont26/DIGI_20261113080423_Digi---T3-2026-raport-financiar.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 11700275594,
+    "exploatare": 840199959,
+    "amortizare": 3233746341,
+    "profit": -431348463,
+    "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 30.04.2026, versiunea în română), p. 351–352, coloana 2025, mii euro",
+    "pdf": "https://bvb.ro/infocont/infocont26/DIGI_20260430231544_Digi-Communications-N-V---Raport-Anual-2025.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 3075428290,
+    "exploatare": 195805958,
+    "amortizare": 881952894,
+    "profit": -85601434,
+    "sursa": "raportul pe trimestrul I 2026, situațiile interimare consolidate IFRS-UE (bvb.ro, 15.05.2026), p. 23–24, coloana trei luni 2026, mii euro",
+    "pdf": "https://bvb.ro/infocont/infocont26/DIGI_20260515075233_Digi-Raport-financiar-T1-2026.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 6285358040,
+    "exploatare": 404412278,
+    "amortizare": 1768545590,
+    "profit": -254566220,
+    "sursa": "raportul pe semestrul I 2026, situațiile interimare consolidate IFRS-UE (bvb.ro, 14.08.2026), p. 28–29, coloana șase luni 2026, mii euro",
+    "pdf": "https://bvb.ro/infocont/infocont26/DIGI_20260814073631_Digi---Raport-financiar-S1-2026.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 9625381700,
+    "exploatare": 710950608,
+    "amortizare": 2673037678,
+    "profit": -286052472,
+    "sursa": "raportul pe trimestrul III 2026, situațiile interimare consolidate IFRS-UE, neauditate (bvb.ro, 13.11.2026), p. 26–27, coloana nouă luni 2026, mii euro",
+    "pdf": "https://bvb.ro/infocont/infocont26/DIGI_20261113080423_Digi---T3-2026-raport-financiar.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 291215226,
+  "sursa": "buletinul lunar BVB, din aprilie 2026 (numar-actiuni.json): 184.832.388 de clasa A (10 voturi, nelistată) și 106.382.838 de clasa B (la bursă; bvb.ro, „Emitent”), după acțiunile gratuite din aprilie 2026 (două la una; raportul pe trimestrul III 2026, p. 41); capitalizarea BVB numără toate acțiunile, și clasa A și pe cele răscumpărate (4,39 mil. la 30.09.2026)"
+ },
+ "istoric": {
+  "despre": "profitul atribuibil proprietarilor și capitalurile atribuibile, pe ani, mil. lei, grupul (fundamentale-grupuri.json, scris de fundamentale_grupuri.py pe 8.11.2026, verificat cu pachetele ESEF): cifra publicată atunci, din raportul anual al fiecărui an, × cursul BNR de la 31 decembrie. 2017–2025: DIGI e la bursă din 16.05.2017, deci 2016 n-are preț de sfârșit de an. Trei ani au fost refăcuți după aceea (un document de lucru privat, „Istoricul pe 10 ani”): 2019 și 2020, când firma a renunțat la reevaluarea clădirilor și a rețelei (capitalurile 2020, 424,8 mil. euro publicate, 164,7 refăcute), și 2024, retratat în raportul anual 2025 (389.192 → 386.531 mii euro). 2022 și 2024 au câștiguri mari o dată (Ungaria vândută, 2022; rețeaua de fibră din Spania, 2024); 2025 e pierdere, deci n-are P/E",
+  "ani": {
+   "2017": {
+    "profit": 271.5,
+    "capitaluri": 636.1
+   },
+   "2018": {
+    "profit": 77.4,
+    "capitaluri": 681.1
+   },
+   "2019": {
+    "profit": 182.2,
+    "capitaluri": 781.7
+   },
+   "2020": {
+    "profit": 35.9,
+    "capitaluri": 2068.7
+   },
+   "2021": {
+    "profit": 286.2,
+    "capitaluri": 1075.2
+   },
+   "2022": {
+    "profit": 1820.4,
+    "capitaluri": 2863.6
+   },
+   "2023": {
+    "profit": 420.6,
+    "capitaluri": 3284.5
+   },
+   "2024": {
+    "profit": 1935.9,
+    "capitaluri": 5252.6
+   },
+   "2025": {
+    "profit": -416.6,
+    "capitaluri": 4953.2
+   }
+  }
+ },
+ "randuri": {
+  "2": {
+   "sursa": "„Venituri”, aceleași situații ca la rândul 1 (fără „Alte câștiguri”); inflația: Eurostat, HICP, media anuală"
+  },
+  "4": {
+   "valori": [
+    7.01,
+    1.16,
+    5.46,
+    1.28,
+    -7.32
+   ],
+   "ani": "2021–2025: 405.321 / 57.838; 427.470 / 367.946; 461.342 / 84.541; 494.753 / 386.531; 598.213 / −81.718 mii euro",
+   "sursa": "numerarul net din exploatare la profitul atribuibil proprietarilor, fiecare an din raportul lui: raportul anual 2022, p. 240; 2023, p. 247; 2024, p. 182; 2025, p. 352 (2024, retratat). 2025: bani din exploatare pe o pierdere, deci raportul negativ",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "KPMG Accountants N.V., opinie fără rezerve pe 2025 (situațiile consolidate și individuale); 2024 retratat în raportul anual 2025: capitalurile la 1.01.2024 −12.513 mii euro (o corectură de impozit amânat pe 2023, p. 443) și profitul 2024, 389.192 → 386.531 (alocarea finală a prețului NOWO, IFRS 3, p. 448)",
+   "bine": false,
+   "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 30.04.2026, versiunea în română), raportul auditorului, p. 491; retratarea, p. 353–354, 443 și 448",
+   "zi": "2025"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026 (pierderea în euro × 5,2785)"
+  },
+  "14": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul firmei (2017–2025, de la listare)"
+  },
+  "15": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul firmei (2017–2025, de la listare)"
+  },
+  "16": {
+   "datorii_nete": 11610.2,
+   "minoritari": 1359.9,
+   "ebitda_12": 4458.9,
+   "sursa": "datoriile nete la 30.09.2026 = creditele (1.443.883 pe termen lung + 335.916 curente) + leasingul (428.121 + 99.962) − numerarul (108.352) = 2.199.530 mii euro; interesele minoritare, 257.631; EBITDA pe 12 luni = profitul din exploatare 156.034 (134.688 + 159.174 − 137.828) + amortizarea 688.695 (506.401 + 612.626 − 430.332) = 844.729; totul × 5,2785; raportul pe trimestrul III 2026, situațiile interimare consolidate IFRS-UE, neauditate (bvb.ro, 13.11.2026), p. 24 și 26–27; raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 30.04.2026, versiunea în română), p. 351–352"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 1.63,
+   "ce": "pe 12 luni la 30.09.2026: 156.034 profitul din exploatare / 95.732 dobânzi plătite (76.472 + 80.227 − 60.967), mii euro",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare consolidate IFRS-UE, neauditate (bvb.ro, 13.11.2026), p. 27; raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 30.04.2026, versiunea în română), p. 352",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 2.93,
+   "ce": "grupul, 30.09.2026: 3.353.049 datorii / 1.143.764 capitaluri atribuibile, mii euro; din datorii, credite și leasing 2.307.882",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare consolidate IFRS-UE, neauditate (bvb.ro, 13.11.2026), p. 24",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 0.47,
+   "ce": "30.09.2026: 568.754 active curente / 1.220.231 datorii curente, mii euro",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare consolidate IFRS-UE, neauditate (bvb.ro, 13.11.2026), p. 24",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": 0.4,
+   "ce": "30.09.2026: 6,56 × (−0,137) + 3,26 × 0,219 + 6,72 × 0,033 + 1,05 × 0,341 (capitalul de lucru −651.477, rezultatul reportat 1.043.250 și profitul din exploatare pe 12 luni 156.034, la activele totale 4.754.444; capitalurile atribuibile la datoriile totale; cu minoritarii, 0,48), mii euro",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare consolidate IFRS-UE, neauditate (bvb.ro, 13.11.2026), p. 24; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "BB− (S&P) și BB, perspectivă stabilă (Fitch), la firmă; obligațiunile, BB− și BB+; la fel în raportul anual 2024 (p. 19): nicio schimbare în ultimul an, după rapoarte",
+   "bine": null,
+   "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 30.04.2026, versiunea în română), p. 20; site-urile S&P și Fitch, necitite",
+   "zi": "31.12.2025"
+  },
+  "24": {
+   "valoare": 0,
+   "cifra": "0%: din iulie 2026 euro e moneda în care lucrează aproape toate firmele grupului (prețurile din România, aliniate la euro; raportul pe trimestrul III 2026, p. 9), iar datoria e în euro; ultimul tabel, la 31.12.2025, dădea 69,0% din credite în euro la firme care lucrau atunci în lei (1.184.080 credite + 25.034 descoperit de cont, + 3.439 în dolari, din 1.756.404 mii euro; −1 după regula pe litere). Hotărârea autorului, 3.12.2026: 0, cu motivul acesta; tabelul la zi vine în raportul anual 2026",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare consolidate IFRS-UE, neauditate (bvb.ro, 13.11.2026), p. 9; raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 30.04.2026, versiunea în română), p. 350 și 452",
+   "zi": "30.09.2026"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "al": "al grupului",
+   "numerar_liber": {
+    "2023": -971.1,
+    "2024": -1010.3,
+    "2025": -494.7
+   },
+   "filiale": {
+    "2023": 1.5,
+    "2024": 588.9,
+    "2025": 24.0
+   },
+   "dividende_platite": 451.5,
+   "sursa": "grupul: numerarul net din exploatare − achizițiile de imobilizări corporale și necorporale (2023, raportul anual 2024, p. 182; 2024–2025, raportul anual 2025, p. 352): −183.971, −191.403, −93.720 mii euro; filialele și asociații: 289, 111.575, 4.553; dividendele plătite, cu minoritarii: 21.577 + 45.838 + 18.121 = 85.536; mii euro × 5,2785. Încasarea din vânzarea rețelei din Spania (485.474 în 2024) nu intră: regula nu ia vânzările de active",
+   "zi": "2025"
+  },
+  "28": {
+   "sursa": "pierderea pe 12 luni, ca la rândul 1; capitalurile atribuibile la 30.09.2026 (1.143.764 mii euro × 5,2785)"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1, veniturile ca la rândul 2; profitul din exploatare, rândul firmei"
+  },
+  "30": {
+   "cifra": "RCS Management S.A. (dl. Zoltán Teszári, circa 100%) și dl. Teszári direct: cam 95% din voturi și 63% din drepturile economice (raportul anual 2025, p. 57); dividend aprobat pe 2024 (1,35 lei pe acțiune, ex 26.06.2025) și pe 2025 (0,50 lei, după acțiunile gratuite, ex 7.07.2026), cu numerarul liber al grupului negativ",
+   "al": "al grupului",
+   "numerar_liber": {
+    "2024": -1010.3,
+    "2025": -494.7
+   },
+   "filiale": {
+    "2024": 588.9,
+    "2025": 24.0
+   },
+   "sursa": "numerarul liber și filialele, ca la rândul 26; acționarii, raportul anual 2025, p. 55–57; dividendul, „Info dividend” bvb.ro",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 17.94,
+   "cifra": "17,94% din clasa B, singura la bursă (19.085.993 de acțiuni, 30.06.2026; 18,50% la 9.04.2026, Depozitarul Central); din toate cele 291,2 mil. de acțiuni, 6,55%",
+   "sursa": "bvb.ro, pagina DIGI, „Structura acționariat” (sursa: emitentul, din 30.06.2026), citită pe 3.12.2026",
+   "zi": "30.06.2026"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "DIGI vinde abonamentele la prețul pieței, în concurență: ANCOM dă licențele de spectru și reglementează interconectarea, dar nu aprobă un venit"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "3": "pe 2025 profitul înainte de impozit e pierdere (−25.213 mii euro; banii din exploatare, înainte de dobânzi și impozit, 714.029; raportul anual 2025, p. 351–352): regula măsoară ce parte din profit nu vine cu bani, iar pe o pierdere ar ieși „0% fără bani”, +2, adică puncte pentru o pierdere",
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "8": "fără buget aprobat de acționari (societate olandeză); nici rezultatele preliminare pe 2025, nici raportul anual 2025 nu dau perspective în cifre pe 2026; nici bugete-2026.csv (Brokerul) n-are DIGI",
+  "9": "fără bugete aprobate de acționari (rândul 8)",
+  "10": "prognozele agențiilor de rating (S&P, Fitch) și ale analiștilor, necitite",
+  "12": "cel mai mare proiect din ultimii 10 ani, neales: candidații sunt rețeaua mobilă proprie din Spania (din 2025) și intrarea în Portugalia (spectrul din 2021, lansarea din noiembrie 2024); planul inițial al fiecăruia, cu termen și cost, necăutat",
+  "17": "DIGI e singurul operator de telecomunicații de la BVB: n-are vecini"
+ }
+}

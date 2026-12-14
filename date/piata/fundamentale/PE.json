@@ -1,0 +1,303 @@
+{
+ "simbol": "PE",
+ "despre": "Cifrele scorului fundamental pe PE (Premier Energy), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. Fișa BET-NG de după SNP (planul fișelor pe firme, ordinea autorului), scrisă pe 22.11.2026; cifrele, cu paginile, în un document de lucru privat Paginile sunt ale fișierelor PDF (versiunile în română). Premier Energy PLC e un holding înregistrat în Cipru: furnizarea, distribuția și producția sunt în filiale (România, Republica Moldova, Ungaria), iar compania nu depune formularele MF; deci totul pe grup, ca la EL. Grupul raportează în euro: perioadele, capitalurile și sumele din rânduri sunt trecute în lei la un singur curs, 5,2438 (BNR, 30.06.2026, ziua ultimului bilanț), ca o creștere să nu fie mișcarea cursului (ca la RRC); istoricul pe ani, la cursul de la sfârșitul fiecărui an (fundamentale-grupuri.json). Raportul pe trimestrul III 2026 e anunțat pe 24.11.2026 (calendarul bvb.ro): până atunci, ultimul raport e semestrul I 2026.",
+ "nume_in_stiri": [
+  "premier energy"
+ ],
+ "vecini": [
+  "EL",
+  "H2O"
+ ],
+ "baza": {
+  "14": "grupul (Premier Energy PLC e un holding, fără formulare MF)",
+  "15": "grupul (Premier Energy PLC e un holding, fără formulare MF)",
+  "26": "grupul (Premier Energy PLC e un holding: banii vin din filiale)",
+  "30": "grupul (Premier Energy PLC e un holding, ca la rândul 26)"
+ },
+ "perioade": {
+  "despre": "grupul, situațiile consolidate IFRS-UE, profitul atribuibil acționarilor Societății (fără interesele minoritare: 1 mil. euro pe 9 luni 2026, 5 pe 2025); veniturile = „Venituri” (fără „Alte venituri din exploatare”: 113 mil. euro pe 2025, mai ales compensațiile statului pentru plafonarea prețurilor, nota 26); profitul din exploatare = profitul înainte de impozitare − veniturile financiare + cheltuielile financiare (contul de profit nu are rândul; cuprinde alte venituri din exploatare, câștigurile din cumpărări în condiții avantajoase, 20,1 mil. euro pe 2024, din care 14,1 pe semestrul I 2024, și pierderea din vânzarea filialelor, 3 mil. pe 9 luni 2026); euro × 5,2438. 9 luni 2026 și anul 2025 sunt în milioane de euro (rotunjite: 11 mil. pe 9 luni, cu rezultatul pe acțiune 0,089 euro, adică 11,06–11,19 pe 125.001.250 de acțiuni); 2024 și perioadele de 9 luni 2024 și 2025, în mii de euro, din raportul pe trimestrul III 2025",
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 123916238,
+   "venit": 4277734726,
+   "exploatare": 230585617
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 117739041,
+   "venit": 6366261609,
+   "exploatare": 246720790
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 480866948,
+   "venit": 6469302279,
+   "exploatare": 665060666
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 513892400,
+   "venit": 9003604600,
+   "exploatare": 728888200
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 57681800,
+   "venit": 6145733600,
+   "exploatare": 199264400
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 2868358600,
+  "active": 6486580600,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile interimare consolidate IFRS-UE (bvb.ro, 24.11.2026), p. 34, „Total active”, coloana 30 septembrie 2026: 1.237 mil. euro × 5,2438 (BNR, 30.06.2026, cursul fișei); capitalurile acționarilor Societății, 547 (p. 35)"
+ },
+ "sursa_perioade": "grupul: raportul pe trimestrul III 2026, situațiile interimare consolidate IFRS-UE (bvb.ro, 24.11.2026), p. 36 (9 luni 2026, mil. euro); raportul pe trimestrul III 2025, situațiile interimare consolidate IFRS-UE (bvb.ro, 25.11.2025), p. 34 (9 luni 2025 și 2024, mii euro; în raportul 2026, aceleași cifre rotunjite: 1.234 venituri, 92 profit); raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 30.04.2026, versiunea în română), p. 37 (2025); raportul anual 2024, situațiile consolidate IFRS-UE (bvb.ro, 30.04.2025, versiunea în română), p. 41 (2024, mii euro; în raportul 2025, aceleași cifre rotunjite, 23 mil. la profit); euro × 5,2438 (BNR, 30.06.2026)",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”, 22.11.2026): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, grupul (situațiile consolidate IFRS-UE, în euro), cu aceleași definiții ca în `perioade`: veniturile = „Venituri” (fără „Alte venituri din exploatare”); profitul = partea acționarilor Societății; rezultatul din exploatare = profitul înainte de impozitare − veniturile financiare + cheltuielile financiare (contul de profit nu are rândul); amortizarea = „Depreciere și amortizare” (în rapoartele din 2026, „Amortizare”); EBITDA = rezultatul din exploatare + amortizarea; euro × 5,2438 (BNR, 30.06.2026), rotunjit la leu. Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Rapoartele din 2026 (trimestrul I, semestrul I, trimestrul III, anul 2025) sunt în milioane de euro, rotunjite; cele din 2025, în mii. Perioadele care sunt și în `perioade` (semestrele, anii), din aceleași rapoarte ca acolo: semestrul I 2025 și anul 2024 din raportul anului lor, în mii, nu din coloana de comparație în milioane a raportului următor (aceleași cifre, rotunjite); la fel 3 luni 2025, din raportul pe trimestrul I 2025, nu din raportul pe trimestrul I 2026 (485, 34 înainte de impozitare, 26 profit). Paginile sunt ale fișierelor PDF.",
+  "baza": "grupul",
+  "pe_pagina": "Trei perioade (3 și 6 luni 2025, anul 2024) vin din raportul anului lor, în mii de euro, nu din coloana de comparație a raportului următor, rotunjită la milionul de euro (aceleași cifre, rotunjite), ca în `perioade`. Trimestrele I, II și III 2026 și trimestrul IV 2025 se socotesc din cifre rotunjite de firmă la milionul de euro (rapoartele din 2026): veniturile și profitul pot fi deplasate cu până la un milion de euro (circa 5,2 mil. lei), rezultatul din exploatare, socotit din trei rânduri rotunjite, cu până la 3 (circa 16 mil. lei), EBITDA cu până la 4 (circa 21 mil. lei).",
+  "cumulate": {
+   "2024-06-30": {
+    "luni": 6,
+    "venit": 2687090922,
+    "exploatare": 162778040,
+    "amortizare": 62275369,
+    "profit": 89821050,
+    "sursa": "raportul pe semestrul I 2025, situațiile interimare consolidate IFRS-UE (bvb.ro, 29.08.2025), p. 42, coloana șase luni 2024, mii euro",
+    "pdf": "https://bvb.ro/infocont/infocont25/PE_20250829190241_RO-PE-S1-2025-29082025.pdf"
+   },
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 4277734726,
+    "exploatare": 230585617,
+    "amortizare": 99962559,
+    "profit": 123916238,
+    "sursa": "raportul pe trimestrul III 2025, situațiile interimare consolidate IFRS-UE (bvb.ro, 25.11.2025), p. 34, coloana nouă luni 2024, mii euro",
+    "pdf": "https://bvb.ro/infocont/infocont25/PE_20251125190330_RO-PE-T3-2025-251125.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 6366261609,
+    "exploatare": 246720790,
+    "amortizare": 140476158,
+    "profit": 117739041,
+    "sursa": "raportul anual 2024, situațiile consolidate IFRS-UE (bvb.ro, 30.04.2025, versiunea în română), p. 41, coloana 2024, mii euro",
+    "pdf": "https://bvb.ro/infocont/infocont25/PE_20250430184846_RO---PREMIER-ENERGY-PLC-Annual-Report-2024_rv1.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 2542036926,
+    "exploatare": 204125403,
+    "amortizare": 38510467,
+    "profit": 137146345,
+    "sursa": "raportul pe trimestrul I 2025, situațiile interimare consolidate IFRS-UE (bvb.ro, 21.05.2025), p. 35, coloana 31 martie 2025, mii euro",
+    "pdf": "https://bvb.ro/infocont/infocont25/PE_20250521184735_RO-PE-Raport-T1-2025-21052025.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 4381404652,
+    "exploatare": 443525848,
+    "amortizare": 78573099,
+    "profit": 307921180,
+    "sursa": "raportul pe semestrul I 2025, situațiile interimare consolidate IFRS-UE (bvb.ro, 29.08.2025), p. 42, coloana șase luni 2025, mii euro",
+    "pdf": "https://bvb.ro/infocont/infocont25/PE_20250829190241_RO-PE-S1-2025-29082025.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 6469302279,
+    "exploatare": 665060666,
+    "amortizare": 120062045,
+    "profit": 480866948,
+    "sursa": "raportul pe trimestrul III 2025, situațiile interimare consolidate IFRS-UE (bvb.ro, 25.11.2025), p. 34, coloana nouă luni 2025, mii euro",
+    "pdf": "https://bvb.ro/infocont/infocont25/PE_20251125190330_RO-PE-T3-2025-251125.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 9003604600,
+    "exploatare": 728888200,
+    "amortizare": 167801600,
+    "profit": 513892400,
+    "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 30.04.2026, versiunea în română), p. 37, coloana 2025, mil. euro",
+    "pdf": "https://bvb.ro/infocont/infocont26/PE_20260430174027_PE-Annual-Report-2025-Ro-30-04-17-30-compressed.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 2721532200,
+    "exploatare": 115363600,
+    "amortizare": 52438000,
+    "profit": 68169400,
+    "sursa": "raportul pe trimestrul I 2026, situațiile interimare consolidate IFRS-UE (bvb.ro, 27.05.2026), p. 32, coloana 31 martie 2026, mil. euro",
+    "pdf": "https://bvb.ro/infocont/infocont26/PE_20260527192043_RO-PE-T1-2026-Raport-27052026.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 4567349800,
+    "exploatare": 209752000,
+    "amortizare": 99632200,
+    "profit": 104876000,
+    "sursa": "raportul pe semestrul I 2026, situațiile interimare consolidate IFRS-UE (bvb.ro, 31.08.2026), p. 38, coloana șase luni 2026, mil. euro",
+    "pdf": "https://bvb.ro/infocont/infocont26/PE_20260831192329_RO-PE-S1-2026-Raport-31Aug2026.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 6145733600,
+    "exploatare": 199264400,
+    "amortizare": 146826400,
+    "profit": 57681800,
+    "sursa": "raportul pe trimestrul III 2026, situațiile interimare consolidate IFRS-UE (bvb.ro, 24.11.2026), p. 36, coloana nouă luni 2026, mil. euro (exploatarea: 20 înainte de impozitare − 3 venituri financiare + 21 cheltuieli financiare)",
+    "pdf": "https://bvb.ro/infocont/infocont26/PE_20261124185753_RO-PE-Raport-T3-2026-241126.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 125001250,
+  "sursa": "raportul pe semestrul I 2026, nota 19, p. 67 (125.001.250 de acțiuni emise la 30.06.2026 și 31.12.2025); bvb.ro, „Număr total acțiuni”, același număr"
+ },
+ "istoric": {
+  "despre": "profitul atribuibil acționarilor și capitalurile atribuibile, pe ani, mil. lei, grupul (fundamentale-grupuri.json, scris de fundamentale_grupuri.py pe 8.11.2026, verificat cu pachetele ESEF): 2024, raportul anual 2024, p. 40 și 41 (mii euro × 4,9741, BNR 31.12.2024); 2025, raportul anual 2025, p. 36 și 37 (mil. euro × 5,0985, BNR 31.12.2025). Numai 2024–2025: PE e la bursă din 28.05.2024, deci prețul de sfârșit de an există numai de atunci, iar mediana e pe 2 ani, nu pe 10 (2023, 327,7 mil. profit și 1.819,4 capitaluri, din coloana „anul trecut” a raportului 2024, nu intră: n-are preț). Compania singură nu se folosește: holdingul are profitul din dividendele filialelor",
+  "ani": {
+   "2024": {
+    "profit": 111.7,
+    "capitaluri": 2377.1
+   },
+   "2025": {
+    "profit": 499.7,
+    "capitaluri": 2809.3
+   }
+  }
+ },
+ "randuri": {
+  "2": {
+   "sursa": "„Venituri”, aceleași situații ca la rândul 1 (fără „Alte venituri din exploatare”); inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": 0,
+   "inainte_de_impozit": 624.0,
+   "ce": "profitul înainte de impozit minus banii generați din exploatare (înainte de dobânzi și impozit), 2025: 119 − 132 = −13 mil. euro, deci zero (× 5,2438: 624,0 − 692,2)",
+   "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 30.04.2026, versiunea în română), p. 40",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "Ernst & Young Cyprus, opinie fără rezerve pe 2025 și pe 2024 (situațiile consolidate); 2023, auditat pentru prospectul listării, necitit; nicio retratare găsită în rapoartele anuale 2024 și 2025 și în raportul pe semestrul I 2026 (căutat „retrat” pe tot textul)",
+   "bine": true,
+   "sursa": "raportul anual 2025, raportul auditorului, p. 27; raportul anual 2024, p. 31",
+   "zi": "2025"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe semestrul I 2026 (profitul în euro × 5,2438)"
+  },
+  "14": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul firmei (2024–2025, de la listare)"
+  },
+  "15": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul firmei (2024–2025, de la listare)"
+  },
+  "16": {
+   "datorii_nete": 1583.6,
+   "minoritari": 52.4,
+   "ebitda_12": 457.6,
+   "sursa": "datoriile nete la 30.09.2026 = creditele și împrumuturile (251 pe termen lung + 114 curente) + descoperirile de cont (25) + leasingul (10 + 1) − numerarul (99) = 302 mil. euro; interesele minoritare, 10; EBITDA pe 12 luni = profitul din exploatare 50,2 (139 − 126,8 + 38) + amortizarea 37,1 (32 − 22,9 + 28) = 87,3 mil. euro (firma dă EBITDA normalizată, 107 pe 9 luni, fără elementele ei de normalizare; p. 19); totul × 5,2438; raportul pe trimestrul III 2026, situațiile interimare consolidate IFRS-UE (bvb.ro, 24.11.2026), p. 34–36, raportul pe trimestrul III 2025 (bvb.ro, 25.11.2025), p. 34, și raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 30.04.2026, versiunea în română), p. 37. Înainte de Evryo: cumpărarea Distribuție Energie Oltenia (circa 700 mil. euro, finanțată integral din credit; facilitatea de 850 mil. euro semnată; p. 11), încă neîncheiată la 30.09.2026, urcă datoria netă de câteva ori"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 5.3,
+   "ce": "pe 12 luni la 30.06.2026: 94,4 profitul din exploatare / 17,8 dobânzi plătite (15 − 8,2 + 11), mil. euro",
+   "sursa": "raportul pe semestrul I 2026, situațiile interimare consolidate IFRS-UE (bvb.ro, 31.08.2026), p. 41; raportul pe semestrul I 2025 (bvb.ro, 29.08.2025), p. 45; raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 30.04.2026, versiunea în română), p. 40",
+   "zi": "30.06.2026"
+  },
+  "20": {
+   "valoare": 1.07,
+   "ce": "grupul, 30.06.2026: 613 / 572 mil. euro (capitalurile cu interesele minoritare); din datorii, credite, descoperiri de cont și leasing 337",
+   "sursa": "raportul pe semestrul I 2026, situațiile interimare consolidate IFRS-UE (bvb.ro, 31.08.2026), p. 37",
+   "zi": "30.06.2026"
+  },
+  "21": {
+   "valoare": 1.76,
+   "ce": "30.06.2026: 438 / 249 mil. euro (firma dă același 1,76; p. 27)",
+   "sursa": "raportul pe semestrul I 2026, situațiile interimare consolidate IFRS-UE (bvb.ro, 31.08.2026), p. 36–37",
+   "zi": "30.06.2026"
+  },
+  "22": {
+   "valoare": 3.71,
+   "ce": "30.06.2026: 6,56 × 0,159 + 3,26 × 0,352 + 6,72 × 0,080 + 1,05 × 0,933 (capitalul de lucru 189, rezultatul reportat 397 + profitul perioadei 20 și profitul din exploatare pe 12 luni 94,4, la activele totale 1.185; capitalurile la datoriile totale), mil. euro",
+   "sursa": "raportul pe semestrul I 2026, situațiile interimare consolidate IFRS-UE (bvb.ro, 31.08.2026), p. 36–37; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.06.2026"
+  },
+  "23": {
+   "cifra": "fără rating public (în raportul anual 2025 și în raportul pe semestrul I 2026, „rating” apare numai la riscul de credit al băncilor și clienților)",
+   "bine": null,
+   "sursa": "raportul anual 2025 și raportul pe semestrul I 2026, căutat pe tot textul",
+   "zi": "22.11.2026"
+  },
+  "24": {
+   "valoare": 82.0,
+   "cifra": "82,0% în euro și dolari la 31.12.2025 (creditele: 245 în euro, 32 în dolari, 9 în lei moldovenești; descoperirile de cont, 52 în lei; din 338 mil. euro), fără instrumente de acoperire („doar operațiunile de acoperire naturală”); numerarul în euro (53) o acoperă în parte: expunerea netă în euro și dolari, 233, adică 68,9%, tot peste 40%. Banii vin mai ales în lei și lei moldovenești (un leu cu 5% mai slab: −91 mil. euro la capitaluri), dar câștigul distribuției din Moldova e fixat în dolari (9,73% pe baza de active, p. 15 din raportul pe semestrul I 2026)",
+   "sursa": "raportul anual 2025, nota 4, poziția valutară, p. 80, și senzitivitatea, p. 81; politica, p. 78",
+   "zi": "31.12.2025"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "al": "al grupului",
+   "numerar_liber": {
+    "2023": 316.2,
+    "2024": -361.6,
+    "2025": 52.4
+   },
+   "filiale": {
+    "2023": 49.5,
+    "2024": 774.3,
+    "2025": 15.7
+   },
+   "dividende_platite": 249.5,
+   "sursa": "grupul: numerarul net din exploatare − achizițiile de imobilizări corporale și necorporale (2025: 102 − 85 − 7 și 2024: −6,7 − 60,1 − 2,2, raportul anual 2025, p. 40, și raportul anual 2024, p. 44; 2023: 118,2 − 56,4 − 1,5, raportul anual 2024, p. 44); filialele și asociații: 2023, 9,2 + 0,2 + 0,0 și 2024, 143,9 + 2,1 + 1,7 (filiale cumpărate, asociați și interesele minoritare răscumpărate), 2025, 3 (interesele minoritare; p. 41 și p. 45); dividendele plătite: 28,7 (2023, din care 18,0 acționarului unic, înaintea listării) + 1,8 (2024, numai minoritarilor filialelor) + 17 (2025: 15 acționarilor, 2 minoritarilor), p. 41 și p. 45; mil. euro × 5,2438. Pe semestrul I 2026, ca informație: numerarul net din exploatare 98, achiziții de imobilizări 37, o filială cumpărată (parcul eolian din Ungaria) 40, minoritarii 11 + 44 (răscumpărări și distribuiri de capital), dividende zero (raportul pe semestrul I 2026, p. 41)",
+   "zi": "2025"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile atribuibile la 30.06.2026 (560 mil. euro × 5,2438)"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1, veniturile ca la rândul 2; profitul din exploatare, socotit (perioadele, „despre”)"
+  },
+  "30": {
+   "cifra": "EMMA ALPHA HOLDING (Cipru, 70,98% la 30.06.2026; beneficiarul final, după raport, dl. Šmejc), apoi NN Group (10,69%): dividendul pe 2024, 15 mil. euro (0,597276 lei pe acțiune, plătit în 2025); pe 2025, nimic plătit până la 30.06.2026, iar AGA din 10.06.2026 a aprobat cumpărarea Evryo, pe credit",
+   "al": "al grupului",
+   "numerar_liber": {
+    "2024": -361.6,
+    "2025": 52.4
+   },
+   "filiale": {
+    "2024": 774.3,
+    "2025": 15.7
+   },
+   "sursa": "numerarul liber și filialele, ca la rândul 26; acționarii, raportul pe semestrul I 2026, p. 42 și p. 73; dividendul, „Info dividend” bvb.ro și nota 19, p. 68; AGA, p. 11",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 4.57,
+   "cifra": "4,57% (persoanele fizice, 5.718.392 de acțiuni; 30.06.2026)",
+   "sursa": "bvb.ro, pagina PE, „Structura acționariat” (sursa: emitentul, din 30.06.2026), citită pe 22.11.2026",
+   "zi": "30.06.2026"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "4": "banii din exploatare / profitul, 3 din 5 ani citiți (2023: 118,2 / 65,9 = 1,79; 2024: −6,7 / 22,5 = −0,30; 2025: 102 / 98 = 1,04; mil. euro, numerarul net din exploatare la profitul atribuibil; rapoartele anuale 2024, p. 41 și 44, și 2025, p. 37 și 40): 2 din 3 peste 1, deci 2021 și 2022 hotărăsc între 0 și +1; sunt în prospectul listării, necitit",
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "8": "fără buget aprobat de acționari (societate din Cipru: hotărârile AGA din 10.06.2026, enumerate în raportul pe semestrul I 2026, p. 11, nu cuprind un buget); conducerea dă numai perspective pe 2026: venituri normalizate de circa 1,5 mld. euro și EBITDA normalizată de 150–160 mil., fără Evryo (p. 28)",
+  "9": "fără bugete aprobate de acționari (rândul 8)",
+  "10": "fără rating, deci fără prognoza unei agenții; analiștii, necitiți",
+  "11": "reglementate sunt distribuția gazelor în România (ANRE, metodologia pe 2025–2029; baza de active, circa 93 mil. euro), distribuția și furnizarea energiei electrice în Republica Moldova (ANRE Moldova; câștigul distribuției fixat la 9,73% în dolari pe 5 ani din 22.06.2025, mai mic decât înainte; baza, circa 216 mil. dolari) și, din toamna 2026, Distribuție Energie Oltenia: venitul aprobat pe perioada următoare nu e o cifră în raport; tarifele de furnizare din Moldova au scăzut cu 13% (29.07.2025) și 0,8% (31.03.2026), dar ca să întoarcă câștigul peste cel permis din 2025, nu ca venit nou (raportul pe semestrul I 2026, p. 7, 15, 23–24 și 43–44)",
+  "12": "cel mai mare proiect din ultimii 10 ani e cumpărarea Distribuție Energie Oltenia (Evryo; circa 700 mil. euro cu datoria preluată, semnată pe 16.04.2026, încheierea estimată pentru toamna 2026; raportul pe semestrul I 2026, p. 10–11): încă neîncheiată, deci nici la timp, nici întârziată; proiectele construite (137 MW solare cu baterii, în teste, așteaptă licența ANRE; bateriile de 400 MWh, la început de construcție; p. 7 și 24) n-au termenul și costul inițial în raport",
+  "27": "din date, numai un an de dividend (2024, 0,597276 lei pe acțiune, „Info dividend” bvb.ro); regula cere ultimul an și cei 3 dinainte. PE e la bursă din 28.05.2024; pe 2025 n-a plătit dividend până la 30.06.2026"
+ }
+}

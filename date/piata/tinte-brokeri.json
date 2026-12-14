@@ -1,0 +1,347 @@
+{
+ "tinte": [
+  {
+   "simbol": "AROBS",
+   "broker": "brokerul",
+   "data": "2026-10-14",
+   "recomandare": "STRONG BUY",
+   "tinta": "0.98",
+   "sursa": "e-mail brokerului, 10.11.2026",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Concorde Securities, Hungary",
+   "data": "2019-11-14",
+   "recomandare": "Accumulate",
+   "tinta": "36.9",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Swiss Capital, Romania",
+   "data": "2020-11-25",
+   "recomandare": "Neutral",
+   "tinta": "31.42",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Wood & Company, UK",
+   "data": "2020-12-17",
+   "recomandare": "Hold",
+   "tinta": "30.6",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Erste Group Bank",
+   "data": "2021-02-18",
+   "recomandare": "Buy",
+   "tinta": "40.2",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Erste Group Bank",
+   "data": "2021-10-22",
+   "recomandare": "Buy",
+   "tinta": "48.0",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Concorde Securities, Hungary",
+   "data": "2021-11-12",
+   "recomandare": "Buy",
+   "tinta": "47.5",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Swiss Capital, Romania",
+   "data": "2021-12-03",
+   "recomandare": "Strong Buy",
+   "tinta": "46.51",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "BT Capital Partners, Romania",
+   "data": "2022-08-16",
+   "recomandare": "Outperform",
+   "tinta": "50.4",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Swiss Capital, Romania",
+   "data": "2022-08-16",
+   "recomandare": "Buy",
+   "tinta": "54.93",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Erste Group Bank",
+   "data": "2022-09-16",
+   "recomandare": "Hold",
+   "tinta": "46.9",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Raiffeisen Bank International AG",
+   "data": "2022-10-18",
+   "recomandare": "Buy",
+   "tinta": "61.0",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Swiss Capital, Romania",
+   "data": "2023-03-15",
+   "recomandare": "Strong buy",
+   "tinta": "66.28",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Alpha Bank",
+   "data": "2023-04-21",
+   "recomandare": "Buy",
+   "tinta": "50.0",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Raiffeisen Bank International AG",
+   "data": "2023-05-26",
+   "recomandare": "Buy",
+   "tinta": "56.0",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Wood & Company, UK",
+   "data": "2023-08-09",
+   "recomandare": "Buy",
+   "tinta": "47.6",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "BT Capital Partners Romania",
+   "data": "2023-08-16",
+   "recomandare": "Outperform",
+   "tinta": "50.4",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Swiss Capital, Romania",
+   "data": "2023-08-30",
+   "recomandare": "Strong buy",
+   "tinta": "59.49",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Erste Group Bank",
+   "data": "2023-09-26",
+   "recomandare": "Accumulate",
+   "tinta": "49.9",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "SSIF BRK Financial Group SA",
+   "data": "2024-03-08",
+   "recomandare": "Buy",
+   "tinta": "61.1",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Swiss Capital",
+   "data": "2024-05-31",
+   "recomandare": "Neutral",
+   "tinta": "5.83",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Raiffeisen Bank International AG",
+   "data": "2024-06-03",
+   "recomandare": "Sell",
+   "tinta": "5.00",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Alpha Bank",
+   "data": "2024-06-13",
+   "recomandare": "Hold",
+   "tinta": "5.50",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Wood & Company, UK",
+   "data": "2024-11-22",
+   "recomandare": "Hold",
+   "tinta": "5.5",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "BT Capital Partners Romania",
+   "data": "2025-03-24",
+   "recomandare": "Neutral",
+   "tinta": "5.64",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Erste Group Bank",
+   "data": "2025-03-26",
+   "recomandare": "Hold",
+   "tinta": "6.27",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Swiss Capital, Romania",
+   "data": "2025-09-18",
+   "recomandare": "Neutral",
+   "tinta": "7.15",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "Wood & Company, UK",
+   "data": "2025-09-19",
+   "recomandare": "Hold",
+   "tinta": "8.2",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "UniCredit Bank, Romania",
+   "data": "2025-09-22",
+   "recomandare": "Hold",
+   "tinta": "7.14",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNG",
+   "broker": "BT Capital Partners Romania",
+   "data": "2025-11-17",
+   "recomandare": "Neutral",
+   "tinta": "10.57",
+   "sursa": "https://www.romgaz.ro/analisti-financiari",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNP",
+   "broker": "Concorde Securities",
+   "data": "2025-08-07",
+   "recomandare": "Reduce",
+   "tinta": "0.790",
+   "sursa": "https://www.omvpetrom.com/en/investors/shares-and-dividends/analysts",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNP",
+   "broker": "Erste Bank",
+   "data": "2026-04-29",
+   "recomandare": "Sell",
+   "tinta": "0.8825",
+   "sursa": "https://www.omvpetrom.com/en/investors/shares-and-dividends/analysts",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNP",
+   "broker": "Wood & Company",
+   "data": "2026-05-22",
+   "recomandare": "Hold",
+   "tinta": "1.000",
+   "sursa": "https://www.omvpetrom.com/en/investors/shares-and-dividends/analysts",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNP",
+   "broker": "Swiss Capital",
+   "data": "2026-08-10",
+   "recomandare": "Neutral",
+   "tinta": "1.093",
+   "sursa": "https://www.omvpetrom.com/en/investors/shares-and-dividends/analysts",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNP",
+   "broker": "PKO Securities",
+   "data": "2026-09-09",
+   "recomandare": "Sell",
+   "tinta": "1.120",
+   "sursa": "https://www.omvpetrom.com/en/investors/shares-and-dividends/analysts",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNP",
+   "broker": "BT Capital Partners",
+   "data": "2026-10-14",
+   "recomandare": "Outperform",
+   "tinta": "1.4640",
+   "sursa": "https://www.omvpetrom.com/en/investors/shares-and-dividends/analysts",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNP",
+   "broker": "Bank Pekao",
+   "data": "2026-10-23",
+   "recomandare": "Sell",
+   "tinta": "1.190",
+   "sursa": "https://www.omvpetrom.com/en/investors/shares-and-dividends/analysts",
+   "citit": "2026-11-24"
+  },
+  {
+   "simbol": "SNP",
+   "broker": "ODDO BHF",
+   "data": "2026-11-09",
+   "recomandare": "Neutral",
+   "tinta": "1.230",
+   "sursa": "https://www.omvpetrom.com/en/investors/shares-and-dividends/analysts",
+   "citit": "2026-11-24"
+  }
+ ],
+ "citit": "2026-11-24"
+}

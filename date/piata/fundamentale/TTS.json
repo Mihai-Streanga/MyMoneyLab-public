@@ -1,0 +1,357 @@
+{
+ "simbol": "TTS",
+ "despre": "Cifrele scorului fundamental pe TTS (Transport Trade Services S.A., București: grupul de logistică de pe coridorul Dunăre – Marea Neagră — expediție, transport fluvial cu flota NAVROM, operare portuară în Constanța și pe Dunăre, plus șantierul naval și comerțul Agrimol), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. A cincea fișă din BET-XT după BET-FI (ordinea autorului), scrisă pe 3.12.2026 în două sesiuni: cifrele, cu paginile, în un document de lucru privat; fișierul, testele și documentul, aici. Paginile sunt ale fișierelor PDF (versiunile în română), în date/cache/documente-tts/. Baza: grupul (situațiile consolidate IFRS-UE, partea acționarilor companiei-mamă), ca rândul din rezultate-la-zi.csv; bugetul (8, 9), compania singură, cum la AQ (hotărârea autorului, 3.12.2026); dividendul (26, 30), compania singură. Raportează în lei. La bursă din 14.06.2021 (oferta secundară). Ultimul raport: trimestrul III 2026 (27.11.2026). Pe 12 luni la 30.09.2026, grupul trece din pierdere (−13,1 mil.) în profit (64,2 mil.).",
+ "nume_in_stiri": [
+  "transport trade services",
+  "tts"
+ ],
+ "vecini": [
+  "SOCP",
+  "OIL"
+ ],
+ "baza": {
+  "14": "grupul (situațiile consolidate)",
+  "15": "grupul (situațiile consolidate)"
+ },
+ "perioade": {
+  "despre": "grupul, situațiile consolidate IFRS-UE, lei; profitul = profitul atribuibil acționarilor companiei-mamă (fără interesele care nu controlează, 137,6 mil. din 1.076,1 mil. capitaluri la 30.09.2026: Canopus Star e asociere cu Cargill); veniturile = rândul „Venituri” din contul de profit (contractele cu clienții; fără „Alte venituri din exploatare”, 5,9 mil. pe 9 luni 2026, și fără veniturile financiare); profitul din exploatare = rândul firmei „Total rezultat din exploatare”, înaintea rezultatului din asociați și a celui financiar. Comparativele, din raportul cel mai nou care arată perioada (trimestrele 2025 din rapoartele 2026, aceleași ca în originale)",
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 25988577,
+   "venit": 581915138,
+   "exploatare": 40370755
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 19082486,
+   "venit": 733795272,
+   "exploatare": 36079335
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": -6235869,
+   "venit": 486359108,
+   "exploatare": 7691150
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": -12246972,
+   "venit": 651293069,
+   "exploatare": 7019489
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 70226592,
+   "venit": 559080988,
+   "exploatare": 91175953
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 938523543,
+  "active": 1390907184,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 27.11.2026), p. 43, „Total active”, coloana 30 septembrie 2026; capitalurile atribuibile acționarilor companiei-mamă, 938.523.543 (p. 44; cu interesele care nu controlează, 1.076.096.864)"
+ },
+ "sursa_perioade": "grupul: raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 27.11.2026), p. 42 (9 luni 2026 și 2025) și p. 43–44 (capitalurile); raportul pe 9 luni 2025 (bvb.ro, 28.11.2025), p. 33 (9 luni 2024); raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 31.03.2026), p. 132 (2025 și 2024)",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre: perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, grupul (situațiile consolidate IFRS-UE), cu aceleași definiții ca în `perioade`; amortizarea = „Amortizare și depreciere” din contul de profit, cu drepturile de folosință (IFRS 16); EBITDA = profitul din exploatare + amortizarea (EBITDA-ul firmei iese la fel: 93,4 mil. pe 2025, T3 2026, p. 25; 155,5 pe 9 luni 2026, T3 2026, p. 1). Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Fiecare perioadă, din raportul cel mai nou care o arată. Pe semestrul I 2026, partea minoritarilor iese negativă (−4,1 mil.), iar a acționarilor (4,4) mai mare decât profitul total (0,2): așa scrie firma.",
+  "baza": "grupul",
+  "cumulate": {
+   "2024-03-31": {
+    "luni": 3,
+    "venit": 239380441,
+    "exploatare": 38524943,
+    "amortizare": 25771586,
+    "profit": 30324083,
+    "sursa": "raportul pe trimestrul I 2025, situațiile consolidate interimare IFRS-UE (bvb.ro, 30.05.2025), p. 23, coloana trei luni 2024, lei",
+    "pdf": "https://bvb.ro/infocont/infocont25/TTS_20250530154816_Raport-T1-2025-RO-BVB.pdf"
+   },
+   "2024-06-30": {
+    "luni": 6,
+    "venit": 426866250,
+    "exploatare": 46327795,
+    "amortizare": 52462882,
+    "profit": 34054436,
+    "sursa": "raportul pe semestrul I 2025, situațiile consolidate interimare IFRS-UE (bvb.ro, 29.08.2025), p. 33, coloana șase luni 2024, lei",
+    "pdf": "https://bvb.ro/infocont/infocont25/TTS_20250829165617_Raport-S1-2025---SitFin---RO.pdf"
+   },
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 581915138,
+    "exploatare": 40370755,
+    "amortizare": 77457323,
+    "profit": 25988577,
+    "sursa": "raportul pe 9 luni 2025, situațiile consolidate interimare IFRS-UE (bvb.ro, 28.11.2025), p. 33, coloana nouă luni 2024, lei",
+    "pdf": "https://bvb.ro/infocont/infocont25/TTS_20251128163619_Raport-9L---2025-RO---final.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 733795272,
+    "exploatare": 36079335,
+    "amortizare": 103557473,
+    "profit": 19082486,
+    "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 31.03.2026), p. 132, coloana 2024, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/TTS_20260331202320_Raport-anual-2025---RO---BVB.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 160500755,
+    "exploatare": -10540630,
+    "amortizare": 24736234,
+    "profit": -13511119,
+    "sursa": "raportul pe trimestrul I 2026, situațiile consolidate interimare IFRS-UE (bvb.ro, 29.05.2026), p. 33, coloana trei luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/TTS_20260529154119_Raport-T1-2026-RO---BVB.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 319836650,
+    "exploatare": -11412824,
+    "amortizare": 48904478,
+    "profit": -17225125,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate interimare IFRS-UE (bvb.ro, 31.08.2026), p. 42, coloana șase luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/TTS_20260831163841_Raport-S1---2026-RO---BVB.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 486359108,
+    "exploatare": 7691150,
+    "amortizare": 67739723,
+    "profit": -6235869,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 27.11.2026), p. 42, coloana nouă luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/TTS_20261127165622_Raport-T3---2026---RO---BVB.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 651293069,
+    "exploatare": 7019489,
+    "amortizare": 86339638,
+    "profit": -12246972,
+    "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 31.03.2026), p. 132, coloana 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/TTS_20260331202320_Raport-anual-2025---RO---BVB.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 158020266,
+    "exploatare": 1746878,
+    "amortizare": 21590586,
+    "profit": -1220595,
+    "sursa": "raportul pe trimestrul I 2026, situațiile consolidate interimare IFRS-UE (bvb.ro, 29.05.2026), p. 33, coloana trei luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/TTS_20260529154119_Raport-T1-2026-RO---BVB.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 321436964,
+    "exploatare": 10751546,
+    "amortizare": 42768413,
+    "profit": 4363353,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate interimare IFRS-UE (bvb.ro, 31.08.2026), p. 42, coloana șase luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/TTS_20260831163841_Raport-S1---2026-RO---BVB.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 559080988,
+    "exploatare": 91175953,
+    "amortizare": 64360732,
+    "profit": 70226592,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 27.11.2026), p. 42, coloana nouă luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/TTS_20261127165622_Raport-T3---2026---RO---BVB.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 180000000,
+  "sursa": "buletinul lunar BVB (numar-actiuni.json, din august 2024); raportul pe trimestrul III 2026, p. 63: 180.000.000 de acțiuni de 1 leu. Istoria: 30.000.000 la listare; pe 12.05.2022, 1 gratuită la 1, din profitul reportat (60.000.000); pe 28.08.2024, 2 gratuite la 1, din rezerve și rezultatul reportat (180.000.000); fără bani noi (bvb.ro, „Emitent”, „Modificari capital social”). Acțiuni proprii: niciuna la 30.09.2026 (răscumpărarea din 2024 s-a încheiat în 2025; raportul anual 2025, p. 133). Prețul ajustat × acțiunile de azi dă aceeași capitalizare ca BVB la fiecare sfârșit de an 2021–2025"
+ },
+ "istoric": {
+  "despre": "profitul atribuibil acționarilor companiei-mamă și capitalurile atribuibile, pe ani, mil. lei, grupul (situațiile consolidate IFRS-UE): 2021 și 2022, raportul anual 2022 (bvb.ro, 28.04.2023), p. 42 și 43; 2023, raportul anual 2024 (bvb.ro, 30.04.2025), p. 140 și 141; 2024–2025, raportul anual 2025 (bvb.ro, 31.03.2026), p. 132 și 133. Niciun an retratat în profit sau capitaluri (capitalurile pe 2021 diferă cu 169 lei între preliminar și raportul anual 2022). 2021–2025: TTS e la bursă din 14.06.2021, deci 2020 (44,25 mil. profitul, 499,68 capitalurile; rezultatele preliminare 2021, p. 19 și 20) n-are preț de sfârșit de an. 2025 e an cu pierdere: P/E-ul lui nu intră în mediana rândului 14",
+  "ani": {
+   "2021": {
+    "profit": 60.253264,
+    "capitaluri": 556.183494
+   },
+   "2022": {
+    "profit": 164.06161,
+    "capitaluri": 701.782822
+   },
+   "2023": {
+    "profit": 283.542059,
+    "capitaluri": 954.537214
+   },
+   "2024": {
+    "profit": 19.082486,
+    "capitaluri": 921.516684
+   },
+   "2025": {
+    "profit": -12.246972,
+    "capitaluri": 881.610317
+   }
+  }
+ },
+ "randuri": {
+  "2": {
+   "sursa": "rândul „Venituri”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": -68.98,
+   "inainte_de_impozit": 77.61,
+   "ce": "pe 12 luni la 30.09.2026: profitul înainte de impozit 77,61 (81,94 pe 9 luni 2026 − 2,23 pierderea pe 2025 − 2,10 pe 9 luni 2025) minus banii din exploatare înainte de impozit 146,59 (146,59 pe 9 luni 2026 + 79,32 pe 2025 − 79,33 pe 9 luni 2025; numerarul net din exploatare + impozitul plătit; dobânzile plătite stau la exploatare) = −68,98: banii depășesc profitul. Nu pe anul 2025: cu pierdere înainte de impozit (−2,23) formula împarte două cifre negative și dă +3.655%, deci −2, deși banii (79,32) au depășit cu mult profitul (hotărârea autorului, 3.12.2026: pe 12 luni)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 27.11.2026), p. 47; raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 31.03.2026), p. 135",
+   "zi": "30.09.2026"
+  },
+  "4": {
+   "valori": [
+    2.03,
+    1.37,
+    1.45,
+    5.07,
+    -6.16
+   ],
+   "ani": "2021–2025: 122,08 / 60,25; 224,76 / 164,06; 411,87 / 283,54; 96,83 / 19,08; 75,48 / −12,25 (pe 2025, numerar pozitiv pe o pierdere: raportul e negativ, dar banii depășesc profitul)",
+   "sursa": "numerarul net din exploatare la profitul atribuibil, grupul: 2021–2022, raportul anual 2022 (bvb.ro, 28.04.2023), p. 47; 2023, raportul anual 2024 (bvb.ro, 30.04.2025), p. 142; 2024–2025, raportul anual 2025 (bvb.ro, 31.03.2026), p. 135 (pe 2024, 96,83 după o reclasificare; raportul anual 2024 dădea 99,11); 4 din 5 peste 1",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "Ernst & Young Assurance Services, opinie fără rezerve pe 2025, 2024 și 2023 („imagine fidelă și justă”), pe consolidat; pe individual, citită pe 2025; primul aspect-cheie de audit pe 2025, veniturile din transport (655,1 mil. din contracte); nicio retratare a profitului sau a capitalurilor în 2023–2025 (în 2023, numai o reclasificare de prezentare pe 2022, fără efect pe capitaluri)",
+   "bine": true,
+   "sursa": "raportul anual 2025, raportul auditorului, p. 252–253 (consolidat) și 354 (individual); raportul anual 2024, p. 42; raportul anual 2023, p. 38; situațiile individuale 2023 (tts-group.ro, scanate), p. 23–24",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": 33136266,
+   "buget_anterior": 59752450,
+   "sursa": "compania singură, bugetele aprobate de AGOA (profitul net IFRS, lei): 33.136.266 pe 2026 (BVC 2026, tts-group.ro, materialele AGOA din 30.04.2026, p. 9; TTS-BVC-2026.pdf; aprobat pe 30.04.2026, punctul 7 al hotărârii, p. 4) și 59.752.450 pe 2025 (BVC 2025, tts-group.ro, p. 8). Baza, compania, ca la AQ (hotărârea autorului, 3.12.2026). Grupul, ca informație: 45.289.923 pe 2026, profitul total, cu minoritarii (BVC 2026, p. 10; și în bugete-2026.csv, din agregatorul brokerului), față de 47.523.874 pe 2025 (BVC 2025, p. 9): −4,7%, deci 0. Pe 9 luni 2026, compania a făcut deja 40,1 mil. (121% din buget; T3 2026, p. 68), grupul 72,5 (160%)",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "9": {
+   "realizat_pe_bugetat": [
+    2.4696,
+    1.7312,
+    0.5733,
+    0.4829
+   ],
+   "realizat_anterior": 28855162,
+   "ani": "2022–2025",
+   "sursa": "compania singură, profitul net realizat (situațiile individuale IFRS, coloana „Realizat” din bugetul anului următor) / bugetat (BVC aprobat de AGOA, tts-group.ro, materialele AGA): 2022, 81.189.859 / 32.875.702 (BVC 2023 și BVC 2022, individual, p. 1); 2023, 151.354.834 / 87.429.781 (BVC 2024 și BVC 2023); 2024, 61.981.397 / 108.113.607 (BVC 2025 și BVC 2024); 2025, 28.855.162 / 59.752.450 (BVC 2026, p. 9, și BVC 2025, p. 8). Patru ani, nu cinci: bugetul pe 2021 nu s-a găsit (BVC 2022 dă numai realizatul pe 2021). Regula privește istoria realizării, nu anul în curs: pe 9 luni 2026, compania a făcut deja 40,1 mil. (121% din bugetul pe 2026; T3 2026, p. 68)",
+   "zi": "2022–2025"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "TTS vinde transport, expediție și operare portuară la prețul pieței: nicio autoritate nu-i aprobă venitul"
+  },
+  "12": {
+   "cifra": "extinderea terminalului de cereale Canopus din portul Constanța (filiala Canopus Star, asociere cu Cargill; de la 110.000 la 180.000 de tone): planificată la 23 mil. euro fără TVA, „preconizat a se finaliza în prima jumătate a anului 2026” (raportul anual 2024), „înainte de începerea anului agricol 2026” (raportul anual 2025); făcută la 23,0 mil. euro, lucrările începute pe 20.01.2025 și terminate pe 15.07.2026 (comunicatul din 22.07.2026): la cost, cu două săptămâni peste „prima jumătate”, înaintea recoltei. Hotărârea autorului (3.12.2026): în buget și la timp, +1. Achiziția Decirom (132,8 mil. lei, 2023) e o cumpărare de firmă, nu un proiect cu termen și cost",
+   "bine": true,
+   "sursa": "raportul anual 2024 (bvb.ro, 30.04.2025), p. 2 (costul) și p. 21 (termenul); raportul anual 2025 (bvb.ro, 31.03.2026), p. 2–3; comunicatul privind finalizarea extinderii Canopus (bvb.ro, 22.07.2026), p. 1",
+   "zi": "15.07.2026"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026 (profitul grupului pe 12 luni, 64,2 mil.)"
+  },
+  "14": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul firmei (2021–2025, de la listare; 2025, cu pierdere, iese din mediană). Mediana stă pe anii cu cerealele ucrainene (2022–2023, P/E 4–6)"
+  },
+  "15": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul firmei (2021–2025, de la listare)"
+  },
+  "16": {
+   "datorii_nete": 46.82,
+   "minoritari": 137.57,
+   "ebitda_12": 173.46,
+   "sursa": "datoriile nete la 30.09.2026 = creditele (102,23 pe termen lung + 39,75 pe termen scurt) + leasingul (57,40 + 3,28) − numerarul (155,84) = 46,82; fără leasing, −13,86 (numerar net). Interesele care nu controlează: 1.076,10 − 938,52 = 137,57. EBITDA pe 12 luni = profitul din exploatare 90,50 (91,18 + 7,02 − 7,69) + amortizarea 82,96 (64,36 + 86,34 − 67,74) = 173,46. Firma: „rata îndatorării” 7,06% la 31.12.2025 (datoria netă / capitaluri; SF conso 2025, p. 63). Raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 27.11.2026), p. 42–44; raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 31.03.2026), p. 132"
+  },
+  "17": {
+   "sursa": "vecinii: operatorii portuari din Constanța de pe piața principală BVB, aceeași piață portuară ca terminalele TTS: SOCEP (SOCP) și Oil Terminal (OIL); alt grup de transport fluvial nu e listat. Alegerea agentului, de validat. P/E-ul lor, din aceeași sursă ca prima pagină"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16; fără leasing, numerar net (−13,86 mil.)",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 9.87,
+   "ce": "pe 12 luni la 30.09.2026: 90,50 profitul din exploatare / 9,17 dobânzi plătite (6,92 pe 9 luni 2026 + 8,90 pe 2025 − 6,65 pe 9 luni 2025)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 27.11.2026), p. 47; raportul anual 2025, situațiile consolidate IFRS-UE, auditate (bvb.ro, 31.03.2026), p. 135",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 0.29,
+   "ce": "30.09.2026: 314,81 datorii / 1.076,10 capitaluri (pe cele atribuibile, 0,34)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 27.11.2026), p. 43–44",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 2.35,
+   "ce": "30.09.2026: 279,61 active curente / 119,22 datorii curente (numerarul 155,8, creanțele 71,2)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 27.11.2026), p. 43–44",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": 5.65,
+   "ce": "30.09.2026: 6,56 × 0,1153 + 3,26 × 0,2648 + 6,72 × 0,0651 + 1,05 × 3,4182 (capitalul de lucru 160,39, rezultatul reportat 368,35 și profitul din exploatare pe 12 luni 90,50, la activele totale 1.390,91; capitalurile la datoriile totale)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate interimare IFRS-UE, neauditate (bvb.ro, 27.11.2026), p. 43–44; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "fără rating de credit al firmei (căutat „rating” pe tot textul raportului anual 2025 și în situațiile consolidate 2025: numai ratingul ESG și agențiile de rating de sustenabilitate)",
+   "bine": null,
+   "sursa": "raportul anual 2025 (bvb.ro, 31.03.2026), p. 3 și 150",
+   "zi": "3.12.2026"
+  },
+  "24": {
+   "valoare": 84.4,
+   "cifra": "84,4% din credite în euro la 31.12.2025 (128,34 din 152,07 mil. lei; restul, în lei); leasingul, 47,8 din 52,0 mil. în euro; dobânda, EURIBOR + 1,2–1,9%; fără acoperire („politica Grupului este să nu folosească instrumente derivate”); moneda firmei e leul, dar o parte din venituri vin în euro și dolari: expunerea netă, −123,9 mil. în euro, +34,4 mil. în dolari (numerar și creanțe), deci riscul e mai mic decât la o firmă numai cu venituri în lei; regula nu face deosebirea. La 30.09.2026 (credite 142,0 mil.), moneda nu e scrisă în raport",
+   "sursa": "situațiile consolidate 2025 (tts-group.ro), p. 59, 63 și 65; raportul pe trimestrul III 2026, p. 47",
+   "zi": "31.12.2025"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "numerar_liber": {
+    "2023": 120.88,
+    "2024": 4.77,
+    "2025": 15.78
+   },
+   "filiale": {
+    "2023": 132.89,
+    "2024": -0.27,
+    "2025": 0.02
+   },
+   "dividende_platite": 129.18,
+   "sursa": "compania singură: numerarul net din exploatare − plățile pentru imobilizări corporale și necorporale (2023, situațiile individuale 2023, tts-group.ro, scanate, p. 17–18, citite pe imagine: 193.702.934 − 72.820.996; 2024 și 2025, situațiile individuale 2025, tts-group.ro, p. 8–9: 11.713.371 − 6.926.484 − 21.434 și 16.913.005 − 1.033.005 − 101.604). Filialele: 2023, preluarea Decirom (132,8 mil.; raportul anual 2023, p. 7) și restul (132,89 în total); 2024, −0,27 (încasat); 2025, 0,02. Dividendele plătite: 33.000.000 + 68.311.775 + 27.872.875 = 129.184.650 (aceleași fluxuri). Dividendele încasate de la filiale (24,4 mil. pe 3 ani) stau la investiții, deci nu sunt în numerarul liber; cu ele, +33,2 mil. pe 3 ani: tot sub dividende, același punct",
+   "zi": "2025"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile atribuibile la 30.09.2026"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1, veniturile ca la rândul 2: marja urcă din mutarea flotei în aval de Cernavodă (Dunărea greu navigabilă în amonte), terminalul Canopus extins (din 15.07.2026) și revenirea exporturilor de cereale prin Constanța (raportul pe trimestrul III 2026, p. 1–2)"
+  },
+  "30": {
+   "cifra": "niciun acționar majoritar: cel mai mare, Mihăilescu Alexandru Mircea, 25,31%; alte persoane juridice 50,17% (T3 2026, p. 63); adunarea a votat dividendele pe 2024 (0,155 lei, ex 23.05.2025) și pe 2025 (0,075 lei, 13,5 mil., 46,8% din profitul companiei; ex 22.05.2026), cu numerarul liber al companiei pozitiv după filiale",
+   "numerar_liber": {
+    "2024": 4.77,
+    "2025": 15.78
+   },
+   "filiale": {
+    "2024": -0.27,
+    "2025": 0.02
+   },
+   "sursa": "numerarul liber și filialele, ca la rândul 26; acționarii, raportul pe trimestrul III 2026 (bvb.ro, 27.11.2026), p. 63; dividendul, hotărârea AGOA din 30.04.2026, punctul 5, p. 3, și „Info dividend” bvb.ro",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 24.53,
+   "cifra": "24,53% (44.146.068 de acțiuni la alte persoane fizice, 30.09.2026, fără Mihăilescu Alexandru Mircea, 25,31%; la 31.12.2025, 26,54%)",
+   "sursa": "raportul pe trimestrul III 2026 (bvb.ro, 27.11.2026), p. 63",
+   "zi": "30.09.2026"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "10": "fără rating, deci fără prognoza unei agenții; analiștii, necitiți. Estimarea conducerii pe 2026 (raportul pe trimestrul III 2026, p. 25: venituri de 790–825 mil., EBITDA 230–245, profit din exploatare 143–158, pe grup) e a firmei, nu a analiștilor"
+ }
+}

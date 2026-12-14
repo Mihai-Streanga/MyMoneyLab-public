@@ -1,0 +1,985 @@
+{
+ "sursa": [
+  "https://web.archive.org/web/20200812191701id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20200924071707id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20201027203402id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20210116151639id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20210428205229id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20210517200406id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20210725192558id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20210814153207id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20210910094351id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20211022194831id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20211124012912id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20220123165501id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20220313101430id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20220522203137id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20220707135811id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20220920024507id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20221016060120id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20221203230028id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20230324032630id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20231027180656id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20231203081554id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20240117062951id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20240202203102id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20240304103104id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20240412121340id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20240626094539id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20240731181221id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20241204090913id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20250115152235id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20250312161632id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20250407203150id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20250526074604id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20250819133855id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20251118144609id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20260310175608id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://web.archive.org/web/20260419195754id_/https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://bvb.ro/FinancialInstruments/Markets/Bonds",
+  "https://bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=«simbol»",
+  "API brokerului, Symbol.CouponY"
+ ],
+ "citit": "2026-11-08",
+ "nota": "Fidelis în lei, din august 2020, cu cele scadente; donatori: regula din cupoane_fidelis.py.",
+ "emisiuni": [
+  {
+   "simbol": "R2208A",
+   "cupon": "4.0000",
+   "listare": "2020-08-13",
+   "scadenta": "2022-08-12",
+   "donatori": false
+  },
+  {
+   "simbol": "R2408A",
+   "cupon": "4.5000",
+   "listare": "2020-08-13",
+   "scadenta": "2024-08-12",
+   "donatori": false
+  },
+  {
+   "simbol": "R2112A",
+   "cupon": "3.5000",
+   "listare": "2020-12-07",
+   "scadenta": "2021-12-04",
+   "donatori": false
+  },
+  {
+   "simbol": "R2312A",
+   "cupon": "4.0000",
+   "listare": "2020-12-07",
+   "scadenta": "2023-12-04",
+   "donatori": false
+  },
+  {
+   "simbol": "R2203A",
+   "cupon": "2.8500",
+   "listare": "2021-03-25",
+   "scadenta": "2022-03-24",
+   "donatori": false
+  },
+  {
+   "simbol": "R2403A",
+   "cupon": "3.1000",
+   "listare": "2021-03-25",
+   "scadenta": "2024-03-24",
+   "donatori": false
+  },
+  {
+   "simbol": "R2207A",
+   "cupon": "2.9500",
+   "listare": "2021-07-16",
+   "scadenta": "2022-07-15",
+   "donatori": false
+  },
+  {
+   "simbol": "R2307A",
+   "cupon": "3.2500",
+   "listare": "2021-07-16",
+   "scadenta": "2023-07-15",
+   "donatori": false
+  },
+  {
+   "simbol": "R2210A",
+   "cupon": "3.2500",
+   "listare": "2021-10-07",
+   "scadenta": "2022-10-06",
+   "donatori": false
+  },
+  {
+   "simbol": "R2410A",
+   "cupon": "3.7500",
+   "listare": "2021-10-07",
+   "scadenta": "2024-10-06",
+   "donatori": false
+  },
+  {
+   "simbol": "R2212A",
+   "cupon": "4.0000",
+   "listare": "2021-12-16",
+   "scadenta": "2022-12-15",
+   "donatori": false
+  },
+  {
+   "simbol": "R2412A",
+   "cupon": "4.6000",
+   "listare": "2021-12-16",
+   "scadenta": "2024-12-15",
+   "donatori": false
+  },
+  {
+   "simbol": "R2304A",
+   "cupon": "4.7500",
+   "listare": "2022-04-07",
+   "scadenta": "2023-04-06",
+   "donatori": false
+  },
+  {
+   "simbol": "R2504A",
+   "cupon": "5.5000",
+   "listare": "2022-04-07",
+   "scadenta": "2025-04-06",
+   "donatori": false
+  },
+  {
+   "simbol": "R2306A",
+   "cupon": "7.2000",
+   "listare": "2022-06-27",
+   "scadenta": "2023-06-24",
+   "donatori": false
+  },
+  {
+   "simbol": "R2506A",
+   "cupon": "7.8000",
+   "listare": "2022-06-27",
+   "scadenta": "2025-06-24",
+   "donatori": false
+  },
+  {
+   "simbol": "R2509A",
+   "cupon": "8.0000",
+   "listare": "2022-09-22",
+   "scadenta": "2025-09-21",
+   "donatori": false
+  },
+  {
+   "simbol": "R2312B",
+   "cupon": "7.6500",
+   "listare": "2022-12-23",
+   "scadenta": "2023-12-22",
+   "donatori": false
+  },
+  {
+   "simbol": "R2512A",
+   "cupon": "8.0000",
+   "listare": "2022-12-23",
+   "scadenta": "2025-12-22",
+   "donatori": false
+  },
+  {
+   "simbol": "R2404A",
+   "cupon": "6.7000",
+   "listare": "2023-04-18",
+   "scadenta": "2024-04-13",
+   "donatori": false
+  },
+  {
+   "simbol": "R2404B",
+   "cupon": "7.7000",
+   "listare": "2023-04-18",
+   "scadenta": "2024-04-13",
+   "donatori": true
+  },
+  {
+   "simbol": "R2604A",
+   "cupon": "7.3500",
+   "listare": "2023-04-18",
+   "scadenta": "2026-04-13",
+   "donatori": false
+  },
+  {
+   "simbol": "R2408B",
+   "cupon": "7.3000",
+   "listare": "2023-08-03",
+   "scadenta": "2024-08-02",
+   "donatori": true
+  },
+  {
+   "simbol": "R2408C",
+   "cupon": "6.3000",
+   "listare": "2023-08-03",
+   "scadenta": "2024-08-02",
+   "donatori": false
+  },
+  {
+   "simbol": "R2608A",
+   "cupon": "7.2000",
+   "listare": "2023-08-03",
+   "scadenta": "2026-08-02",
+   "donatori": false
+  },
+  {
+   "simbol": "R2410B",
+   "cupon": "7.2500",
+   "listare": "2023-10-09",
+   "scadenta": "2024-10-06",
+   "donatori": true
+  },
+  {
+   "simbol": "R2410C",
+   "cupon": "6.2500",
+   "listare": "2023-10-09",
+   "scadenta": "2024-10-06",
+   "donatori": false
+  },
+  {
+   "simbol": "R2610A",
+   "cupon": "7.1000",
+   "listare": "2023-10-09",
+   "scadenta": "2026-10-06",
+   "donatori": false
+  },
+  {
+   "simbol": "R2412B",
+   "cupon": "7.1000",
+   "listare": "2023-12-21",
+   "scadenta": "2024-12-20",
+   "donatori": true
+  },
+  {
+   "simbol": "R2412C",
+   "cupon": "6.1000",
+   "listare": "2023-12-21",
+   "scadenta": "2024-12-20",
+   "donatori": false
+  },
+  {
+   "simbol": "R2612A",
+   "cupon": "7.2500",
+   "listare": "2023-12-21",
+   "scadenta": "2026-12-20",
+   "donatori": false
+  },
+  {
+   "simbol": "R2503A",
+   "cupon": "6.0000",
+   "listare": "2024-03-07",
+   "scadenta": "2025-03-06",
+   "donatori": false
+  },
+  {
+   "simbol": "R2503B",
+   "cupon": "7.0000",
+   "listare": "2024-03-07",
+   "scadenta": "2025-03-06",
+   "donatori": true
+  },
+  {
+   "simbol": "R2703A",
+   "cupon": "6.7500",
+   "listare": "2024-03-07",
+   "scadenta": "2027-03-06",
+   "donatori": false
+  },
+  {
+   "simbol": "R2504B",
+   "cupon": "7.0000",
+   "listare": "2024-04-23",
+   "scadenta": "2025-04-22",
+   "donatori": true
+  },
+  {
+   "simbol": "R2504C",
+   "cupon": "6.0000",
+   "listare": "2024-04-23",
+   "scadenta": "2025-04-22",
+   "donatori": false
+  },
+  {
+   "simbol": "R2704A",
+   "cupon": "6.8500",
+   "listare": "2024-04-23",
+   "scadenta": "2027-04-22",
+   "donatori": false
+  },
+  {
+   "simbol": "R2507A",
+   "cupon": "6.0000",
+   "listare": "2024-07-04",
+   "scadenta": "2025-07-03",
+   "donatori": false
+  },
+  {
+   "simbol": "R2507B",
+   "cupon": "7.0000",
+   "listare": "2024-07-04",
+   "scadenta": "2025-07-03",
+   "donatori": true
+  },
+  {
+   "simbol": "R2707A",
+   "cupon": "6.8500",
+   "listare": "2024-07-04",
+   "scadenta": "2027-07-03",
+   "donatori": false
+  },
+  {
+   "simbol": "R2508A",
+   "cupon": "5.8000",
+   "listare": "2024-08-26",
+   "scadenta": "2025-08-23",
+   "donatori": false
+  },
+  {
+   "simbol": "R2508B",
+   "cupon": "6.8000",
+   "listare": "2024-08-26",
+   "scadenta": "2025-08-23",
+   "donatori": true
+  },
+  {
+   "simbol": "R2908A",
+   "cupon": "7.0000",
+   "listare": "2024-08-26",
+   "scadenta": "2029-08-23",
+   "donatori": false
+  },
+  {
+   "simbol": "R2510A",
+   "cupon": "5.8500",
+   "listare": "2024-10-17",
+   "scadenta": "2025-10-16",
+   "donatori": false
+  },
+  {
+   "simbol": "R2510B",
+   "cupon": "6.8500",
+   "listare": "2024-10-17",
+   "scadenta": "2025-10-16",
+   "donatori": true
+  },
+  {
+   "simbol": "R2910A",
+   "cupon": "7.0000",
+   "listare": "2024-10-17",
+   "scadenta": "2029-10-16",
+   "donatori": false
+  },
+  {
+   "simbol": "R2512B",
+   "cupon": "7.4500",
+   "listare": "2024-12-27",
+   "scadenta": "2025-12-23",
+   "donatori": true
+  },
+  {
+   "simbol": "R2512C",
+   "cupon": "6.4500",
+   "listare": "2024-12-27",
+   "scadenta": "2025-12-23",
+   "donatori": false
+  },
+  {
+   "simbol": "R2712B",
+   "cupon": "7.9000",
+   "listare": "2024-12-27",
+   "scadenta": "2027-12-23",
+   "donatori": false
+  },
+  {
+   "simbol": "R2912A",
+   "cupon": "7.6000",
+   "listare": "2024-12-27",
+   "scadenta": "2029-12-23",
+   "donatori": false
+  },
+  {
+   "simbol": "R2602A",
+   "cupon": "6.9500",
+   "listare": "2025-02-20",
+   "scadenta": "2026-02-19",
+   "donatori": false
+  },
+  {
+   "simbol": "R2602B",
+   "cupon": "7.9500",
+   "listare": "2025-02-20",
+   "scadenta": "2026-02-19",
+   "donatori": true
+  },
+  {
+   "simbol": "R2802A",
+   "cupon": "7.6500",
+   "listare": "2025-02-20",
+   "scadenta": "2028-02-19",
+   "donatori": false
+  },
+  {
+   "simbol": "R3002A",
+   "cupon": "7.9500",
+   "listare": "2025-02-20",
+   "scadenta": "2030-02-19",
+   "donatori": false
+  },
+  {
+   "simbol": "R2603A",
+   "cupon": "6.8000",
+   "listare": "2025-03-20",
+   "scadenta": "2026-03-19",
+   "donatori": false
+  },
+  {
+   "simbol": "R2603B",
+   "cupon": "7.8000",
+   "listare": "2025-03-20",
+   "scadenta": "2026-03-19",
+   "donatori": true
+  },
+  {
+   "simbol": "R2803A",
+   "cupon": "7.5000",
+   "listare": "2025-03-20",
+   "scadenta": "2028-03-19",
+   "donatori": false
+  },
+  {
+   "simbol": "R3003A",
+   "cupon": "7.8000",
+   "listare": "2025-03-20",
+   "scadenta": "2030-03-19",
+   "donatori": false
+  },
+  {
+   "simbol": "R2604B",
+   "cupon": "7.6000",
+   "listare": "2025-04-17",
+   "scadenta": "2026-04-16",
+   "donatori": true
+  },
+  {
+   "simbol": "R2604C",
+   "cupon": "6.6000",
+   "listare": "2025-04-17",
+   "scadenta": "2026-04-16",
+   "donatori": false
+  },
+  {
+   "simbol": "R2804A",
+   "cupon": "7.3000",
+   "listare": "2025-04-17",
+   "scadenta": "2028-04-16",
+   "donatori": false
+  },
+  {
+   "simbol": "R3004A",
+   "cupon": "7.6000",
+   "listare": "2025-04-17",
+   "scadenta": "2030-04-16",
+   "donatori": false
+  },
+  {
+   "simbol": "R2605A",
+   "cupon": "6.7500",
+   "listare": "2025-05-22",
+   "scadenta": "2026-05-21",
+   "donatori": false
+  },
+  {
+   "simbol": "R2605B",
+   "cupon": "7.7500",
+   "listare": "2025-05-22",
+   "scadenta": "2026-05-21",
+   "donatori": true
+  },
+  {
+   "simbol": "R2805A",
+   "cupon": "7.4000",
+   "listare": "2025-05-22",
+   "scadenta": "2028-05-21",
+   "donatori": false
+  },
+  {
+   "simbol": "R3005A",
+   "cupon": "7.8000",
+   "listare": "2025-05-22",
+   "scadenta": "2030-05-21",
+   "donatori": false
+  },
+  {
+   "simbol": "R2706A",
+   "cupon": "7.3500",
+   "listare": "2025-06-20",
+   "scadenta": "2027-06-19",
+   "donatori": false
+  },
+  {
+   "simbol": "R2706B",
+   "cupon": "8.3500",
+   "listare": "2025-06-20",
+   "scadenta": "2027-06-19",
+   "donatori": true
+  },
+  {
+   "simbol": "R2906A",
+   "cupon": "7.7000",
+   "listare": "2025-06-20",
+   "scadenta": "2029-06-19",
+   "donatori": false
+  },
+  {
+   "simbol": "R3106A",
+   "cupon": "7.9500",
+   "listare": "2025-06-20",
+   "scadenta": "2031-06-19",
+   "donatori": false
+  },
+  {
+   "simbol": "R2707B",
+   "cupon": "8.2500",
+   "listare": "2025-07-17",
+   "scadenta": "2027-07-16",
+   "donatori": true
+  },
+  {
+   "simbol": "R2707C",
+   "cupon": "7.2500",
+   "listare": "2025-07-17",
+   "scadenta": "2027-07-16",
+   "donatori": false
+  },
+  {
+   "simbol": "R2907A",
+   "cupon": "7.7000",
+   "listare": "2025-07-17",
+   "scadenta": "2029-07-16",
+   "donatori": false
+  },
+  {
+   "simbol": "R3107A",
+   "cupon": "7.9500",
+   "listare": "2025-07-17",
+   "scadenta": "2031-07-16",
+   "donatori": false
+  },
+  {
+   "simbol": "R2708A",
+   "cupon": "7.2000",
+   "listare": "2025-08-14",
+   "scadenta": "2027-08-13",
+   "donatori": false
+  },
+  {
+   "simbol": "R2708B",
+   "cupon": "8.2000",
+   "listare": "2025-08-14",
+   "scadenta": "2027-08-13",
+   "donatori": true
+  },
+  {
+   "simbol": "R2908C",
+   "cupon": "7.6500",
+   "listare": "2025-08-14",
+   "scadenta": "2029-08-13",
+   "donatori": false
+  },
+  {
+   "simbol": "R3108A",
+   "cupon": "7.9000",
+   "listare": "2025-08-14",
+   "scadenta": "2031-08-13",
+   "donatori": false
+  },
+  {
+   "simbol": "R2709A",
+   "cupon": "7.2000",
+   "listare": "2025-09-18",
+   "scadenta": "2027-09-17",
+   "donatori": false
+  },
+  {
+   "simbol": "R2709B",
+   "cupon": "8.2000",
+   "listare": "2025-09-18",
+   "scadenta": "2027-09-17",
+   "donatori": true
+  },
+  {
+   "simbol": "R2909A",
+   "cupon": "7.6000",
+   "listare": "2025-09-18",
+   "scadenta": "2029-09-17",
+   "donatori": false
+  },
+  {
+   "simbol": "R3109A",
+   "cupon": "7.9000",
+   "listare": "2025-09-18",
+   "scadenta": "2031-09-17",
+   "donatori": false
+  },
+  {
+   "simbol": "R2710A",
+   "cupon": "7.2000",
+   "listare": "2025-10-23",
+   "scadenta": "2027-10-22",
+   "donatori": false
+  },
+  {
+   "simbol": "R2710B",
+   "cupon": "8.2000",
+   "listare": "2025-10-23",
+   "scadenta": "2027-10-22",
+   "donatori": true
+  },
+  {
+   "simbol": "R2910C",
+   "cupon": "7.6000",
+   "listare": "2025-10-23",
+   "scadenta": "2029-10-22",
+   "donatori": false
+  },
+  {
+   "simbol": "R3110A",
+   "cupon": "7.9000",
+   "listare": "2025-10-23",
+   "scadenta": "2031-10-22",
+   "donatori": false
+  },
+  {
+   "simbol": "R2711A",
+   "cupon": "6.9500",
+   "listare": "2025-11-20",
+   "scadenta": "2027-11-19",
+   "donatori": false
+  },
+  {
+   "simbol": "R2711B",
+   "cupon": "7.9500",
+   "listare": "2025-11-20",
+   "scadenta": "2027-11-19",
+   "donatori": true
+  },
+  {
+   "simbol": "R2911A",
+   "cupon": "7.3500",
+   "listare": "2025-11-20",
+   "scadenta": "2029-11-19",
+   "donatori": false
+  },
+  {
+   "simbol": "R3111A",
+   "cupon": "7.7000",
+   "listare": "2025-11-20",
+   "scadenta": "2031-11-19",
+   "donatori": false
+  },
+  {
+   "simbol": "R2712A",
+   "cupon": "6.5500",
+   "listare": "2025-12-18",
+   "scadenta": "2027-12-17",
+   "donatori": false
+  },
+  {
+   "simbol": "R2712D",
+   "cupon": "7.5500",
+   "listare": "2025-12-18",
+   "scadenta": "2027-12-17",
+   "donatori": true
+  },
+  {
+   "simbol": "R2912C",
+   "cupon": "7.1000",
+   "listare": "2025-12-18",
+   "scadenta": "2029-12-17",
+   "donatori": false
+  },
+  {
+   "simbol": "R3112A",
+   "cupon": "7.5000",
+   "listare": "2025-12-18",
+   "scadenta": "2031-12-17",
+   "donatori": false
+  },
+  {
+   "simbol": "R2801A",
+   "cupon": "6.4500",
+   "listare": "2026-01-29",
+   "scadenta": "2028-01-28",
+   "donatori": false
+  },
+  {
+   "simbol": "R2801B",
+   "cupon": "7.4500",
+   "listare": "2026-01-29",
+   "scadenta": "2028-01-28",
+   "donatori": true
+  },
+  {
+   "simbol": "R3001A",
+   "cupon": "7.1000",
+   "listare": "2026-01-29",
+   "scadenta": "2030-01-28",
+   "donatori": false
+  },
+  {
+   "simbol": "R3201A",
+   "cupon": "7.5000",
+   "listare": "2026-01-29",
+   "scadenta": "2032-01-28",
+   "donatori": false
+  },
+  {
+   "simbol": "R2802B",
+   "cupon": "7.1500",
+   "listare": "2026-02-19",
+   "scadenta": "2028-02-18",
+   "donatori": true
+  },
+  {
+   "simbol": "R2802C",
+   "cupon": "6.1500",
+   "listare": "2026-02-19",
+   "scadenta": "2028-02-18",
+   "donatori": false
+  },
+  {
+   "simbol": "R3002C",
+   "cupon": "6.7500",
+   "listare": "2026-02-19",
+   "scadenta": "2030-02-18",
+   "donatori": false
+  },
+  {
+   "simbol": "R3202A",
+   "cupon": "7.2500",
+   "listare": "2026-02-19",
+   "scadenta": "2032-02-18",
+   "donatori": false
+  },
+  {
+   "simbol": "R2803B",
+   "cupon": "6.9000",
+   "listare": "2026-03-19",
+   "scadenta": "2028-03-18",
+   "donatori": true
+  },
+  {
+   "simbol": "R2803C",
+   "cupon": "5.9000",
+   "listare": "2026-03-19",
+   "scadenta": "2028-03-18",
+   "donatori": false
+  },
+  {
+   "simbol": "R3003C",
+   "cupon": "6.6000",
+   "listare": "2026-03-19",
+   "scadenta": "2030-03-18",
+   "donatori": false
+  },
+  {
+   "simbol": "R3203A",
+   "cupon": "7.1000",
+   "listare": "2026-03-19",
+   "scadenta": "2032-03-18",
+   "donatori": false
+  },
+  {
+   "simbol": "R2804B",
+   "cupon": "7.6000",
+   "listare": "2026-04-27",
+   "scadenta": "2028-04-24",
+   "donatori": true
+  },
+  {
+   "simbol": "R2804C",
+   "cupon": "6.6000",
+   "listare": "2026-04-27",
+   "scadenta": "2028-04-24",
+   "donatori": false
+  },
+  {
+   "simbol": "R3004C",
+   "cupon": "7.1000",
+   "listare": "2026-04-27",
+   "scadenta": "2030-04-24",
+   "donatori": false
+  },
+  {
+   "simbol": "R3204A",
+   "cupon": "7.6000",
+   "listare": "2026-04-27",
+   "scadenta": "2032-04-24",
+   "donatori": false
+  },
+  {
+   "simbol": "R2805B",
+   "cupon": "7.4000",
+   "listare": "2026-05-21",
+   "scadenta": "2028-05-20",
+   "donatori": true
+  },
+  {
+   "simbol": "R2805C",
+   "cupon": "6.4000",
+   "listare": "2026-05-21",
+   "scadenta": "2028-05-20",
+   "donatori": false
+  },
+  {
+   "simbol": "R3005C",
+   "cupon": "7.0000",
+   "listare": "2026-05-21",
+   "scadenta": "2030-05-20",
+   "donatori": false
+  },
+  {
+   "simbol": "R3205A",
+   "cupon": "7.5000",
+   "listare": "2026-05-21",
+   "scadenta": "2032-05-20",
+   "donatori": false
+  },
+  {
+   "simbol": "R2806A",
+   "cupon": "6.3500",
+   "listare": "2026-06-26",
+   "scadenta": "2028-06-25",
+   "donatori": false
+  },
+  {
+   "simbol": "R2806B",
+   "cupon": "7.3500",
+   "listare": "2026-06-26",
+   "scadenta": "2028-06-25",
+   "donatori": true
+  },
+  {
+   "simbol": "R3006A",
+   "cupon": "6.9000",
+   "listare": "2026-06-26",
+   "scadenta": "2030-06-25",
+   "donatori": false
+  },
+  {
+   "simbol": "R3606A",
+   "cupon": "7.6000",
+   "listare": "2026-06-26",
+   "scadenta": "2036-06-25",
+   "donatori": false
+  },
+  {
+   "simbol": "R2807A",
+   "cupon": "6.3000",
+   "listare": "2026-07-16",
+   "scadenta": "2028-07-15",
+   "donatori": false
+  },
+  {
+   "simbol": "R2807B",
+   "cupon": "7.3000",
+   "listare": "2026-07-16",
+   "scadenta": "2028-07-15",
+   "donatori": true
+  },
+  {
+   "simbol": "R3007A",
+   "cupon": "6.8500",
+   "listare": "2026-07-16",
+   "scadenta": "2030-07-15",
+   "donatori": false
+  },
+  {
+   "simbol": "R3607A",
+   "cupon": "7.5500",
+   "listare": "2026-07-16",
+   "scadenta": "2036-07-15",
+   "donatori": false
+  },
+  {
+   "simbol": "R2808A",
+   "cupon": "6.3000",
+   "listare": "2026-08-20",
+   "scadenta": "2028-08-19",
+   "donatori": false
+  },
+  {
+   "simbol": "R2808B",
+   "cupon": "7.3000",
+   "listare": "2026-08-20",
+   "scadenta": "2028-08-19",
+   "donatori": true
+  },
+  {
+   "simbol": "R3008A",
+   "cupon": "6.9000",
+   "listare": "2026-08-20",
+   "scadenta": "2030-08-19",
+   "donatori": false
+  },
+  {
+   "simbol": "R3608A",
+   "cupon": "7.5000",
+   "listare": "2026-08-20",
+   "scadenta": "2036-08-19",
+   "donatori": false
+  },
+  {
+   "simbol": "R2809A",
+   "cupon": "6.3000",
+   "listare": "2026-09-17",
+   "scadenta": "2028-09-16",
+   "donatori": false
+  },
+  {
+   "simbol": "R2809B",
+   "cupon": "7.3000",
+   "listare": "2026-09-17",
+   "scadenta": "2028-09-16",
+   "donatori": true
+  },
+  {
+   "simbol": "R3009A",
+   "cupon": "6.9000",
+   "listare": "2026-09-17",
+   "scadenta": "2030-09-16",
+   "donatori": false
+  },
+  {
+   "simbol": "R3609A",
+   "cupon": "7.5000",
+   "listare": "2026-09-17",
+   "scadenta": "2036-09-16",
+   "donatori": false
+  },
+  {
+   "simbol": "R2810A",
+   "cupon": "6.6000",
+   "listare": "2026-10-15",
+   "scadenta": "2028-10-14",
+   "donatori": false
+  },
+  {
+   "simbol": "R2810B",
+   "cupon": "7.6000",
+   "listare": "2026-10-15",
+   "scadenta": "2028-10-14",
+   "donatori": true
+  },
+  {
+   "simbol": "R3010A",
+   "cupon": "7.1500",
+   "listare": "2026-10-15",
+   "scadenta": "2030-10-14",
+   "donatori": false
+  },
+  {
+   "simbol": "R3610A",
+   "cupon": "7.7500",
+   "listare": "2026-10-15",
+   "scadenta": "2036-10-14",
+   "donatori": false
+  }
+ ]
+}

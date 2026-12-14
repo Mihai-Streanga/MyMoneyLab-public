@@ -1,0 +1,37 @@
+{
+ "desene": [
+  {
+   "id": "dmwvuas8w9n",
+   "fel": "linie",
+   "puncte": [
+    [
+     "2026-10-23",
+     11.5509
+    ],
+    [
+     "2026-11-24",
+     9.4501
+    ]
+   ],
+   "culoare": "#1f5fbf",
+   "facut": "2026-11-25",
+   "prelungita": false
+  },
+  {
+   "id": "dmxais2qxo2",
+   "fel": "dreptunghi",
+   "puncte": [
+    [
+     "2026-10-02",
+     9.9463
+    ],
+    [
+     "2026-11-13",
+     11.6203
+    ]
+   ],
+   "culoare": "#2a7a3a",
+   "facut": "2026-12-05"
+  }
+ ]
+}

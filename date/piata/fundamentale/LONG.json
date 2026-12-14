@@ -1,0 +1,274 @@
+{
+ "simbol": "LONG",
+ "familia": "fond",
+ "despre": "Cifrele scorului fundamental pe LONG (Longshield Investment Group SA, fosta SIF Muntenia, SIF4 până la 16.10.2024, LONG pe bursă din 21.10.2024: fond de investiții alternativ destinat investitorilor de retail (FIAIR), administrat de SAI Muntenia Invest SA, al cărei acționar majoritar e Lion Capital, 99,98%; cea mai mare deținere, Banca Transilvania, 31,12% din activul total la 30.09.2026, raportul pe trimestrul III 2026, p. 17), transcrise din rapoartele fondului; regulile sunt în fundamental_scor.py, aceleași pe orice firmă, cu rândurile fondurilor (familia „fond”, aprobate de autor pe 25.11.2026: un document de lucru privat). Sumele în lei la „perioade”, în mil. lei în rest. A treia din cele patru fișe BET-FI rămase (pasul 4 al planului autorului), scrisă pe 2.12.2026; cifrele, cu paginile, în un document de lucru privat Paginile sunt ale fișierelor PDF. O singură bază: fondul singur (LONG publică numai situațiile individuale, pe trimestre, pe semestru și pe an). 20 de rânduri nu se aplică la un fond.",
+ "nume_in_stiri": [
+  "longshield"
+ ],
+ "vecini": [
+  "EVER",
+  "FP",
+  "LION",
+  "TRANSI"
+ ],
+ "baza": {
+  "2": "venitul care se repetă al fondului: dividendele brute și dobânzile, fără câștigurile din vânzări și din reevaluări",
+  "36": "VUAN-ul din rapoartele VAN lunare (cel mai nou, 31.10.2026); prețul de închidere al zilei (înainte de 21.10.2024, al SIF4)",
+  "37": "cheltuielile de funcționare ale fondului pe 12 luni (1.10.2025 – 30.09.2026): comisioanele administratorului (cel lunar și cel de performanță) și celelalte cheltuieli de funcționare",
+  "38": "randamentul VUAN-ului, 31.12.2020 – 31.12.2025 (nicio distribuție în perioadă)"
+ },
+ "perioade": {
+  "despre": "fondul singur, situațiile financiare IFRS; „venit” = dividendele brute + dobânzile „calculate prin metoda dobânzii efective” (depozitele, conturile și activele la cost amortizat; definiția fondului a rândului 2), fără câștigurile din instrumente financiare (dobânzile obligațiunilor la valoarea justă prin profit sau pierdere sunt în câștig, nedespărțite de fond); „profit” = profitul net al perioadei (rândul 1 nu se aplică)",
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 98681648,
+   "venit": 97416490
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 86849260,
+   "venit": 102402122
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 186054995,
+   "venit": 111857967
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 246334167,
+   "venit": 139930574
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 561267086,
+   "venit": 188407763
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 3943513312,
+  "active": 4186023161,
+  "active_sursa": "raportul pe trimestrul III 2026 (bvb.ro, 27.11.2026), p. 41, situația poziției financiare: „Total active” și „Total capitaluri proprii”"
+ },
+ "sursa_perioade": "raportul pe trimestrul III 2026 (bvb.ro, 27.11.2026), p. 40 (9 luni 2026 și 2025: dividendele 171,7 și 105,4 mil., dobânzile 16,7 și 6,5, profitul 561,3 și 186,1); raportul pe trimestrul III 2025 (bvb.ro, 17.11.2025), p. 41 (9 luni 2024: 91,3, 6,1, 98,7); raportul anual 2025 (bvb.ro, 24.03.2026), p. 107 (2025 și 2024: 127,6 și 94,2; 12,4 și 8,2; 246,3 și 86,8)",
+ "actiuni": {
+  "bucati": 713412670,
+  "sursa": "raportul VAN la 31.10.2026 (bvb.ro, 12.11.2026), p. 3, rândul 17 („Număr de acțiuni emise”, de fapt cele în circulație: din 744.743.845 emise, fără cele 31.331.175 răscumpărate în martie 2026, a căror anulare a aprobat-o AGEA din 29.04.2026)"
+ },
+ "randuri": {
+  "2": {
+   "sursa": "dividendele brute și dobânzile fondului, din situațiile ca la „perioade”; inflația: Eurostat, HICP, media anuală"
+  },
+  "7": {
+   "cifra": "KPMG Audit pe 2024 și 2025, Deloitte Audit pe 2023, opinii fără rezerve; nicio retratare: profitul și capitalurile din fiecare an se regăsesc neschimbate în coloana „anul trecut” a raportului următor (2024 în raportul anual 2025: 86.849.260 și 2.473.718.178; 2023 în raportul anual 2024: 212.803.021 și 2.233.992.011)",
+   "bine": true,
+   "sursa": "raportul auditorului pe 2025 (raportul anual 2025, bvb.ro, 24.03.2026, p. 172, imagine, citită pe captură); pe 2024 (raportul anual 2024, bvb.ro, 30.04.2025, p. 169, imagine); pe 2023 (raportul anual 2023, bvb.ro, 30.04.2024, p. 151); coloanele de comparație: RA 2025 p. 107–108, RA 2024 p. 104–105",
+   "zi": "2025"
+  },
+  "12": {
+   "cifra": "cel mai mare plan anunțat: răscumpărarea a cel mult 52.130.000 de acțiuni (7% din capital; AGEA din 28.10.2025, hotărârea 5: pentru anulare; prețul maxim 3,8163 lei; 18 luni de la înregistrarea hotărârii la Registrul Comerțului, deci nu înainte de aprilie 2027); oferta publică din 4–17.03.2026 a căutat toate cele 52.130.000 de acțiuni la 2,20 lei (114,7 mil.) și a cumpărat 31.331.175 (68,93 mil.; 60,10%), anulate prin AGEA din 29.04.2026; în curs, în termen: 0. Mai mici: programele din 2019 (37,0 milioane de acțiuni), 2020 (20,6), 2022 (23,5), 2023 (18,0) și aprilie 2025 (23,0). Vânzarea Biofarm în oferta de preluare a Polpharma (iulie 2026) n-a fost un plan anunțat de fond",
+   "bine": null,
+   "sursa": "hotărârea AGEA din 28.10.2025 (hotărârea 5), bvb.ro; rapoartele curente din 26.02.2026 (oferta aprobată de ASF) și 23.03.2026 (rezultatele finale); hotărârea AGEA din 29.04.2026",
+   "zi": "2026"
+  },
+  "20": {
+   "valoare": 0.06,
+   "ce": "31.10.2026, fondul: 241,2 / 4.158,9 mil.; fără împrumuturi, datoriile sunt aproape numai impozitul amânat (234,4)",
+   "sursa": "raportul VAN la 31.10.2026 (bvb.ro, 12.11.2026), p. 3, rândurile 12 („Total datorii”), 12.2 și 15 („Capital propriu”)",
+   "zi": "31.10.2026"
+  },
+  "23": {
+   "cifra": "fără rating propriu (căutat pe tot textul raportului anual 2025: numai ratingurile țării și ale emitenților din portofoliu)",
+   "bine": null,
+   "sursa": "raportul anual 2025 (bvb.ro, 24.03.2026), p. 39–41 și 56",
+   "zi": "2.12.2026"
+  },
+  "24": {
+   "valoare": 0,
+   "cifra": "fără împrumuturi, deci nici în valută: la 31.12.2025, datoriile fondului sunt impozitul amânat (172,2 mil.), alte datorii (24,9, mai ales comisionul administratorului, 23,4) și dividendele vechi neridicate (0,6); singura datorie în euro, chiria sediului (IFRS 16), „nesemnificativă”",
+   "sursa": "raportul anual 2025 (bvb.ro, 24.03.2026), p. 108 (situația poziției financiare) și p. 136 (riscul de rată a dobânzii); raportul VAN la 31.10.2026, p. 3, rândul 12.1",
+   "zi": "31.10.2026"
+  },
+  "28": {
+   "vuan": 50.8,
+   "perioada": "31.10.2025 – 31.10.2026",
+   "sursa": "VUAN 3,8918 la 31.10.2025 (raportul VAN lunar, bvb.ro, 12.11.2025, p. 4, rândul 18) și 5,8690 la 31.10.2026 (raportul VAN, bvb.ro, 12.11.2026, p. 3, rândul 18); nicio distribuție în fereastră: 5,8690 / 3,8918 − 1. Din creștere, o parte vine din răscumpărarea sub VUAN (31,3 milioane de acțiuni la 2,20 lei, martie 2026): fără ea, VUAN-ul ar fi 5,7146, +46,8%"
+  },
+  "30": {
+   "cifra": "nicio distribuție din 2018 (ultimul dividend, 0,0347 lei din profitul pe 2017, ziua ex 18.09.2018; profiturile 2018–2025 duse la rezerve, cele din 2020 și 2022, pierderi, acoperite din rezerve) și niciun împrumut; banii merg la acționari numai prin răscumpărări; acționari mari: Lion Capital 15,00%, Infinity Capital Investments 13,25% (emitentul, 31.07.2026)",
+   "bine": true,
+   "sursa": "hotărârile AGOA din 29.04.2024 (hotărârea pe profitul 2023), 29.04.2025 și 29.04.2026 (hotărârea 3), bvb.ro; raportul anual 2025, p. 108; bvb.ro, pagina LONG, fila „Emitent”",
+   "zi": "2024–2026"
+  },
+  "31": {
+   "valoare": 60.68,
+   "cifra": "persoanele fizice 60,68% (451.898.464 din 744.743.845 acțiuni, cu cele răscumpărate; emitentul, 31.07.2026)",
+   "sursa": "bvb.ro, pagina LONG, fila „Emitent”, structura acționariatului (sursa: emitentul)",
+   "zi": "31.07.2026"
+  },
+  "36": {
+   "vuan": 5.869,
+   "zi_vuan": "31.10.2026",
+   "vuan_lunar": {
+    "2016-11": 1.458,
+    "2016-12": 1.4543,
+    "2017-01": 1.4831,
+    "2017-02": 1.5138,
+    "2017-03": 1.515,
+    "2017-04": 1.5189,
+    "2017-05": 1.5806,
+    "2017-06": 1.541,
+    "2017-07": 1.5916,
+    "2017-08": 1.7374,
+    "2017-09": 1.6876,
+    "2017-10": 1.6915,
+    "2017-11": 1.6363,
+    "2017-12": 1.6987,
+    "2018-01": 1.8247,
+    "2018-02": 1.7739,
+    "2018-03": 1.7924,
+    "2018-04": 1.7204,
+    "2018-05": 1.6183,
+    "2018-06": 1.7696,
+    "2018-07": 1.8029,
+    "2018-08": 1.7888,
+    "2018-09": 1.7245,
+    "2018-10": 1.7035,
+    "2018-11": 1.7103,
+    "2018-12": 1.5583,
+    "2019-01": 1.5008,
+    "2019-02": 1.9062,
+    "2019-03": 1.6591,
+    "2019-04": 1.6646,
+    "2019-05": 1.6855,
+    "2019-06": 1.7787,
+    "2019-07": 1.942,
+    "2019-08": 1.8689,
+    "2019-09": 1.9862,
+    "2019-10": 1.9712,
+    "2019-11": 2.0441,
+    "2019-12": 2.031,
+    "2020-01": 2.0462,
+    "2020-02": 1.8396,
+    "2020-03": 1.6578,
+    "2020-04": 1.7478,
+    "2020-05": 1.8502,
+    "2020-06": 1.8599,
+    "2020-07": 1.8,
+    "2020-08": 1.8746,
+    "2020-09": 1.8958,
+    "2020-10": 1.8097,
+    "2020-11": 1.9061,
+    "2020-12": 1.979,
+    "2021-01": 2.0255,
+    "2021-02": 2.0405,
+    "2021-03": 2.2411,
+    "2021-04": 2.3723,
+    "2021-05": 2.3838,
+    "2021-06": 2.3438,
+    "2021-07": 2.3445,
+    "2021-08": 2.4452,
+    "2021-09": 2.5152,
+    "2021-10": 2.4862,
+    "2021-11": 2.4738,
+    "2021-12": 2.5267,
+    "2022-01": 2.5552,
+    "2022-02": 2.5104,
+    "2022-03": 2.479,
+    "2022-04": 2.4547,
+    "2022-05": 2.4695,
+    "2022-06": 2.3873,
+    "2022-07": 2.4236,
+    "2022-08": 2.4699,
+    "2022-09": 2.3122,
+    "2022-10": 2.3502,
+    "2022-11": 2.4377,
+    "2022-12": 2.4367,
+    "2023-01": 2.4854,
+    "2023-02": 2.5044,
+    "2023-03": 2.5183,
+    "2023-04": 2.504,
+    "2023-05": 2.5328,
+    "2023-06": 2.602,
+    "2023-07": 2.7372,
+    "2023-08": 2.7533,
+    "2023-09": 2.8769,
+    "2023-10": 2.8888,
+    "2023-11": 2.9522,
+    "2023-12": 2.9919,
+    "2024-01": 2.9953,
+    "2024-02": 3.0451,
+    "2024-03": 3.1647,
+    "2024-04": 3.1363,
+    "2024-05": 3.2134,
+    "2024-06": 3.3149,
+    "2024-07": 3.4186,
+    "2024-08": 3.3604,
+    "2024-09": 3.3184,
+    "2024-10": 3.3971,
+    "2024-11": 3.3083,
+    "2024-12": 3.3148,
+    "2025-01": 3.3657,
+    "2025-02": 3.3926,
+    "2025-03": 3.3352,
+    "2025-04": 3.2996,
+    "2025-05": 3.4816,
+    "2025-06": 3.6414,
+    "2025-07": 3.8174,
+    "2025-08": 3.8163,
+    "2025-09": 3.9022,
+    "2025-10": 3.8918,
+    "2025-11": 4.0491,
+    "2025-12": 4.1292,
+    "2026-01": 4.5382,
+    "2026-02": 4.8207,
+    "2026-03": 4.8337,
+    "2026-04": 4.965,
+    "2026-05": 5.3373,
+    "2026-06": 5.5364,
+    "2026-07": 5.8551,
+    "2026-08": 5.7993,
+    "2026-09": 5.6148,
+    "2026-10": 5.869
+   },
+   "vecini": {
+    "EVER": {
+     "vuan": 5.6416,
+     "zi": "31.10.2026"
+    },
+    "FP": {
+     "vuan": 0.8644,
+     "zi": "31.10.2026"
+    },
+    "LION": {
+     "vuan": 14.2763,
+     "zi": "31.10.2026"
+    },
+    "TRANSI": {
+     "vuan": 1.4641,
+     "zi": "31.10.2026"
+    }
+   },
+   "sursa": "raportul VAN la 31.10.2026 (bvb.ro, 12.11.2026), p. 3, rândul 18; istoria: rapoartele VAN lunare, 11.2016 – 10.2026, bvb.ro, fila „Stiri” a LONG și a SIF4 (rândul „Valoarea unitară a activului net”; la sfârșitul anilor 2016–2025, raportul recalculat după audit), fiecare egal cu activul net / acțiunile din același raport; vecinii: rapoartele VAN la 31.10.2026, bvb.ro (EVER p. 5, FP p. 2, LION p. 2, rândul 18; TRANSI p. 1)",
+   "zi": "31.10.2026"
+  },
+  "37": {
+   "cheltuieli": 85.7,
+   "activ_net": 3533.3,
+   "baza": 57.0,
+   "ce": "1.10.2025 – 30.09.2026: comisioanele administratorului 76,3 (cel lunar, 0,125% din activul total, 57,0; cel de performanță pe 2025, 10% din profitul brut peste buget, 19,3), plus Consiliul Reprezentanților Acționarilor și celelalte cheltuieli de funcționare 9,4: 2025, 67,9, minus 9 luni 2025, 35,1, plus 9 luni 2026, 52,9; fără ajustările pentru depreciere; pe anul 2025 singur, 2,28% (cifra fondului: comisioanele 62,3 / activul net mediu)",
+   "sursa": "raportul anual 2025 (bvb.ro, 24.03.2026), p. 107 (situația profitului) și p. 68 (comisionul de performanță, 19,27 mil.; 2,28% din activul net mediu); raportul pe trimestrul III 2026 (bvb.ro, 27.11.2026), p. 40 și nota 22, p. 99–100; activul net mediu: media celor 13 VAN-uri lunare, 30.09.2025 – 30.09.2026 (rapoartele VAN, rândul 16 „Activul net”; 12.2025, cel recalculat)",
+   "zi": "30.09.2026"
+  },
+  "38": {
+   "randament": 15.85,
+   "de_la": "2020-12-31",
+   "pana": "2025-12-31",
+   "sursa": "randamentul VUAN-ului din rapoartele VAN (capetele, cele recalculate după audit: 1,9790 și 4,1292), fără nicio distribuție în perioadă: 2021 +27,68%, 2022 −3,56%, 2023 +22,78%, 2024 +10,79%, 2025 +24,57%; compus × 2,0865, pe an +15,85%"
+  }
+ },
+ "necitite": {
+  "27": "ultimul dividend, 0,0347 lei pe acțiune din profitul pe 2017 (ziua ex 18.09.2018, „Info dividend” bvb.ro, sub SIF4); de atunci, nicio distribuție: pe ultimul an și pe cei 3 dinainte, zero, iar creșterea față de o medie zero nu e definită de regulă (ca la TRP și LION); profiturile pe 2023, 2024 și 2025 au mers la rezerve (AGOA din 29.04.2024, 29.04.2025, 29.04.2026), iar AGEA din 15.11.2021 a respins un dividend de 350 mil. lei cerut de un acționar"
+ }
+}

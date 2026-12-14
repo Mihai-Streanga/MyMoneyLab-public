@@ -1,0 +1,293 @@
+{
+ "simbol": "CFH",
+ "despre": "Cifrele scorului fundamental pe CFH (Cris-Tim Family Holding S.A., Filipeștii de Pădure, Prahova: producătorul de mezeluri Cris-Tim, cu mărcile Cris-Tim, Matache Măcelaru și Alpinia, și mâncăruri gata preparate), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. A treia fișă din BET-XT după BET-FI (ordinea autorului), scrisă pe 3.12.2026 în două sesiuni: cifrele, cu paginile, în un document de lucru privat; fișierul, testele și documentul, aici. Paginile sunt ale fișierelor PDF (versiunile în română), în date/cache/documente-cfh/. În ciuda numelui, nu e un holding: până la 27.11.2026 n-a avut nicio filială (T3 2026, p. 9), deci baza e compania singură peste tot (tipul I), ca la COTE. Din 27.11.2026 e grup (a cumpărat Via Trend Ready Meals și, prin ea, Snack 4U; raportul curent 36/2026): raportul anual pe 2026 va fi consolidat și baza se schimbă atunci. Raportează în lei. La bursă din 26.11.2025 (oferta inițială, 16,50 lei pe acțiune); înainte, SRL, cu situații consolidate pe 2022–2024 (prospectul, scanat, cifrele verificate prin sumă). Ultimul raport: trimestrul III 2026 (19.11.2026). Un singur an cu preț de sfârșit de an (2025), deci fără `istoric`: rândurile 14 și 15 rămân necitite până la al treilea an (hotărârea autorului, 3.12.2026), ca la GREEN.",
+ "nume_in_stiri": [
+  "cris-tim",
+  "cristim",
+  "cris tim"
+ ],
+ "vecini": [
+  "WINE",
+  "BRM"
+ ],
+ "baza": {
+  "1": "compania singură (fără filiale până la 27.11.2026)",
+  "2": "compania singură (fără filiale până la 27.11.2026)",
+  "3": "compania singură (fără filiale până la 27.11.2026)",
+  "4": "compania singură pe 2025; grupul de atunci pe 2022–2024 (cu Eco-Ferm, filiala de lactate vândută în 2024)",
+  "13": "compania singură (fără filiale până la 27.11.2026)",
+  "16": "compania singură (fără filiale până la 27.11.2026)",
+  "18": "compania singură (fără filiale până la 27.11.2026)",
+  "19": "compania singură (fără filiale până la 27.11.2026)",
+  "20": "compania singură (fără filiale până la 27.11.2026)",
+  "21": "compania singură (fără filiale până la 27.11.2026)",
+  "22": "compania singură (fără filiale până la 27.11.2026)",
+  "24": "compania singură (fără filiale până la 27.11.2026)",
+  "26": "compania singură pe 2025; grupul de atunci pe 2023–2024 (cu Eco-Ferm)",
+  "28": "compania singură (fără filiale până la 27.11.2026)",
+  "29": "compania singură (fără filiale până la 27.11.2026)",
+  "30": "compania singură pe 2025; grupul de atunci pe 2024 (cu Eco-Ferm, până la vânzare)"
+ },
+ "perioade": {
+  "despre": "compania singură, situațiile individuale IFRS-UE, lei; profitul = profitul atribuibil acționarilor (pe 2024, 89.814.268, cu Eco-Ferm, filiala de lactate vândută în 2024 unei firme a familiei, „activități întrerupte”; din activitățile continue, 84.682.246; RA 2025, p. 189–190); veniturile = „Venituri din contracte cu clienții” (fără veniturile financiare, „Alte venituri” și „Alte câștiguri/(pierderi) – net”); profitul din exploatare nu e un rând al firmei: profitul înainte de impozitare + cheltuielile financiare − veniturile financiare, adică EBIT-ul firmei (RA 2025, p. 34: 134.465.508 pe 2025 și 120.436.049 pe 2024, aceleași cifre). Comparativele, din raportul cel mai nou care arată perioada: pe 9 luni 2025, T3 2025 și T3 2026 dau aceleași cifre",
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 63321996,
+   "venit": 829271671,
+   "exploatare": 89912201
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 89814268,
+   "venit": 1120600863,
+   "exploatare": 120436049
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 82595941,
+   "venit": 853071274,
+   "exploatare": 106567046
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 110840072,
+   "venit": 1155626079,
+   "exploatare": 134465508
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 113250592,
+   "venit": 900835267,
+   "exploatare": 143812375
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 444368353,
+  "active": 784904032,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile interimare individuale IFRS-UE, neauditate (bvb.ro, 19.11.2026), p. 38, „Total active”, coloana 30 septembrie 2026; capitalurile proprii, 444.368.353 (p. 38)"
+ },
+ "sursa_perioade": "compania singură: raportul pe trimestrul III 2026, situațiile interimare individuale IFRS-UE, neauditate (bvb.ro, 19.11.2026), p. 38 (capitalurile) și p. 39 (9 luni 2026 și 2025); raportul pe trimestrul III 2025, situațiile interimare IFRS-UE (bvb.ro, 28.11.2025), p. 33 (9 luni 2024); raportul anual 2025, situațiile individuale IFRS-UE, auditate (bvb.ro, 20.04.2026), p. 189–190 (2025 și 2024)",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, compania singură, cu aceleași definiții ca în `perioade`; amortizarea = rândul „Depreciere și amortizare” din contul de profit (același cu ajustarea din fluxul de numerar; cuprinde și drepturile de folosință, IFRS 16); EBITDA = profitul din exploatare + amortizarea (EBITDA-ul firmei: 185,2 mil. pe 2025, RA 2025, p. 34; 184,6 pe 9 luni 2026, raportul curent 33/2026). Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Fiecare perioadă, din raportul cel mai nou care o arată; T1 2025 apare numai în T1 2026 (firma nu era listată).",
+  "baza": "compania singură",
+  "cumulate": {
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 829271671,
+    "exploatare": 89912201,
+    "amortizare": 35039580,
+    "profit": 63321996,
+    "sursa": "raportul pe trimestrul III 2025, situațiile interimare IFRS-UE (bvb.ro, 28.11.2025), p. 33, coloana nouă luni 2024, lei",
+    "pdf": "https://bvb.ro/infocont/infocont25/CFH_20251128180343_CFH-T3-2025-RO.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 1120600863,
+    "exploatare": 120436049,
+    "amortizare": 46379693,
+    "profit": 89814268,
+    "sursa": "raportul anual 2025, situațiile individuale IFRS-UE, auditate (bvb.ro, 20.04.2026), p. 189–190, coloana 2024, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/CFH_20260417171057_RO-Annual-Report-CFH---FY25.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 250542431,
+    "exploatare": 26814140,
+    "amortizare": 12156125,
+    "profit": 20164162,
+    "sursa": "raportul pe trimestrul I 2026, situațiile interimare IFRS-UE (bvb.ro, 15.05.2026), p. 37, coloana trei luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/CFH_20260515173323_1-CFH-T1-2026-Report-RO-V5.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 534265339,
+    "exploatare": 62393128,
+    "amortizare": 23798620,
+    "profit": 47467839,
+    "sursa": "raportul pe semestrul I 2026, situațiile interimare IFRS-UE (bvb.ro, 20.08.2026), p. 39, coloana șase luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/CFH_20260819175155_CFH-Raport-S1-2026-RO.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 853071274,
+    "exploatare": 106567046,
+    "amortizare": 37109594,
+    "profit": 82595941,
+    "sursa": "raportul pe trimestrul III 2026, situațiile interimare IFRS-UE, neauditate (bvb.ro, 19.11.2026), p. 39, coloana nouă luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/CFH_20261118174735_CFH-Raport-T3-2026-ro.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 1155626079,
+    "exploatare": 134465508,
+    "amortizare": 50766378,
+    "profit": 110840072,
+    "sursa": "raportul anual 2025, situațiile individuale IFRS-UE, auditate (bvb.ro, 20.04.2026), p. 189–190, coloana 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/CFH_20260417171057_RO-Annual-Report-CFH---FY25.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 268763218,
+    "exploatare": 37356175,
+    "amortizare": 13321856,
+    "profit": 30896010,
+    "sursa": "raportul pe trimestrul I 2026, situațiile interimare IFRS-UE (bvb.ro, 15.05.2026), p. 37, coloana trei luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/CFH_20260515173323_1-CFH-T1-2026-Report-RO-V5.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 567440359,
+    "exploatare": 83538833,
+    "amortizare": 27121344,
+    "profit": 63565803,
+    "sursa": "raportul pe semestrul I 2026, situațiile interimare IFRS-UE (bvb.ro, 20.08.2026), p. 39, coloana șase luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/CFH_20260819175155_CFH-Raport-S1-2026-RO.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 900835267,
+    "exploatare": 143812375,
+    "amortizare": 40744949,
+    "profit": 113250592,
+    "sursa": "raportul pe trimestrul III 2026, situațiile interimare IFRS-UE, neauditate (bvb.ro, 19.11.2026), p. 39, coloana nouă luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/CFH_20261118174735_CFH-Raport-T3-2026-ro.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 80600000,
+  "sursa": "buletinul lunar BVB (numar-actiuni.json, neschimbat din noiembrie 2025); raportul pe trimestrul III 2026, p. 51: 80.600.000 de acțiuni de 1 leu (SRL transformat în SA pe 15.09.2025, cu 74.684.120 de acțiuni noi din rezerve, fără bani; 5.600.000 noi la oferta din octombrie 2025). Fără acțiuni proprii. Adunarea din 7.12.2026 votează o majorare cu până la 6.630.180 de acțiuni noi, fără drept de preferință (raportul curent 31/2026, p. 2–3)"
+ },
+ "randuri": {
+  "2": {
+   "sursa": "„Venituri din contracte cu clienții”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": 0,
+   "inainte_de_impozit": 126.38,
+   "ce": "profitul înainte de impozit minus banii din exploatare înainte de impozit, 2025: 126,38 − 166,03 (143,86 numerarul net din exploatare + 22,16 impozitul plătit; dobânzile plătite, 16,76, stau la exploatare, deci sunt deja scăzute) = −39,65, deci zero: banii întrec profitul",
+   "sursa": "raportul anual 2025, situațiile individuale IFRS-UE, auditate (bvb.ro, 20.04.2026), p. 189 și 193",
+   "zi": "2025"
+  },
+  "4": {
+   "valori": [
+    1.95,
+    1.05,
+    1.42,
+    1.3
+   ],
+   "ani": "2022–2025: 167,70 / 86,05; 86,30 / 82,43; 127,56 / 89,81; 143,86 / 110,84",
+   "sursa": "numerarul net din exploatare la profitul atribuibil: 2022, prospectul ofertei (octombrie 2025, situațiile consolidate auditate de KPMG, scanat), p. 218; 2023, raportul anual 2025, p. 37; 2024–2025, raportul anual 2025, situațiile individuale IFRS-UE, auditate (bvb.ro, 20.04.2026), p. 193–194. Patru ani, nu cinci: pe 2021, nicio cifră publică (prospectul începe cu 1.01.2022); 4 din 4 peste 1",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "KPMG Audit S.R.L., opinie fără rezerve pe 2025 („imagine fidelă”; aspectul-cheie: recunoașterea veniturilor); tot KPMG pe situațiile consolidate 2022–2024 din prospect; nicio retratare (căutat „retrat” în raportul anual 2025: nimic; pe 2024 se schimbă numai așezarea, activitățile continue și cele întrerupte)",
+   "bine": true,
+   "sursa": "raportul auditorului pe 2025 (bvb.ro, 20.04.2026), p. 1–3; prospectul ofertei, p. 12 și 189",
+   "zi": "2025"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "CFH vinde mezeluri la prețul pieței: nicio autoritate nu-i aprobă venitul"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026"
+  },
+  "16": {
+   "datorii_nete": 105.26,
+   "minoritari": 0,
+   "ebitda_12": 226.11,
+   "sursa": "datoriile nete la 30.09.2026 = creditele (3,50 pe termen lung + 90,62 curente) + leasingul (65,93 + 24,15) − numerarul (78,94) = 105,26; fără leasing, 15,19. EBITDA pe 12 luni = profitul din exploatare 171,71 (143,81 + 134,47 − 106,57) + amortizarea 54,40 (40,74 + 50,77 − 37,11) = 226,11. După achiziția Via Trend din 27.11.2026 (30,25 mil. euro × 5,3434, BNR, 27.11.2026 = 161,7 mil. lei), datoria netă ar fi cam 266,9 mil.: estimare, nu cifră raportată (rapoartele curente 28/2026, p. 2, și 36/2026, p. 1). raportul pe trimestrul III 2026, situațiile interimare IFRS-UE, neauditate (bvb.ro, 19.11.2026), p. 38–39; raportul anual 2025, situațiile individuale IFRS-UE, auditate (bvb.ro, 20.04.2026), p. 189"
+  },
+  "17": {
+   "sursa": "vecinii: producătorii de mâncare și băutură cu marcă proprie de pe piața principală BVB, Purcari (WINE, vinuri) și Bermas (BRM, bere); niciun alt producător de carne listat. Aquila (AQ, distribuție) și Sphera (SFG, restaurante) nu produc. P/E-ul lor, din aceeași sursă ca prima pagină"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16; după achiziția Via Trend, estimat cam 1,1 ani (cu EBITDA-ul Via Trend, 20,7 mil. în medie pe 2023–2025, estimarea conducerii, neauditată)",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 22.4,
+   "ce": "pe 12 luni la 30.09.2026: 171,71 profitul din exploatare / 7,65 dobânzi plătite (4,75 + 16,76 − 13,85)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare IFRS-UE, neauditate (bvb.ro, 19.11.2026), p. 41; raportul anual 2025, situațiile individuale IFRS-UE, auditate (bvb.ro, 20.04.2026), p. 193; raportul pe trimestrul III 2025 (bvb.ro, 28.11.2025), p. 35",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 0.77,
+   "ce": "30.09.2026: 340,54 datorii / 444,37 capitaluri; din datorii, credite 94,13, leasing 90,08, furnizori și alte datorii 110,4",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare IFRS-UE, neauditate (bvb.ro, 19.11.2026), p. 38",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 1.2,
+   "ce": "30.09.2026: 317,02 active curente / 264,56 datorii curente; stocurile (150,9) aproape dublate față de 31.12.2025, carnea cumpărată pe overdraft (p. 52)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare IFRS-UE, neauditate (bvb.ro, 19.11.2026), p. 38",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": 4.0,
+   "ce": "30.09.2026: 6,56 × 0,0668 + 3,26 × 0,2213 + 6,72 × 0,2188 + 1,05 × 1,3049 (capitalul de lucru 52,45, rezultatul reportat 173,69 și profitul din exploatare pe 12 luni 171,71, la activele totale 784,90; capitalurile la datoriile totale)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile interimare IFRS-UE, neauditate (bvb.ro, 19.11.2026), p. 38; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "fără rating de credit al firmei (căutat „rating” pe tot textul raportului anual 2025: numai ratingurile băncilor, BBB+ până la A−, Fitch, și rata de actualizare a leasingului)",
+   "bine": null,
+   "sursa": "raportul anual 2025, situațiile individuale IFRS-UE, auditate (bvb.ro, 20.04.2026), p. 203, 213 și 244",
+   "zi": "3.12.2026"
+  },
+  "24": {
+   "valoare": 100,
+   "cifra": "100% din creditele bancare în euro la 31.12.2025 (36,27 mil. lei), leasingul 99,0% în euro (95,23 din 96,17); fără acoperire („nu utilizează instrumente de acoperire”); expunerea netă în euro, −141,6 mil.; un leu cu 5% mai slab scade profitul net cu 7,46 mil.; creditele au fost trecute în euro în 2022–2023, pentru dobânda mai mică. Moneda firmei e leul; exporturile aduc puțini euro (creanțele în euro, 5,3 din 61,0 mil.). La 30.09.2026, moneda creditelor (94,1 mil., overdraftul pentru carne) nu e scrisă în raport",
+   "sursa": "raportul anual 2025, situațiile individuale IFRS-UE, auditate (bvb.ro, 20.04.2026), p. 240–242; raportul pe trimestrul III 2026 (bvb.ro, 19.11.2026), p. 52",
+   "zi": "31.12.2025"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "numerar_liber": {
+    "2023": 70.37,
+    "2024": 108.41,
+    "2025": 53.3
+   },
+   "dividende_platite": 200.3,
+   "sursa": "numerarul net din exploatare − plățile pentru imobilizări corporale și necorporale: 2023, raportul anual 2025, p. 37 (grupul de atunci, cu Eco-Ferm); 2024–2025, raportul anual 2025, situațiile individuale IFRS-UE, auditate (bvb.ro, 20.04.2026), p. 193–194: +70.370.379, +108.411.954, +53.295.725 lei. Dividendele plătite familiei, ca SRL: 90.298.982 + 75.000.000 + 35.000.000 = 200.298.982 (prospectul, p. 219; raportul anual 2025, p. 37 și 194). Firma n-avea filiale; împrumuturile date firmelor familiei (Rangeglow, Eco-Ferm și celelalte), net, nu sunt scăzute: −14,49 (2023), −15,11 (2024), +264,96 (2025, întoarse la ofertă); cu ele, 467,4 mil. pe trei ani, același punct. Pe 2026 merge invers: −29,97 mil. numerar liber pe 9 luni (raportul pe trimestrul III 2026, p. 41) și 77,59 mil. dividend, plătit cu overdraft",
+   "zi": "2025"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile la 30.09.2026"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1, veniturile ca la rândul 2; profitul din exploatare ca în `perioade` (EBIT-ul firmei): marja urcă din carnea mai ieftină (materiile prime, 55,1% din vânzări în 2025, față de 59,6% în 2024; raportul anual 2025, p. 34)"
+  },
+  "30": {
+   "cifra": "familia Timiș, prin Rangeglow Limited (Cipru; Radu Timiș 51%, Cristina Teodora Timiș 49%), are 65,49%; dividendele pe 2024 și 2025 (75,0 și 35,0 mil., ca SRL) s-au plătit cu numerar liber pozitiv. Pe 2026, dividendul din iunie (77,59 mil., 0,9626 lei pe acțiune) e de 1,4 ori profitul distribuibil pe 2025 (55,4 mil.; restul, 0,2750 lei, din rezervele din profitul pe 2009; raportul curent 21/2026, p. 3), iar numerarul liber pe 9 luni 2026 e −29,97 mil.: anul nu e încheiat, deci nu intră (hotărârea autorului, 3.12.2026: numai anii întregi); se reface la raportul anual pe 2026",
+   "numerar_liber": {
+    "2024": 108.41,
+    "2025": 53.3
+   },
+   "sursa": "numerarul liber, ca la rândul 26; acționarii, raportul pe trimestrul III 2026 (bvb.ro, 19.11.2026), p. 42 și 52; dividendul pe 2025, „Info dividend” bvb.ro și raportul curent 21/2026",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 3.59,
+   "cifra": "3,59% (2.891.266 de acțiuni la persoane fizice, 30.06.2026, după emitent; 4,27% la 28.01.2026, 6,28% la 4.11.2025)",
+   "sursa": "bvb.ro, pagina CFH, „Emitent” (sursa: emitentul, 30.06.2026), citită pe 3.12.2026",
+   "zi": "30.06.2026"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "8": "primul buget al firmei ca listată: pe 2025 nu există buget (firma era SRL; nicio prognoză de profit în prospect), deci nimic de comparat. Bugetul pe 2026 (aprobat de AGOA din 9.03.2026) are numai profitul brut, 146,6 mil.; pentru P/E FWD, profitul net = 146,6 × 0,84 = 123,1 mil. (hotărârea autorului, 3.12.2026; bugete-emitenti.csv)",
+  "9": "niciun buget anterior, deci niciun raport realizat / bugetat (rândul 8)",
+  "10": "fără rating, deci fără prognoza unei agenții; analiștii, necitiți",
+  "12": "cel mai mare proiect, neales: candidatul e „Investalim”, extinderea fabricii din Filipeștii de Pădure (contractată la 374 mil. lei, din care 226 mil. ajutor de stat prin AFIR, din programul național INVESTALIM; redimensionată în 2025 la 420,7 mil.; raportul anual 2025, p. 75), cu primele două obiective, depozitele noi și extinderea depozitului logistic, în funcțiune în prima jumătate a lui 2027 (raportul pe trimestrul III 2026, p. 30); planul inițial, cu termen și cost, din prospect, necăutat",
+  "14": "un singur an cu preț de sfârșit de an (la bursă din 26.11.2025), deci nicio mediană: pe 2025, P/E 13,45 (capitalizarea la 30.12.2025, 18,50 × 80,6 mil. = 1.491,1 mil. lei, la profitul pe 2025, 110,84 mil.); acum 24,61, adică 1,83 ×, ar da −1. Rămâne necitit până la al treilea an cu preț (hotărârea autorului, 3.12.2026)",
+  "15": "un singur an cu preț de sfârșit de an, deci nicio mediană: pe 2025, P/BV 3,64 (1.491,1 / 409,16 mil. lei capitalurile); acum 7,84, adică 2,15 ×, ar da −1. Rămâne necitit până la al treilea an cu preț (hotărârea autorului, 3.12.2026)",
+  "27": "o singură plată în „Info dividend” bvb.ro (0,9626 lei pe 2025, ex 5.06.2026), deci fără media celor 3 ani dinainte; dividendele plătite familiei ca SRL (28,1 mil. pe 2022, 90,3 pe 2023, 75,0 pe 2024; prospectul, p. 219; raportul anual 2025, p. 37) nu sunt pe bvb.ro"
+ }
+}

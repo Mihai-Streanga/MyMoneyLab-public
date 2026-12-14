@@ -1,0 +1,3563 @@
+{
+ "sursa": [
+  "https://bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s={simbol}",
+  "https://bvb.ro/Bilanturi/{simbol}/{simbol}_S_{an}.pdf"
+ ],
+ "citit": "2026-11-22",
+ "nota": "Lei; situațiile individuale; profitul net pe semestrul I, cu semn, și cel din anul trecut, din același formular. Ziua = cel mai vechi rând „semestrial «an»” din „Documente”. Regula: profit_12_luni.py.",
+ "semestre": [
+  {
+   "simbol": "ALR",
+   "an": 2016,
+   "profit_s1": "39078218",
+   "profit_s1_anul_trecut": "67765457",
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_S_2016.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2017,
+   "profit_s1": "155950531",
+   "profit_s1_anul_trecut": "39078218",
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_S_2017.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2018,
+   "profit_s1": "161168707",
+   "profit_s1_anul_trecut": "155950531",
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_S_2018.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2019,
+   "profit_s1": "-1480764",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_S_2019.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2020,
+   "profit_s1": "211771691",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_S_2020.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2021,
+   "profit_s1": "-27582032",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_S_2021.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2022,
+   "profit_s1": "713737",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_S_2022.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2023,
+   "profit_s1": "-151211850",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_S_2023.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2024,
+   "profit_s1": "-2053166",
+   "profit_s1_anul_trecut": "-151211850",
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_S_2024.pdf"
+  },
+  {
+   "simbol": "ALR",
+   "an": 2025,
+   "profit_s1": "33539358",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/ALR/ALR_S_2025.pdf"
+  },
+  {
+   "simbol": "AQ",
+   "an": 2022,
+   "profit_s1": "29054382",
+   "profit_s1_anul_trecut": "20469082",
+   "pdf": "https://bvb.ro/Bilanturi/AQ/AQ_S_2022.pdf"
+  },
+  {
+   "simbol": "AQ",
+   "an": 2023,
+   "profit_s1": "36696535",
+   "profit_s1_anul_trecut": "29054382",
+   "pdf": "https://bvb.ro/Bilanturi/AQ/AQ_S_2023.pdf"
+  },
+  {
+   "simbol": "AQ",
+   "an": 2024,
+   "profit_s1": "28211858",
+   "profit_s1_anul_trecut": "36696535",
+   "pdf": "https://bvb.ro/Bilanturi/AQ/AQ_S_2024.pdf"
+  },
+  {
+   "simbol": "AQ",
+   "an": 2025,
+   "profit_s1": "23476089",
+   "profit_s1_anul_trecut": "28211858",
+   "pdf": "https://bvb.ro/Bilanturi/AQ/AQ_S_2025.pdf"
+  },
+  {
+   "simbol": "AROBS",
+   "an": 2024,
+   "profit_s1": "19158196",
+   "profit_s1_anul_trecut": "14933719",
+   "pdf": "https://bvb.ro/Bilanturi/AROBS/AROBS_S_2024.pdf"
+  },
+  {
+   "simbol": "AROBS",
+   "an": 2025,
+   "profit_s1": "22955049",
+   "profit_s1_anul_trecut": "19158196",
+   "pdf": "https://bvb.ro/Bilanturi/AROBS/AROBS_S_2025.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2016,
+   "profit_s1": "16441619",
+   "profit_s1_anul_trecut": "15258967",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_S_2016.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2017,
+   "profit_s1": "19196195",
+   "profit_s1_anul_trecut": "16441619",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_S_2017.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2018,
+   "profit_s1": "20103047",
+   "profit_s1_anul_trecut": "19196195",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_S_2018.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2019,
+   "profit_s1": "22319076",
+   "profit_s1_anul_trecut": "20103047",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_S_2019.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2020,
+   "profit_s1": "19145254",
+   "profit_s1_anul_trecut": "22319076",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_S_2020.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2021,
+   "profit_s1": "19330692",
+   "profit_s1_anul_trecut": "19145254",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_S_2021.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2022,
+   "profit_s1": "23159057",
+   "profit_s1_anul_trecut": "19330692",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_S_2022.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2023,
+   "profit_s1": "62002313",
+   "profit_s1_anul_trecut": "23159057",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_S_2023.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2024,
+   "profit_s1": "74194030",
+   "profit_s1_anul_trecut": "62002313",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_S_2024.pdf"
+  },
+  {
+   "simbol": "ATB",
+   "an": 2025,
+   "profit_s1": "59123795",
+   "profit_s1_anul_trecut": "74194030",
+   "pdf": "https://bvb.ro/Bilanturi/ATB/ATB_S_2025.pdf"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2019,
+   "profit_s1": "-74373",
+   "profit_s1_anul_trecut": "-1042931",
+   "pdf": "https://bvb.ro/Bilanturi/BNET/BNET_S_2019.pdf"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2020,
+   "profit_s1": "485235",
+   "profit_s1_anul_trecut": "-74373",
+   "pdf": "https://bvb.ro/Bilanturi/BNET/BNET_S_2020.pdf"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2021,
+   "profit_s1": "2023984",
+   "profit_s1_anul_trecut": "923052",
+   "pdf": "https://bvb.ro/Bilanturi/BNET/BNET_S_2021.pdf"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2022,
+   "profit_s1": "4774251",
+   "profit_s1_anul_trecut": "2023984",
+   "pdf": "https://bvb.ro/Bilanturi/BNET/BNET_S_2022.pdf"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2023,
+   "profit_s1": "-3791084",
+   "profit_s1_anul_trecut": "4774251",
+   "pdf": "https://bvb.ro/Bilanturi/BNET/BNET_S_2023.pdf"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2024,
+   "profit_s1": "3467950",
+   "profit_s1_anul_trecut": "-3791084",
+   "pdf": "https://bvb.ro/Bilanturi/BNET/BNET_S_2024.pdf"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2025,
+   "profit_s1": "-6010382",
+   "profit_s1_anul_trecut": "3467950",
+   "pdf": "https://bvb.ro/Bilanturi/BNET/BNET_S_2025.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2016,
+   "profit_s1": "-1097143",
+   "profit_s1_anul_trecut": "-27958",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_S_2016.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2018,
+   "profit_s1": "1183874",
+   "profit_s1_anul_trecut": "929801",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_S_2018.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2019,
+   "profit_s1": "8675434",
+   "profit_s1_anul_trecut": "1183874",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_S_2019.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2021,
+   "profit_s1": "14799997",
+   "profit_s1_anul_trecut": "-6424943",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_S_2021.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2022,
+   "profit_s1": "-5896053",
+   "profit_s1_anul_trecut": "14799997",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_S_2022.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2023,
+   "profit_s1": "-4130842",
+   "profit_s1_anul_trecut": "-5896053",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_S_2023.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2024,
+   "profit_s1": "1134255",
+   "profit_s1_anul_trecut": "-4130842",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_S_2024.pdf"
+  },
+  {
+   "simbol": "BRK",
+   "an": 2025,
+   "profit_s1": "286225",
+   "profit_s1_anul_trecut": "1134255",
+   "pdf": "https://bvb.ro/Bilanturi/BRK/BRK_S_2025.pdf"
+  },
+  {
+   "simbol": "BVB",
+   "an": 2017,
+   "profit_s1": "5144583",
+   "profit_s1_anul_trecut": "2610924",
+   "pdf": "https://bvb.ro/Bilanturi/BVB/BVB_S_2017.pdf"
+  },
+  {
+   "simbol": "BVB",
+   "an": 2018,
+   "profit_s1": "6861427",
+   "profit_s1_anul_trecut": "5144583",
+   "pdf": "https://bvb.ro/Bilanturi/BVB/BVB_S_2018.pdf"
+  },
+  {
+   "simbol": "BVB",
+   "an": 2019,
+   "profit_s1": "4365238",
+   "profit_s1_anul_trecut": "6861427",
+   "pdf": "https://bvb.ro/Bilanturi/BVB/BVB_S_2019.pdf"
+  },
+  {
+   "simbol": "BVB",
+   "an": 2021,
+   "profit_s1": "3573925",
+   "profit_s1_anul_trecut": "5352001",
+   "pdf": "https://bvb.ro/Bilanturi/BVB/BVB_S_2021.pdf"
+  },
+  {
+   "simbol": "BVB",
+   "an": 2022,
+   "profit_s1": "9097273",
+   "profit_s1_anul_trecut": "3573925",
+   "pdf": "https://bvb.ro/Bilanturi/BVB/BVB_S_2022.pdf"
+  },
+  {
+   "simbol": "BVB",
+   "an": 2023,
+   "profit_s1": "3722278",
+   "profit_s1_anul_trecut": "9097273",
+   "pdf": "https://bvb.ro/Bilanturi/BVB/BVB_S_2023.pdf"
+  },
+  {
+   "simbol": "BVB",
+   "an": 2024,
+   "profit_s1": "8949571",
+   "profit_s1_anul_trecut": "3722278",
+   "pdf": "https://bvb.ro/Bilanturi/BVB/BVB_S_2024.pdf"
+  },
+  {
+   "simbol": "BVB",
+   "an": 2025,
+   "profit_s1": "659645",
+   "profit_s1_anul_trecut": "8949571",
+   "pdf": "https://bvb.ro/Bilanturi/BVB/BVB_S_2025.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2016,
+   "profit_s1": "35641426",
+   "profit_s1_anul_trecut": "18633878",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_S_2016.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2017,
+   "profit_s1": "22018381",
+   "profit_s1_anul_trecut": "35641426",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_S_2017.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2018,
+   "profit_s1": "26238288",
+   "profit_s1_anul_trecut": "22018381",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_S_2018.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2019,
+   "profit_s1": "23749513",
+   "profit_s1_anul_trecut": "26238288",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_S_2019.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2020,
+   "profit_s1": "-4055067",
+   "profit_s1_anul_trecut": "23749513",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_S_2020.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2021,
+   "profit_s1": "17422664",
+   "profit_s1_anul_trecut": "-4055067",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_S_2021.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2022,
+   "profit_s1": "4651916",
+   "profit_s1_anul_trecut": "17422664",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_S_2022.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2023,
+   "profit_s1": "9240773",
+   "profit_s1_anul_trecut": "4651916",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_S_2023.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2024,
+   "profit_s1": "4865609",
+   "profit_s1_anul_trecut": "9240773",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_S_2024.pdf"
+  },
+  {
+   "simbol": "CMP",
+   "an": 2025,
+   "profit_s1": "-4426813",
+   "profit_s1_anul_trecut": "4864609",
+   "pdf": "https://bvb.ro/Bilanturi/CMP/CMP_S_2025.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2016,
+   "profit_s1": "37044715",
+   "profit_s1_anul_trecut": "35076823",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_S_2016.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2017,
+   "profit_s1": "40394205",
+   "profit_s1_anul_trecut": "37044715",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_S_2017.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2018,
+   "profit_s1": "21625612",
+   "profit_s1_anul_trecut": "40394205",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_S_2018.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2019,
+   "profit_s1": "31180013",
+   "profit_s1_anul_trecut": "21625612",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_S_2019.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2020,
+   "profit_s1": "31781915",
+   "profit_s1_anul_trecut": "31180013",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_S_2020.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2021,
+   "profit_s1": "27320803",
+   "profit_s1_anul_trecut": "31781915",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_S_2021.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2022,
+   "profit_s1": "34108941",
+   "profit_s1_anul_trecut": "27320803",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_S_2022.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2023,
+   "profit_s1": "29482139",
+   "profit_s1_anul_trecut": "34108941",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_S_2023.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2024,
+   "profit_s1": "25691384",
+   "profit_s1_anul_trecut": "29482139",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_S_2024.pdf"
+  },
+  {
+   "simbol": "COTE",
+   "an": 2025,
+   "profit_s1": "22568368",
+   "profit_s1_anul_trecut": "25691384",
+   "pdf": "https://bvb.ro/Bilanturi/COTE/COTE_S_2025.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2017,
+   "profit_s1": "297861096",
+   "profit_s1_anul_trecut": "362896162",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_S_2017.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2018,
+   "profit_s1": "301497132",
+   "profit_s1_anul_trecut": "285874096",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_S_2018.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2019,
+   "profit_s1": "255920473",
+   "profit_s1_anul_trecut": "301497132",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_S_2019.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2020,
+   "profit_s1": "194505547",
+   "profit_s1_anul_trecut": "255920473",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_S_2020.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2021,
+   "profit_s1": "326493320",
+   "profit_s1_anul_trecut": "194505547",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_S_2021.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2022,
+   "profit_s1": "10409101",
+   "profit_s1_anul_trecut": "326493320",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_S_2022.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2023,
+   "profit_s1": "13442773",
+   "profit_s1_anul_trecut": "10409101",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_S_2023.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2024,
+   "profit_s1": "64394272",
+   "profit_s1_anul_trecut": "13442773",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_S_2024.pdf"
+  },
+  {
+   "simbol": "EL",
+   "an": 2025,
+   "profit_s1": "122456411",
+   "profit_s1_anul_trecut": "64394272",
+   "pdf": "https://bvb.ro/Bilanturi/EL/EL_S_2025.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2016,
+   "profit_s1": "9141666",
+   "profit_s1_anul_trecut": "5764893",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_S_2016.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2017,
+   "profit_s1": "7099455",
+   "profit_s1_anul_trecut": "9141666",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_S_2017.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2018,
+   "profit_s1": "4101660",
+   "profit_s1_anul_trecut": "7099455",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_S_2018.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2019,
+   "profit_s1": "3651952",
+   "profit_s1_anul_trecut": "4101660",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_S_2019.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2020,
+   "profit_s1": "-9457604",
+   "profit_s1_anul_trecut": "3651952",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_S_2020.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2021,
+   "profit_s1": "870417",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_S_2021.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2022,
+   "profit_s1": "-5353281",
+   "profit_s1_anul_trecut": "870417",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_S_2022.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2023,
+   "profit_s1": "-5001571",
+   "profit_s1_anul_trecut": "-5353281",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_S_2023.pdf"
+  },
+  {
+   "simbol": "ELGS",
+   "an": 2024,
+   "profit_s1": "-6165319",
+   "profit_s1_anul_trecut": "-5001571",
+   "pdf": "https://bvb.ro/Bilanturi/ELGS/ELGS_S_2024.pdf"
+  },
+  {
+   "simbol": "EVER",
+   "an": 2017,
+   "profit_s1": "72222054",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/SIF2/SIF2_S_2017.pdf"
+  },
+  {
+   "simbol": "EVER",
+   "an": 2018,
+   "profit_s1": "53659801",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/SIF2/SIF2_S_2018.pdf"
+  },
+  {
+   "simbol": "EVER",
+   "an": 2019,
+   "profit_s1": "102630537",
+   "profit_s1_anul_trecut": "53659801",
+   "pdf": "https://bvb.ro/Bilanturi/SIF2/SIF2_S_2019.pdf"
+  },
+  {
+   "simbol": "EVER",
+   "an": 2021,
+   "profit_s1": "48882137",
+   "profit_s1_anul_trecut": "-19552691",
+   "pdf": "https://bvb.ro/Bilanturi/EVER/EVER_S_2021.pdf"
+  },
+  {
+   "simbol": "EVER",
+   "an": 2022,
+   "profit_s1": "54196318",
+   "profit_s1_anul_trecut": "48882137",
+   "pdf": "https://bvb.ro/Bilanturi/EVER/EVER_S_2022.pdf"
+  },
+  {
+   "simbol": "EVER",
+   "an": 2023,
+   "profit_s1": "26236041",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/EVER/EVER_S_2023.pdf"
+  },
+  {
+   "simbol": "EVER",
+   "an": 2024,
+   "profit_s1": "122524102",
+   "profit_s1_anul_trecut": "26236041",
+   "pdf": "https://bvb.ro/Bilanturi/EVER/EVER_S_2024.pdf"
+  },
+  {
+   "simbol": "H2O",
+   "an": 2023,
+   "profit_s1": "3927378697",
+   "profit_s1_anul_trecut": "2637829826",
+   "pdf": "https://bvb.ro/Bilanturi/H2O/H2O_S_2023.pdf"
+  },
+  {
+   "simbol": "H2O",
+   "an": 2024,
+   "profit_s1": "2668426605",
+   "profit_s1_anul_trecut": "3927378697",
+   "pdf": "https://bvb.ro/Bilanturi/H2O/H2O_S_2024.pdf"
+  },
+  {
+   "simbol": "H2O",
+   "an": 2025,
+   "profit_s1": "1570290337",
+   "profit_s1_anul_trecut": "2668426605",
+   "pdf": "https://bvb.ro/Bilanturi/H2O/H2O_S_2025.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2016,
+   "profit_s1": "13744785",
+   "profit_s1_anul_trecut": "7068761",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_S_2016.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2017,
+   "profit_s1": "12236773",
+   "profit_s1_anul_trecut": "13744785",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_S_2017.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2018,
+   "profit_s1": "722249",
+   "profit_s1_anul_trecut": "12236773",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_S_2018.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2019,
+   "profit_s1": "16641068",
+   "profit_s1_anul_trecut": "722249",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_S_2019.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2020,
+   "profit_s1": "8813822",
+   "profit_s1_anul_trecut": "16641068",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_S_2020.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2021,
+   "profit_s1": "-8574820",
+   "profit_s1_anul_trecut": "8813822",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_S_2021.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2022,
+   "profit_s1": "197386",
+   "profit_s1_anul_trecut": "-8574820",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_S_2022.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2023,
+   "profit_s1": "37323644",
+   "profit_s1_anul_trecut": "197386",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_S_2023.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2024,
+   "profit_s1": "19223587",
+   "profit_s1_anul_trecut": "37323644",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_S_2024.pdf"
+  },
+  {
+   "simbol": "IMP",
+   "an": 2025,
+   "profit_s1": "58397558",
+   "profit_s1_anul_trecut": "19223587",
+   "pdf": "https://bvb.ro/Bilanturi/IMP/IMP_S_2025.pdf"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2017,
+   "profit_s1": "39351637",
+   "profit_s1_anul_trecut": "41922561",
+   "pdf": "https://bvb.ro/Bilanturi/SIF5/SIF5_S_2017.pdf"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2018,
+   "profit_s1": "70377361",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/SIF5/SIF5_S_2018.pdf"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2019,
+   "profit_s1": "114284690",
+   "profit_s1_anul_trecut": "70377361",
+   "pdf": "https://bvb.ro/Bilanturi/SIF5/SIF5_S_2019.pdf"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2021,
+   "profit_s1": "27493387",
+   "profit_s1_anul_trecut": "27093391",
+   "pdf": "https://bvb.ro/Bilanturi/SIF5/SIF5_S_2021.pdf"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2022,
+   "profit_s1": "143978801",
+   "profit_s1_anul_trecut": "27493387",
+   "pdf": "https://bvb.ro/Bilanturi/SIF5/SIF5_S_2022.pdf"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2023,
+   "profit_s1": "18434626",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/SIF5/SIF5_S_2023.pdf"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2024,
+   "profit_s1": "104695482",
+   "profit_s1_anul_trecut": "18434626",
+   "pdf": "https://bvb.ro/Bilanturi/INFINITY/INFINITY_S_2024.pdf"
+  },
+  {
+   "simbol": "INFINITY",
+   "an": 2025,
+   "profit_s1": "102466701",
+   "profit_s1_anul_trecut": "104695482",
+   "pdf": "https://bvb.ro/Bilanturi/INFINITY/INFINITY_S_2025.pdf"
+  },
+  {
+   "simbol": "LION",
+   "an": 2018,
+   "profit_s1": "50790433",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/SIF1/SIF1_S_2018.pdf"
+  },
+  {
+   "simbol": "LION",
+   "an": 2019,
+   "profit_s1": "107445150",
+   "profit_s1_anul_trecut": "50790433",
+   "pdf": "https://bvb.ro/Bilanturi/SIF1/SIF1_S_2019.pdf"
+  },
+  {
+   "simbol": "LION",
+   "an": 2021,
+   "profit_s1": "216932860",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/SIF1/SIF1_S_2021.pdf"
+  },
+  {
+   "simbol": "LION",
+   "an": 2022,
+   "profit_s1": "12381922",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/SIF1/SIF1_S_2022.pdf"
+  },
+  {
+   "simbol": "LION",
+   "an": 2023,
+   "profit_s1": "118294339",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/LION/LION_S_2023.pdf"
+  },
+  {
+   "simbol": "LION",
+   "an": 2024,
+   "profit_s1": "121064299",
+   "profit_s1_anul_trecut": "118294339",
+   "pdf": "https://bvb.ro/Bilanturi/LION/LION_S_2024.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2017,
+   "profit_s1": "13126063",
+   "profit_s1_anul_trecut": "59900974",
+   "pdf": "https://bvb.ro/Bilanturi/SIF4/SIF4_S_2017.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2018,
+   "profit_s1": "34094656",
+   "profit_s1_anul_trecut": "13126063",
+   "pdf": "https://bvb.ro/Bilanturi/SIF4/SIF4_S_2018.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2019,
+   "profit_s1": "61199852",
+   "profit_s1_anul_trecut": "34094656",
+   "pdf": "https://bvb.ro/Bilanturi/SIF4/SIF4_S_2019.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2021,
+   "profit_s1": "163674191",
+   "profit_s1_anul_trecut": "-16649656",
+   "pdf": "https://bvb.ro/Bilanturi/SIF4/SIF4_S_2021.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2022,
+   "profit_s1": "-69162689",
+   "profit_s1_anul_trecut": "163674191",
+   "pdf": "https://bvb.ro/Bilanturi/SIF4/SIF4_S_2022.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2023,
+   "profit_s1": "43038083",
+   "profit_s1_anul_trecut": "-69162689",
+   "pdf": "https://bvb.ro/Bilanturi/SIF4/SIF4_S_2023.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2024,
+   "profit_s1": "71593488",
+   "profit_s1_anul_trecut": "43038083",
+   "pdf": "https://bvb.ro/Bilanturi/SIF4/SIF4_S_2024.pdf"
+  },
+  {
+   "simbol": "LONG",
+   "an": 2025,
+   "profit_s1": "108488607",
+   "profit_s1_anul_trecut": "71593488",
+   "pdf": "https://bvb.ro/Bilanturi/LONG/LONG_S_2025.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2017,
+   "profit_s1": "1767994",
+   "profit_s1_anul_trecut": "94390",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_S_2017.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2018,
+   "profit_s1": "-183737",
+   "profit_s1_anul_trecut": "1767994",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_S_2018.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2019,
+   "profit_s1": "4006749",
+   "profit_s1_anul_trecut": "-183737",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_S_2019.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2020,
+   "profit_s1": "4656790",
+   "profit_s1_anul_trecut": "4006749",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_S_2020.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2021,
+   "profit_s1": "37660090",
+   "profit_s1_anul_trecut": "4656790",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_S_2021.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2022,
+   "profit_s1": "12211068",
+   "profit_s1_anul_trecut": "37660090",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_S_2022.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2023,
+   "profit_s1": "-9056309",
+   "profit_s1_anul_trecut": "12211068",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_S_2023.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2024,
+   "profit_s1": "1176238",
+   "profit_s1_anul_trecut": "-9056309",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_S_2024.pdf"
+  },
+  {
+   "simbol": "M",
+   "an": 2025,
+   "profit_s1": "-11857110",
+   "profit_s1_anul_trecut": "1176238",
+   "pdf": "https://bvb.ro/Bilanturi/M/M_S_2025.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2016,
+   "profit_s1": "14558228",
+   "profit_s1_anul_trecut": "10290581",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_S_2016.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2017,
+   "profit_s1": "11417199",
+   "profit_s1_anul_trecut": "14558228",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_S_2017.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2018,
+   "profit_s1": "-1072575",
+   "profit_s1_anul_trecut": "11417199",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_S_2018.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2019,
+   "profit_s1": "4611125",
+   "profit_s1_anul_trecut": "-1072575",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_S_2019.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2020,
+   "profit_s1": "7600017",
+   "profit_s1_anul_trecut": "4611125",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_S_2020.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2021,
+   "profit_s1": "9739150",
+   "profit_s1_anul_trecut": "7600017",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_S_2021.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2022,
+   "profit_s1": "17805942",
+   "profit_s1_anul_trecut": "9739150",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_S_2022.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2023,
+   "profit_s1": "25385049",
+   "profit_s1_anul_trecut": "17805942",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_S_2023.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2024,
+   "profit_s1": "36233205",
+   "profit_s1_anul_trecut": "25385049",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_S_2024.pdf"
+  },
+  {
+   "simbol": "OIL",
+   "an": 2025,
+   "profit_s1": "12794659",
+   "profit_s1_anul_trecut": "36233205",
+   "pdf": "https://bvb.ro/Bilanturi/OIL/OIL_S_2025.pdf"
+  },
+  {
+   "simbol": "ONE",
+   "an": 2022,
+   "profit_s1": "46075910",
+   "profit_s1_anul_trecut": "26302682",
+   "pdf": "https://bvb.ro/Bilanturi/ONE/ONE_S_2022.pdf"
+  },
+  {
+   "simbol": "ONE",
+   "an": 2023,
+   "profit_s1": "16899806",
+   "profit_s1_anul_trecut": "46075910",
+   "pdf": "https://bvb.ro/Bilanturi/ONE/ONE_S_2023.pdf"
+  },
+  {
+   "simbol": "ONE",
+   "an": 2024,
+   "profit_s1": "74215539",
+   "profit_s1_anul_trecut": "16899806",
+   "pdf": "https://bvb.ro/Bilanturi/ONE/ONE_S_2024.pdf"
+  },
+  {
+   "simbol": "ONE",
+   "an": 2025,
+   "profit_s1": "190930205",
+   "profit_s1_anul_trecut": "74215539",
+   "pdf": "https://bvb.ro/Bilanturi/ONE/ONE_S_2025.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2016,
+   "profit_s1": "-3032764",
+   "profit_s1_anul_trecut": "-1820580",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_S_2016.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2017,
+   "profit_s1": "-619721",
+   "profit_s1_anul_trecut": "-3032764",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_S_2017.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2018,
+   "profit_s1": "4035658",
+   "profit_s1_anul_trecut": "-619721",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_S_2018.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2019,
+   "profit_s1": "6848548",
+   "profit_s1_anul_trecut": "4035658",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_S_2019.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2020,
+   "profit_s1": "2600556",
+   "profit_s1_anul_trecut": "6848548",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_S_2020.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2021,
+   "profit_s1": "1284141",
+   "profit_s1_anul_trecut": "2600556",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_S_2021.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2022,
+   "profit_s1": "-564707",
+   "profit_s1_anul_trecut": "1284141",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_S_2022.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2023,
+   "profit_s1": "6447842",
+   "profit_s1_anul_trecut": "-564707",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_S_2023.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2024,
+   "profit_s1": "4126252",
+   "profit_s1_anul_trecut": "6447842",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_S_2024.pdf"
+  },
+  {
+   "simbol": "PTR",
+   "an": 2025,
+   "profit_s1": "1694985",
+   "profit_s1_anul_trecut": "4126252",
+   "pdf": "https://bvb.ro/Bilanturi/PTR/PTR_S_2025.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2016,
+   "profit_s1": "2299554",
+   "profit_s1_anul_trecut": "7737945",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_S_2016.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2017,
+   "profit_s1": "1802807",
+   "profit_s1_anul_trecut": "2299554",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_S_2017.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2018,
+   "profit_s1": "5239620",
+   "profit_s1_anul_trecut": "1802807",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_S_2018.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2019,
+   "profit_s1": "25427",
+   "profit_s1_anul_trecut": "5239620",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_S_2019.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2020,
+   "profit_s1": "-35941",
+   "profit_s1_anul_trecut": "25427",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_S_2020.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2021,
+   "profit_s1": "3270977",
+   "profit_s1_anul_trecut": "-35941",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_S_2021.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2022,
+   "profit_s1": "4058675",
+   "profit_s1_anul_trecut": "3270977",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_S_2022.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2023,
+   "profit_s1": "5220906",
+   "profit_s1_anul_trecut": "4058675",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_S_2023.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2024,
+   "profit_s1": "-2582090",
+   "profit_s1_anul_trecut": "5220906",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_S_2024.pdf"
+  },
+  {
+   "simbol": "ROCE",
+   "an": 2025,
+   "profit_s1": "-4763200",
+   "profit_s1_anul_trecut": "-2518589",
+   "pdf": "https://bvb.ro/Bilanturi/ROCE/ROCE_S_2025.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2016,
+   "profit_s1": "142866645",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_S_2016.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2017,
+   "profit_s1": "171150855",
+   "profit_s1_anul_trecut": "142866645",
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_S_2017.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2018,
+   "profit_s1": "-61687886",
+   "profit_s1_anul_trecut": "171150855",
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_S_2018.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2019,
+   "profit_s1": "-138211518",
+   "profit_s1_anul_trecut": "-61687886",
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_S_2019.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2020,
+   "profit_s1": "-592114118",
+   "profit_s1_anul_trecut": "-138211518",
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_S_2020.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2021,
+   "profit_s1": "-256401130",
+   "profit_s1_anul_trecut": "-592114118",
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_S_2021.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2022,
+   "profit_s1": "94960746",
+   "profit_s1_anul_trecut": "-256401130",
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_S_2022.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2023,
+   "profit_s1": "-243447195",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_S_2023.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2024,
+   "profit_s1": "-501964934",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_S_2024.pdf"
+  },
+  {
+   "simbol": "RRC",
+   "an": 2025,
+   "profit_s1": "133649636",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/RRC/RRC_S_2025.pdf"
+  },
+  {
+   "simbol": "SAFE",
+   "an": 2024,
+   "profit_s1": "6150583",
+   "profit_s1_anul_trecut": "3886214",
+   "pdf": "https://bvb.ro/Bilanturi/SAFE/SAFE_S_2024.pdf"
+  },
+  {
+   "simbol": "SAFE",
+   "an": 2025,
+   "profit_s1": "6023001",
+   "profit_s1_anul_trecut": "6150583",
+   "pdf": "https://bvb.ro/Bilanturi/SAFE/SAFE_S_2025.pdf"
+  },
+  {
+   "simbol": "SFG",
+   "an": 2019,
+   "profit_s1": "49582494",
+   "profit_s1_anul_trecut": "60919515",
+   "pdf": "https://bvb.ro/Bilanturi/SFG/SFG_S_2019.pdf"
+  },
+  {
+   "simbol": "SFG",
+   "an": 2021,
+   "profit_s1": "36520147",
+   "profit_s1_anul_trecut": "-2613200",
+   "pdf": "https://bvb.ro/Bilanturi/SFG/SFG_S_2021.pdf"
+  },
+  {
+   "simbol": "SFG",
+   "an": 2022,
+   "profit_s1": "48521925",
+   "profit_s1_anul_trecut": "36520147",
+   "pdf": "https://bvb.ro/Bilanturi/SFG/SFG_S_2022.pdf"
+  },
+  {
+   "simbol": "SFG",
+   "an": 2023,
+   "profit_s1": "72326267",
+   "profit_s1_anul_trecut": "48521925",
+   "pdf": "https://bvb.ro/Bilanturi/SFG/SFG_S_2023.pdf"
+  },
+  {
+   "simbol": "SFG",
+   "an": 2024,
+   "profit_s1": "92431838",
+   "profit_s1_anul_trecut": "72326267",
+   "pdf": "https://bvb.ro/Bilanturi/SFG/SFG_S_2024.pdf"
+  },
+  {
+   "simbol": "SFG",
+   "an": 2025,
+   "profit_s1": "104124440",
+   "profit_s1_anul_trecut": "92431838",
+   "pdf": "https://bvb.ro/Bilanturi/SFG/SFG_S_2025.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2016,
+   "profit_s1": "615267959",
+   "profit_s1_anul_trecut": "766609592",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_S_2016.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2017,
+   "profit_s1": "867959030",
+   "profit_s1_anul_trecut": "615267959",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_S_2017.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2018,
+   "profit_s1": "815080307",
+   "profit_s1_anul_trecut": "886938574",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_S_2018.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2019,
+   "profit_s1": "965123752",
+   "profit_s1_anul_trecut": "800220190",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_S_2019.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2020,
+   "profit_s1": "812233275",
+   "profit_s1_anul_trecut": "965123752",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_S_2020.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2021,
+   "profit_s1": "799702683",
+   "profit_s1_anul_trecut": "812233275",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_S_2021.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2022,
+   "profit_s1": "1740227357",
+   "profit_s1_anul_trecut": "799702683",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_S_2022.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2023,
+   "profit_s1": "1558264041",
+   "profit_s1_anul_trecut": "1740227357",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_S_2023.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2024,
+   "profit_s1": "1818452639",
+   "profit_s1_anul_trecut": "1558264041",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_S_2024.pdf"
+  },
+  {
+   "simbol": "SNG",
+   "an": 2025,
+   "profit_s1": "1641102344",
+   "profit_s1_anul_trecut": "1818452639",
+   "pdf": "https://bvb.ro/Bilanturi/SNG/SNG_S_2025.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2017,
+   "profit_s1": "133779952",
+   "profit_s1_anul_trecut": "1735567",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_S_2017.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2018,
+   "profit_s1": "182314406",
+   "profit_s1_anul_trecut": "157262059",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_S_2018.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2019,
+   "profit_s1": "290661299",
+   "profit_s1_anul_trecut": "182314406",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_S_2019.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2020,
+   "profit_s1": "343222447",
+   "profit_s1_anul_trecut": "290661299",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_S_2020.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2021,
+   "profit_s1": "385392529",
+   "profit_s1_anul_trecut": "343222447",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_S_2021.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2022,
+   "profit_s1": "1220792209",
+   "profit_s1_anul_trecut": "385392529",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_S_2022.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2023,
+   "profit_s1": "1288781046",
+   "profit_s1_anul_trecut": "1220792209",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_S_2023.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2024,
+   "profit_s1": "843135306",
+   "profit_s1_anul_trecut": "1288781046",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_S_2024.pdf"
+  },
+  {
+   "simbol": "SNN",
+   "an": 2025,
+   "profit_s1": "866667110",
+   "profit_s1_anul_trecut": "843135306",
+   "pdf": "https://bvb.ro/Bilanturi/SNN/SNN_S_2025.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2016,
+   "profit_s1": "633415210",
+   "profit_s1_anul_trecut": "1408275702",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_S_2016.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2017,
+   "profit_s1": "1609369622",
+   "profit_s1_anul_trecut": "633415210",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_S_2017.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2018,
+   "profit_s1": "1441912814",
+   "profit_s1_anul_trecut": "1609369622",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_S_2018.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2019,
+   "profit_s1": "2221249133",
+   "profit_s1_anul_trecut": "1441912814",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_S_2019.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2020,
+   "profit_s1": "1306828827",
+   "profit_s1_anul_trecut": "2221249133",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_S_2020.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2021,
+   "profit_s1": "1190051552",
+   "profit_s1_anul_trecut": "1306828827",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_S_2021.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2022,
+   "profit_s1": "5203323393",
+   "profit_s1_anul_trecut": "1190051552",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_S_2022.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2023,
+   "profit_s1": "1337882038",
+   "profit_s1_anul_trecut": "5203323393",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_S_2023.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2024,
+   "profit_s1": "3092202507",
+   "profit_s1_anul_trecut": "1337882038",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_S_2024.pdf"
+  },
+  {
+   "simbol": "SNP",
+   "an": 2025,
+   "profit_s1": "2132007210",
+   "profit_s1_anul_trecut": "3092202507",
+   "pdf": "https://bvb.ro/Bilanturi/SNP/SNP_S_2025.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2016,
+   "profit_s1": "4135314",
+   "profit_s1_anul_trecut": "-892479",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_S_2016.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2017,
+   "profit_s1": "6825076",
+   "profit_s1_anul_trecut": "4135314",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_S_2017.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2018,
+   "profit_s1": "11873922",
+   "profit_s1_anul_trecut": "6825076",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_S_2018.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2019,
+   "profit_s1": "14474479",
+   "profit_s1_anul_trecut": "11873922",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_S_2019.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2020,
+   "profit_s1": "10088234",
+   "profit_s1_anul_trecut": "14474479",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_S_2020.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2021,
+   "profit_s1": "863128",
+   "profit_s1_anul_trecut": "10088234",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_S_2021.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2022,
+   "profit_s1": "757364",
+   "profit_s1_anul_trecut": "863128",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_S_2022.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2023,
+   "profit_s1": "6143788",
+   "profit_s1_anul_trecut": "757364",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_S_2023.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2024,
+   "profit_s1": "8586942",
+   "profit_s1_anul_trecut": "6143788",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_S_2024.pdf"
+  },
+  {
+   "simbol": "TBM",
+   "an": 2025,
+   "profit_s1": "4583370",
+   "profit_s1_anul_trecut": "8586942",
+   "pdf": "https://bvb.ro/Bilanturi/TBM/TBM_S_2025.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2016,
+   "profit_s1": "141808713",
+   "profit_s1_anul_trecut": "210417484",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_S_2016.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2017,
+   "profit_s1": "98383291",
+   "profit_s1_anul_trecut": "141808713",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_S_2017.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2018,
+   "profit_s1": "98020479",
+   "profit_s1_anul_trecut": "98383291",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_S_2018.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2019,
+   "profit_s1": "30224853",
+   "profit_s1_anul_trecut": "98020479",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_S_2019.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2020,
+   "profit_s1": "115507380",
+   "profit_s1_anul_trecut": "30224853",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_S_2020.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2021,
+   "profit_s1": "104370947",
+   "profit_s1_anul_trecut": "115507380",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_S_2021.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2022,
+   "profit_s1": "28063902",
+   "profit_s1_anul_trecut": "104370947",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_S_2022.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2023,
+   "profit_s1": "161590179",
+   "profit_s1_anul_trecut": "28063902",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_S_2023.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2024,
+   "profit_s1": "263661144",
+   "profit_s1_anul_trecut": "161590179",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_S_2024.pdf"
+  },
+  {
+   "simbol": "TEL",
+   "an": 2025,
+   "profit_s1": "256439516",
+   "profit_s1_anul_trecut": "263661144",
+   "pdf": "https://bvb.ro/Bilanturi/TEL/TEL_S_2025.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2016,
+   "profit_s1": "281766838",
+   "profit_s1_anul_trecut": "321556994",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_S_2016.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2017,
+   "profit_s1": "400490559",
+   "profit_s1_anul_trecut": "281766838",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_S_2017.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2018,
+   "profit_s1": "279606313",
+   "profit_s1_anul_trecut": "400490559",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_S_2018.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2019,
+   "profit_s1": "195500934",
+   "profit_s1_anul_trecut": "280270132",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_S_2019.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2020,
+   "profit_s1": "231168118",
+   "profit_s1_anul_trecut": "195500934",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_S_2020.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2021,
+   "profit_s1": "141474468",
+   "profit_s1_anul_trecut": "231168118",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_S_2021.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2022,
+   "profit_s1": "185805299",
+   "profit_s1_anul_trecut": "141474468",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_S_2022.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2023,
+   "profit_s1": "78821089",
+   "profit_s1_anul_trecut": "185805299",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_S_2023.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2024,
+   "profit_s1": "176010688",
+   "profit_s1_anul_trecut": "78821089",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_S_2024.pdf"
+  },
+  {
+   "simbol": "TGN",
+   "an": 2025,
+   "profit_s1": "459880478",
+   "profit_s1_anul_trecut": "185348970",
+   "pdf": "https://bvb.ro/Bilanturi/TGN/TGN_S_2025.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2017,
+   "profit_s1": "41487517",
+   "profit_s1_anul_trecut": "23190033",
+   "pdf": "https://bvb.ro/Bilanturi/SIF3/SIF3_S_2017.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2018,
+   "profit_s1": "45469820",
+   "profit_s1_anul_trecut": "41487517",
+   "pdf": "https://bvb.ro/Bilanturi/SIF3/SIF3_S_2018.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2019,
+   "profit_s1": "104574208",
+   "profit_s1_anul_trecut": "45469820",
+   "pdf": "https://bvb.ro/Bilanturi/SIF3/SIF3_S_2019.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2021,
+   "profit_s1": "58270690",
+   "profit_s1_anul_trecut": "-40598489",
+   "pdf": "https://bvb.ro/Bilanturi/SIF3/SIF3_S_2021.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2022,
+   "profit_s1": "68775319",
+   "profit_s1_anul_trecut": "58270690",
+   "pdf": "https://bvb.ro/Bilanturi/TRANSI/TRANSI_S_2022.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2023,
+   "profit_s1": "52380267",
+   "profit_s1_anul_trecut": "68775319",
+   "pdf": "https://bvb.ro/Bilanturi/TRANSI/TRANSI_S_2023.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2024,
+   "profit_s1": "73908014",
+   "profit_s1_anul_trecut": "52380267",
+   "pdf": "https://bvb.ro/Bilanturi/TRANSI/TRANSI_S_2024.pdf"
+  },
+  {
+   "simbol": "TRANSI",
+   "an": 2025,
+   "profit_s1": "108519433",
+   "profit_s1_anul_trecut": null,
+   "pdf": "https://bvb.ro/Bilanturi/TRANSI/TRANSI_S_2025.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2016,
+   "profit_s1": "26128725",
+   "profit_s1_anul_trecut": "11193086",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_S_2016.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2017,
+   "profit_s1": "9180908",
+   "profit_s1_anul_trecut": "26128726",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_S_2017.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2018,
+   "profit_s1": "19902237",
+   "profit_s1_anul_trecut": "9180908",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_S_2018.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2019,
+   "profit_s1": "4346701",
+   "profit_s1_anul_trecut": "19902237",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_S_2019.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2020,
+   "profit_s1": "15749918",
+   "profit_s1_anul_trecut": "4346702",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_S_2020.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2021,
+   "profit_s1": "303987966",
+   "profit_s1_anul_trecut": "15749918",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_S_2021.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2022,
+   "profit_s1": "23589332",
+   "profit_s1_anul_trecut": "303987966",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_S_2022.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2023,
+   "profit_s1": "12130444",
+   "profit_s1_anul_trecut": "23589332",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_S_2023.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2024,
+   "profit_s1": "7493214",
+   "profit_s1_anul_trecut": "12130444",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_S_2024.pdf"
+  },
+  {
+   "simbol": "TRP",
+   "an": 2025,
+   "profit_s1": "13193832",
+   "profit_s1_anul_trecut": "7493214",
+   "pdf": "https://bvb.ro/Bilanturi/TRP/TRP_S_2025.pdf"
+  },
+  {
+   "simbol": "TTS",
+   "an": 2022,
+   "profit_s1": "31032035",
+   "profit_s1_anul_trecut": "17550818",
+   "pdf": "https://bvb.ro/Bilanturi/TTS/TTS_S_2022.pdf"
+  },
+  {
+   "simbol": "TTS",
+   "an": 2023,
+   "profit_s1": "74090010",
+   "profit_s1_anul_trecut": "31032035",
+   "pdf": "https://bvb.ro/Bilanturi/TTS/TTS_S_2023.pdf"
+  },
+  {
+   "simbol": "TTS",
+   "an": 2024,
+   "profit_s1": "47721854",
+   "profit_s1_anul_trecut": "74090010",
+   "pdf": "https://bvb.ro/Bilanturi/TTS/TTS_S_2024.pdf"
+  },
+  {
+   "simbol": "TTS",
+   "an": 2025,
+   "profit_s1": "12681118",
+   "profit_s1_anul_trecut": "47721854",
+   "pdf": "https://bvb.ro/Bilanturi/TTS/TTS_S_2025.pdf"
+  }
+ ],
+ "zile": {
+  "ALR": {
+   "2017": {
+    "zi": "2017-08-11",
+    "titlu": "Rezultate financiare sem 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-10",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-12",
+    "titlu": "Rezultate financiare semestriale 2019"
+   },
+   "2020": {
+    "zi": "2020-08-12",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-11",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-10",
+    "titlu": "Raport semestrial S1, 2022"
+   },
+   "2023": {
+    "zi": "2023-08-09",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-12",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-12",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-31",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "AQ": {
+   "2022": {
+    "zi": "2022-08-29",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-28",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-13",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-13",
+    "titlu": "Raport interminar semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-13",
+    "titlu": "Raport S1 2026"
+   }
+  },
+  "AROBS": {
+   "2022": {
+    "zi": "2022-09-27",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-09-28",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-30",
+    "titlu": "Raport S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-27",
+    "titlu": "Raport S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-27",
+    "titlu": "Raport S1 2026"
+   }
+  },
+  "ATB": {
+   "2017": {
+    "zi": "2017-08-16",
+    "titlu": "Rezultate financiare sem 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-14",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-08",
+    "titlu": "Raport Semestrul I 2019"
+   },
+   "2020": {
+    "zi": "2020-08-14",
+    "titlu": "Raport Semestrul I 2020"
+   },
+   "2021": {
+    "zi": "2021-07-26",
+    "titlu": "Raport Semestrul I 2021"
+   },
+   "2022": {
+    "zi": "2022-08-16",
+    "titlu": "Raport Sem I 2022"
+   },
+   "2023": {
+    "zi": "2023-08-14",
+    "titlu": "Raport Sem. I 2023"
+   },
+   "2024": {
+    "zi": "2024-08-14",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-14",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-17",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "BNET": {
+   "2017": {
+    "zi": "2017-08-25",
+    "titlu": "Raport Semestrial 2017"
+   },
+   "2018": {
+    "zi": "2018-08-31",
+    "titlu": "Raport Semestrial 2018"
+   },
+   "2020": {
+    "zi": "2020-08-28",
+    "titlu": "Raport Semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-27",
+    "titlu": "Raport Semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-26",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-25",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-30",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-29",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-28",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "BRD": {
+   "2016": {
+    "zi": "2016-08-03",
+    "titlu": "Rezultate financiare semestriale la 30.06.2016"
+   },
+   "2017": {
+    "zi": "2017-08-02",
+    "titlu": "Rezultate financiare sem. 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-02",
+    "titlu": "Rezultate financiare semestriale 2018"
+   },
+   "2019": {
+    "zi": "2019-08-01",
+    "titlu": "Rezultate financiare semestriale 2019"
+   },
+   "2020": {
+    "zi": "2020-08-03",
+    "titlu": "Rezultate financiare semestriale 30 iunie 2020"
+   },
+   "2021": {
+    "zi": "2021-08-03",
+    "titlu": "Raport S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-03",
+    "titlu": "Raport semestrial 30 iunie 2022"
+   },
+   "2023": {
+    "zi": "2023-08-03",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-01",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-07-31",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-07-30",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "BRK": {
+   "2017": {
+    "zi": "2017-08-11",
+    "titlu": "Rezultate financiare sem 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-14",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-14",
+    "titlu": "Raport semestrial S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-14",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-13",
+    "titlu": "Raport S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-16",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-16",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-20",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-29",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-31",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "BVB": {
+   "2016": {
+    "zi": "2016-08-11",
+    "titlu": "Rezultate financiare semestriale la 30 iunie 2016"
+   },
+   "2017": {
+    "zi": "2017-08-10",
+    "titlu": "Rezultate Financiare Semestriale la 30 iunie 2017"
+   },
+   "2018": {
+    "zi": "2018-08-10",
+    "titlu": "Rezultate financiare semestriale la 30 iunie 2018"
+   },
+   "2019": {
+    "zi": "2019-08-09",
+    "titlu": "Rezultate financiare semestriale la 30 iunie 2019"
+   },
+   "2020": {
+    "zi": "2020-08-13",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-12",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-12",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-04",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-08",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-13",
+    "titlu": "Raport semestrial S1, 2025"
+   },
+   "2026": {
+    "zi": "2026-08-13",
+    "titlu": "Raport semestrial S1, 2026"
+   }
+  },
+  "CFH": {
+   "2026": {
+    "zi": "2026-08-20",
+    "titlu": "Raport S1 2026"
+   }
+  },
+  "CMP": {
+   "2017": {
+    "zi": "2017-08-11",
+    "titlu": "Rezultate financiare semestriale la 30.06.2017"
+   },
+   "2018": {
+    "zi": "2018-08-14",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-14",
+    "titlu": "Raport semestrial S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-28",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-13",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-12",
+    "titlu": "Raport semestrial 2022"
+   },
+   "2023": {
+    "zi": "2023-08-11",
+    "titlu": "Raport semestrial S1 2023_versiunea EN"
+   },
+   "2024": {
+    "zi": "2024-08-12",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-13",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-13",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "COTE": {
+   "2017": {
+    "zi": "2017-08-10",
+    "titlu": "Rezultate financiare semestrul 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-10",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-13",
+    "titlu": "Raport semestrial S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-14",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-12",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-12",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-10",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-12",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-12",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-13",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "DIGI": {
+   "2017": {
+    "zi": "2017-08-16",
+    "titlu": "Rezultate financiare sem 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-14",
+    "titlu": "Rezultate financiare semestriale-S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-14",
+    "titlu": "Raport semestrial - S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-14",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-13",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-12",
+    "titlu": "Raport Financiar Semestrul 1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-14",
+    "titlu": "Raport financiar semestrul 1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-14",
+    "titlu": "Raport financiar S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-14",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-14",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "EAI": {
+   "2026": {
+    "zi": "2026-08-21",
+    "titlu": "Raport S1 2026"
+   }
+  },
+  "EL": {
+   "2017": {
+    "zi": "2017-08-11",
+    "titlu": "Situatii financiare consolidate si Raport pentru S1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-14",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-14",
+    "titlu": "Raport semestrial S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-13",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-17",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-17",
+    "titlu": "Raport semestrul I 2022"
+   },
+   "2023": {
+    "zi": "2023-08-25",
+    "titlu": "Raport la S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-27",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-28",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-31",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "ELGS": {
+   "2017": {
+    "zi": "2017-08-14",
+    "titlu": "Rezultate financiare sem 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-16",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-14",
+    "titlu": "Raport semestrial S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-26",
+    "titlu": "Profit exploatare - Explicatie pierdere financiara - S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-31",
+    "titlu": "Raport S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-31",
+    "titlu": "Raport Semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-31",
+    "titlu": "Raport Semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-30",
+    "titlu": "Raport Semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-29",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-31",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "EVER": {
+   "2016": {
+    "zi": "2016-08-11",
+    "titlu": "Rezultate financiare semestriale 30.06.2016"
+   },
+   "2017": {
+    "zi": "2017-08-03",
+    "titlu": "Rezultate financiare semestriale - sem 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-13",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-06",
+    "titlu": "Rezultate financiare semestriale - S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-14",
+    "titlu": "Raport semestrial - S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-13",
+    "titlu": "Raport semestrial - S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-12",
+    "titlu": "Raport semestrial - S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-11",
+    "titlu": "Raport semestrial - S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-14",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-09-15",
+    "titlu": "Raport CA si Situatii Financiare Consolidate la 30 iunie 2025"
+   },
+   "2026": {
+    "zi": "2026-09-15",
+    "titlu": "Raport CA si Situatii Financiare Consolidate la 30 iunie 2026"
+   }
+  },
+  "GREEN": {
+   "2025": {
+    "zi": "2025-08-25",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-28",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "H2O": {
+   "2023": {
+    "zi": "2023-08-16",
+    "titlu": "Raport semestrul I 2023"
+   },
+   "2024": {
+    "zi": "2024-08-13",
+    "titlu": "Raport semestrul I 2024"
+   },
+   "2025": {
+    "zi": "2025-08-13",
+    "titlu": "Raport semestrul I 2025"
+   },
+   "2026": {
+    "zi": "2026-08-11",
+    "titlu": "Raport semestrul 1 2026"
+   }
+  },
+  "IMP": {
+   "2017": {
+    "zi": "2017-08-10",
+    "titlu": "Rezultate financiare sem 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-13",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-12",
+    "titlu": "Rezultate financiare semestriale - H1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-20",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-19",
+    "titlu": "Raport sem 1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-30",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-31",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-21",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-20",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-19",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "INFINITY": {
+   "2016": {
+    "zi": "2016-08-08",
+    "titlu": "Raport Semestrial la 30.06.2016"
+   },
+   "2017": {
+    "zi": "2017-08-02",
+    "titlu": "Rezultate financiare sem 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-14",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-14",
+    "titlu": "Raport sem.I 2019"
+   },
+   "2020": {
+    "zi": "2020-08-14",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-13",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-16",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-16",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-14",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-14",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-14",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "LION": {
+   "2016": {
+    "zi": "2016-08-12",
+    "titlu": "Rezultate financiare semestrul I 2016"
+   },
+   "2017": {
+    "zi": "2017-08-11",
+    "titlu": "Rezultate financiare sem 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-14",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-14",
+    "titlu": "Raport semestrial S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-31",
+    "titlu": "Raport pentru semestrul I 2020"
+   },
+   "2021": {
+    "zi": "2021-08-31",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-31",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-31",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-30",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-09-30",
+    "titlu": "Raport semestrial consolidat S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-28",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "LONG": {
+   "2016": {
+    "zi": "2016-08-12",
+    "titlu": "Rezultate financiare semestriale 2016"
+   },
+   "2017": {
+    "zi": "2017-08-14",
+    "titlu": "Rezultate financiare semestriale 2017"
+   },
+   "2018": {
+    "zi": "2018-08-14",
+    "titlu": "Raport semestrul I 2018"
+   },
+   "2019": {
+    "zi": "2019-08-13",
+    "titlu": "Rezultate financiare semestrul I 2019"
+   },
+   "2020": {
+    "zi": "2020-08-13",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-10",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-31",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-31",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-30",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-29",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-31",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "M": {
+   "2017": {
+    "zi": "2017-08-09",
+    "titlu": "Rezultate financiare semestrul 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-09",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-13",
+    "titlu": "Rezultate financiare semestriale S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-14",
+    "titlu": "Completare Raport Semestrial S1 2020 - SF Individuale S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-27",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-26",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-25",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-30",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-29",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-28",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "OIL": {
+   "2017": {
+    "zi": "2017-08-14",
+    "titlu": "Rezultate financiare sem I 2017"
+   },
+   "2018": {
+    "zi": "2018-08-13",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-13",
+    "titlu": "Rezultate financiare semestriale S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-13",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-12",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-11",
+    "titlu": "Raport Sem. I 2022"
+   },
+   "2023": {
+    "zi": "2023-08-11",
+    "titlu": "Raport Sem. I 2023"
+   },
+   "2024": {
+    "zi": "2024-08-12",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-13",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-13",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "ONE": {
+   "2022": {
+    "zi": "2022-08-22",
+    "titlu": "Raport S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-29",
+    "titlu": "Raport S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-28",
+    "titlu": "Raport S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-28",
+    "titlu": "Raport S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-26",
+    "titlu": "Raport S1 2026"
+   }
+  },
+  "PE": {
+   "2024": {
+    "zi": "2024-08-28",
+    "titlu": "Raport S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-29",
+    "titlu": "Raport S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-31",
+    "titlu": "Raport S1 2026"
+   }
+  },
+  "PTR": {
+   "2017": {
+    "zi": "2017-08-11",
+    "titlu": "Rezultate financiare sem 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-14",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-14",
+    "titlu": "Raport semestrial S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-13",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-13",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-12",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-10",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-14",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-14",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-14",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "ROCE": {
+   "2017": {
+    "zi": "2017-08-14",
+    "titlu": "Rezultate financiare Sem 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-14",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-14",
+    "titlu": "Raport semestrial S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-14",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-31",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-16",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-11",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-14",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-14",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-21",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "RRC": {
+   "2017": {
+    "zi": "2017-08-11",
+    "titlu": "Rezultate financiare sem 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-14",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-14",
+    "titlu": "Raport semestrial S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-13",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-13",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-12",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-14",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-14",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-14",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-14",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "SAFE": {
+   "2021": {
+    "zi": "2021-09-06",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-09-05",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-22",
+    "titlu": "Raport S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-28",
+    "titlu": "Raport S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-25",
+    "titlu": "Raport S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-24",
+    "titlu": "Raport S1 2026"
+   }
+  },
+  "SFG": {
+   "2018": {
+    "zi": "2018-08-14",
+    "titlu": "Rezultate financiare semestriale S1-2018"
+   },
+   "2019": {
+    "zi": "2019-08-13",
+    "titlu": "Rezultate financiare semestriale - Sem. 1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-27",
+    "titlu": "Raport Semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-31",
+    "titlu": "Raport S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-30",
+    "titlu": "Raport S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-30",
+    "titlu": "Raport S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-30",
+    "titlu": "Raport S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-29",
+    "titlu": "Raport S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-31",
+    "titlu": "Raport S1 2026"
+   }
+  },
+  "SNG": {
+   "2016": {
+    "zi": "2016-08-12",
+    "titlu": "Rezultate financiare semestriale 2016"
+   },
+   "2017": {
+    "zi": "2017-08-11",
+    "titlu": "Rezultate financiare semestriale S1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-14",
+    "titlu": "Actualizare Raport semestrial S1 2018 - varianta in limba engleza"
+   },
+   "2019": {
+    "zi": "2019-08-14",
+    "titlu": "Raport semestrial S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-14",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-13",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-12",
+    "titlu": "Erata Raport Semestru 1 2022 - varianta engleza"
+   },
+   "2023": {
+    "zi": "2023-08-11",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-14",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-14",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-14",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "SNN": {
+   "2016": {
+    "zi": "2016-08-12",
+    "titlu": "Rezultate financiare semestriale pentru semestrul I 2016"
+   },
+   "2017": {
+    "zi": "2017-08-11",
+    "titlu": "Rezultate financiare sem I 2017"
+   },
+   "2018": {
+    "zi": "2018-08-14",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-14",
+    "titlu": "Raport S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-14",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-13",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-12",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-14",
+    "titlu": "Raport semestrial 2023"
+   },
+   "2024": {
+    "zi": "2024-08-14",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-14",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-14",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "SNP": {
+   "2016": {
+    "zi": "2016-08-10",
+    "titlu": "Rezultate financiare semestriale 2016"
+   },
+   "2017": {
+    "zi": "2017-08-10",
+    "titlu": "Rezultate financiare sem 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-02",
+    "titlu": "Rezultate financiare S1 2018"
+   },
+   "2019": {
+    "zi": "2019-07-31",
+    "titlu": "Rezultate financiare S1 2019 (rezultate individuale OMV Petrom S.A.)"
+   },
+   "2020": {
+    "zi": "2020-07-29",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-07-28",
+    "titlu": "Rezultate financiare semestriale S1 2021 (rezultate individuale OMV PETROM S.A.)"
+   },
+   "2022": {
+    "zi": "2022-07-28",
+    "titlu": "Raport semestrial S1&#160;2022"
+   },
+   "2023": {
+    "zi": "2023-07-28",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-07-31",
+    "titlu": "Rezultate financiare semestriale S1 2024 (rezultate individuale OMV PETROM S.A.)"
+   },
+   "2025": {
+    "zi": "2025-07-31",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-07-31",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "TBM": {
+   "2017": {
+    "zi": "2017-07-25",
+    "titlu": "Rezultate financiare sem 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-13",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-14",
+    "titlu": "Raport semestrial S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-28",
+    "titlu": "Raport Semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-30",
+    "titlu": "Raport Semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-26",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-25",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-28",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-28",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-28",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "TEL": {
+   "2016": {
+    "zi": "2016-08-12",
+    "titlu": "Rezultate financiare semestriale S1 2016"
+   },
+   "2017": {
+    "zi": "2017-08-16",
+    "titlu": "Rezultate financiare sem 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-16",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-14",
+    "titlu": "Raport semestrial S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-14",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-13",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-12",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-16",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-14",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-14",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-14",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "TGN": {
+   "2016": {
+    "zi": "2016-08-16",
+    "titlu": "Rezultate financiare semestrul I 2016"
+   },
+   "2017": {
+    "zi": "2017-08-11",
+    "titlu": "Rezultate financiare semestriale 30.06.2017"
+   },
+   "2018": {
+    "zi": "2018-08-14",
+    "titlu": "Rezultate financiare semestriale 2018"
+   },
+   "2019": {
+    "zi": "2019-08-14",
+    "titlu": "Raport semestrial S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-27",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-12",
+    "titlu": "Raport Semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-16",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-16",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-16",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-18",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-14",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "TLV": {
+   "2016": {
+    "zi": "2016-08-12",
+    "titlu": "Rezultate financiare semestriale 2016"
+   },
+   "2017": {
+    "zi": "2017-08-10",
+    "titlu": "Rezultate financiare semestriale 2017"
+   },
+   "2018": {
+    "zi": "2018-08-10",
+    "titlu": "Raport Sem. 1/2018"
+   },
+   "2019": {
+    "zi": "2019-08-14",
+    "titlu": "Raport semestrul I 2019"
+   },
+   "2020": {
+    "zi": "2020-08-14",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-23",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-26",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-25",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-20",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-26",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-21",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "TRANSI": {
+   "2016": {
+    "zi": "2016-08-16",
+    "titlu": "Rezultate financiare semestriale 2016"
+   },
+   "2017": {
+    "zi": "2017-08-16",
+    "titlu": "Rezultate financiare sem 1 2017"
+   },
+   "2018": {
+    "zi": "2018-08-16",
+    "titlu": "Raport semestrial S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-14",
+    "titlu": "Raport semestrial S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-14",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-13",
+    "titlu": "Raport semestrul 1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-12",
+    "titlu": "Raport semestrial la data de 30.06.2022"
+   },
+   "2023": {
+    "zi": "2023-08-11",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-12",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-14",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-25",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "TRP": {
+   "2017": {
+    "zi": "2017-07-31",
+    "titlu": "Rezultate financiare sem 1 2017"
+   },
+   "2018": {
+    "zi": "2018-07-30",
+    "titlu": "Rezultate financiare sem. 1 2018"
+   },
+   "2019": {
+    "zi": "2019-07-29",
+    "titlu": "Rezultate financiare S1 2019"
+   },
+   "2020": {
+    "zi": "2020-07-27",
+    "titlu": "Rezultate financiare semestrul 1/2020"
+   },
+   "2021": {
+    "zi": "2021-07-26",
+    "titlu": "Raport S1 2021"
+   },
+   "2022": {
+    "zi": "2022-07-25",
+    "titlu": "Raport semestrul 1/2022"
+   },
+   "2023": {
+    "zi": "2023-07-25",
+    "titlu": "Raport semestrul 1/2023"
+   },
+   "2024": {
+    "zi": "2024-07-31",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-05",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-05",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "TTS": {
+   "2021": {
+    "zi": "2021-08-23",
+    "titlu": "Raport semestrial - S1.2021"
+   },
+   "2022": {
+    "zi": "2022-08-29",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-29",
+    "titlu": "Raport S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-30",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-29",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-31",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  },
+  "WINE": {
+   "2018": {
+    "zi": "2018-08-13",
+    "titlu": "Rezultate financiare semestriale S1 2018"
+   },
+   "2019": {
+    "zi": "2019-08-16",
+    "titlu": "Raport Semestrial S1 2019"
+   },
+   "2020": {
+    "zi": "2020-08-20",
+    "titlu": "Raport semestrial S1 2020"
+   },
+   "2021": {
+    "zi": "2021-08-25",
+    "titlu": "Raport semestrial S1 2021"
+   },
+   "2022": {
+    "zi": "2022-08-29",
+    "titlu": "Raport semestrial S1 2022"
+   },
+   "2023": {
+    "zi": "2023-08-24",
+    "titlu": "Raport semestrial S1 2023"
+   },
+   "2024": {
+    "zi": "2024-08-22",
+    "titlu": "Raport semestrial S1 2024"
+   },
+   "2025": {
+    "zi": "2025-08-27",
+    "titlu": "Raport semestrial S1 2025"
+   },
+   "2026": {
+    "zi": "2026-08-25",
+    "titlu": "Raport semestrial S1 2026"
+   }
+  }
+ },
+ "necitite": [
+  {
+   "simbol": "AROBS",
+   "an": 2022,
+   "motiv": "AROBS: formular dinamic cu blocul „Indc” gol: []"
+  },
+  {
+   "simbol": "BNET",
+   "an": 2018,
+   "motiv": "BNET: formular dinamic cu blocul „Indc” gol: []"
+  },
+  {
+   "simbol": "EL",
+   "an": 2016,
+   "motiv": "EL: formularul anului 2016 spune niciun an"
+  },
+  {
+   "simbol": "LION",
+   "an": 2017,
+   "motiv": "LION: formularul anului 2017 spune ['2018']"
+  },
+  {
+   "simbol": "SAFE",
+   "an": 2023,
+   "motiv": "SAFE: formular dinamic cu blocul „Indc” gol: []"
+  }
+ ],
+ "an_cu_an": {
+  "egale": 200,
+  "diferite": [
+   {
+    "simbol": "BNET",
+    "an": 2021,
+    "publicat": "485235",
+    "un_an_mai_tarziu": "923052"
+   },
+   {
+    "simbol": "CMP",
+    "an": 2025,
+    "publicat": "4865609",
+    "un_an_mai_tarziu": "4864609"
+   },
+   {
+    "simbol": "EL",
+    "an": 2018,
+    "publicat": "297861096",
+    "un_an_mai_tarziu": "285874096"
+   },
+   {
+    "simbol": "ROCE",
+    "an": 2025,
+    "publicat": "-2582090",
+    "un_an_mai_tarziu": "-2518589"
+   },
+   {
+    "simbol": "SNG",
+    "an": 2018,
+    "publicat": "867959030",
+    "un_an_mai_tarziu": "886938574"
+   },
+   {
+    "simbol": "SNG",
+    "an": 2019,
+    "publicat": "815080307",
+    "un_an_mai_tarziu": "800220190"
+   },
+   {
+    "simbol": "SNN",
+    "an": 2018,
+    "publicat": "133779952",
+    "un_an_mai_tarziu": "157262059"
+   },
+   {
+    "simbol": "TGN",
+    "an": 2019,
+    "publicat": "279606313",
+    "un_an_mai_tarziu": "280270132"
+   },
+   {
+    "simbol": "TGN",
+    "an": 2025,
+    "publicat": "176010688",
+    "un_an_mai_tarziu": "185348970"
+   },
+   {
+    "simbol": "TRP",
+    "an": 2017,
+    "publicat": "26128725",
+    "un_an_mai_tarziu": "26128726"
+   },
+   {
+    "simbol": "TRP",
+    "an": 2020,
+    "publicat": "4346701",
+    "un_an_mai_tarziu": "4346702"
+   }
+  ]
+ }
+}

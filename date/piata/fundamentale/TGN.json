@@ -1,0 +1,561 @@
+{
+ "simbol": "TGN",
+ "despre": "Cifrele scorului fundamental pe TGN, transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. Analiza: docs/TGN-analiza-fundamentala.md.",
+ "nume_in_stiri": [
+  "transgaz",
+  "tgn"
+ ],
+ "vecini": [
+  "SNG",
+  "TEL"
+ ],
+ "baza": {
+  "11": "compania, ca emitent (licența ANRE)"
+ },
+ "perioade": {
+  "despre": "grupul, partea acționarilor companiei-mamă; profitul, veniturile (înainte de echilibrare și de construcțiile din concesiune) și profitul din exploatare; anii din situațiile consolidate 2025, perioadele de 9 luni din rapoartele pe trimestrul III 2026 (cu 9 luni 2025, neretratat) și 2025 (9 luni 2024)",
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 149420058,
+   "venit": 1495806384,
+   "exploatare": 120898368
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 404130064,
+   "venit": 2305477037,
+   "exploatare": 390952831
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 666689242,
+   "venit": 2097498548,
+   "exploatare": 596974465
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 857790536,
+   "venit": 2916565538,
+   "exploatare": 817684496
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 240388641,
+   "venit": 2078563700,
+   "exploatare": 303359983
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 4774786221,
+  "active": 11503154274,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 23.11.2026), p. 21, „Total active”, coloana 30 septembrie 2026"
+ },
+ "sursa_perioade": "grupul, partea acționarilor Transgaz: raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 23.11.2026), p. 23 (cu 9 luni 2025); raportul pe trimestrul III 2025, situațiile consolidate (bvb.ro, 13.11.2025), p. 21 (9 luni 2024); raportul anual 2025, situațiile consolidate (bvb.ro, 21.04.2026), p. 501; analiza, 2",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”, 22.11.2026): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, grupul, partea acționarilor Transgaz (situația consolidată a rezultatului global, în lei). Veniturile = „Venituri din exploatare înainte de echilibrare și de activitatea de construcții conform cu IFRIC12”, ca în „perioade”; amortizarea = „Amortizare și depreciere”; rezultatul din exploatare = „Profit din exploatare”; profitul = „Atribuibil asociaților entității mamă”; EBITDA = profitul din exploatare + amortizarea și deprecierea. Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Fiecare perioadă, din raportul cel mai nou de pe bvb.ro care o are (aceleași cifre ca situațiile de pe transgaz.ro din „perioade”); nicio retratare între rapoarte (6 luni 2025, același în rapoartele pe semestrul I 2025 și 2026; 9 luni 2025, același în rapoartele pe trimestrul III 2025 și 2026). Paginile sunt ale fișierelor PDF.",
+  "baza": "grupul",
+  "pe_pagina": "",
+  "cumulate": {
+   "2024-06-30": {
+    "luni": 6,
+    "venit": 1094849137,
+    "exploatare": 179747810,
+    "amortizare": 255990978,
+    "profit": 183445386,
+    "sursa": "raportul pe semestrul I 2025, situațiile consolidate (bvb.ro, 18.08.2025), p. 213, coloana 6 luni 2024",
+    "pdf": "https://bvb.ro/infocont/infocont25/TGN_20250818172435_Raport-semestrul-I-2025.pdf"
+   },
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 1495806384,
+    "exploatare": 120898368,
+    "amortizare": 389150938,
+    "profit": 149420058,
+    "sursa": "raportul pe trimestrul III 2025, situațiile consolidate (bvb.ro, 13.11.2025), p. 21, coloana 9 luni 2024",
+    "pdf": "https://bvb.ro/infocont/infocont25/TGN_20251113164439_Raport-trimestrial-la-30-09-2025.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 2305477037,
+    "exploatare": 390952831,
+    "amortizare": 521294380,
+    "profit": 404130064,
+    "sursa": "raportul anual 2025, situațiile consolidate (bvb.ro, 21.04.2026), p. 501, coloana 2024",
+    "pdf": "https://bvb.ro/infocont/infocont26/TGN_20260421180935_Raport-anual-2025.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 1053139720,
+    "exploatare": 551623643,
+    "amortizare": 134867862,
+    "profit": 500054304,
+    "sursa": "raportul pe trimestrul I 2026, situațiile consolidate (bvb.ro, 28.05.2026), p. 19, coloana 3 luni 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/TGN_20260528164611_Raport-Trim-I-2026.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 1573477502,
+    "exploatare": 555868917,
+    "amortizare": 272238338,
+    "profit": 503574330,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 13.08.2026), p. 134, coloana 6 luni 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/TGN_20260813172953_Raport-semestrul-I-2026.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 2097498548,
+    "exploatare": 596974465,
+    "amortizare": 408531793,
+    "profit": 666689242,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 23.11.2026), p. 23, coloana 9 luni 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/TGN_20261123170948_Raport-trimestrial-la-30-09-2026.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 2916565538,
+    "exploatare": 817684496,
+    "amortizare": 544644323,
+    "profit": 857790536,
+    "sursa": "raportul anual 2025, situațiile consolidate (bvb.ro, 21.04.2026), p. 501, coloana 2025",
+    "pdf": "https://bvb.ro/infocont/infocont26/TGN_20260421180935_Raport-anual-2025.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 979533106,
+    "exploatare": 441416419,
+    "amortizare": 177111629,
+    "profit": 366550893,
+    "sursa": "raportul pe trimestrul I 2026, situațiile consolidate (bvb.ro, 28.05.2026), p. 19, coloana 3 luni 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/TGN_20260528164611_Raport-Trim-I-2026.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 1532819498,
+    "exploatare": 369665613,
+    "amortizare": 375247713,
+    "profit": 285001580,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 13.08.2026), p. 134, coloana 6 luni 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/TGN_20260813172953_Raport-semestrul-I-2026.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 2078563700,
+    "exploatare": 303359983,
+    "amortizare": 579204256,
+    "profit": 240388641,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 23.11.2026), p. 23, coloana 9 luni 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/TGN_20261123170948_Raport-trimestrial-la-30-09-2026.pdf"
+   }
+  }
+ },
+ "randuri": {
+  "2": {
+   "sursa": "veniturile înainte de echilibrare și de construcțiile din concesiune, aceleași situații; inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": 327.8,
+   "inainte_de_impozit": 1041.5,
+   "ce": "creanța concesiunii, 2025",
+   "sursa": "analiza, 2",
+   "zi": "2025"
+  },
+  "4": {
+   "valori": [
+    3.35,
+    1.49,
+    2.66,
+    1.71,
+    1.43
+   ],
+   "ani": "2021–2025",
+   "sursa": "analiza, 2",
+   "zi": "2021–2025"
+  },
+  "5": {
+   "valoare": 7,
+   "an": "2025",
+   "sursa": "analiza, 2",
+   "zi": "2025"
+  },
+  "6": {
+   "valoare": -2.68,
+   "an": "2025",
+   "sursa": "analiza, 2",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "EY, fără rezerve pe 2025; situațiile pe 2023 retratate în raportul pe 2024",
+   "bine": false,
+   "sursa": "analiza, 2",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": 378681000,
+   "buget_anterior": 345006000,
+   "sursa": "compania singură, bugetele aprobate de acționari; analiza, 3",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "9": {
+   "realizat_anterior": 788156576,
+   "realizat_pe_bugetat": [
+    1.9216,
+    8.8137,
+    2.635,
+    2.2671,
+    2.2845
+   ],
+   "ani": "2021–2025",
+   "sursa": "analiza, 3 (corecția e probabil prea generoasă pe 2026: inflația din baza reglementată e fixă, 3,01%)",
+   "zi": "bugetele 2021–2026"
+  },
+  "10": {
+   "cifra": "Fitch (29.05.2026): EBITDA în creștere, dar numerarul liber −210 mil. pe an în 2026–2028: amestecat",
+   "bine": null,
+   "sursa": "raportul curent TGN din 29.05.2026 (bvb.ro), cu textul agenției; analiza, 3",
+   "zi": "29.05.2026"
+  },
+  "11": {
+   "crestere": 14.9,
+   "ce": "ANRE, 2026–2027 (Ordinul 18 din 3.06.2026: 2.644,9 mil., față de 2.301,7 pe 2025–2026)",
+   "sursa": "raportul pe trimestrul III 2026 (bvb.ro, 23.11.2026), p. 4; analiza, 1",
+   "zi": "2026–2027"
+  },
+  "12": {
+   "cifra": "Tuzla–Podișor: +88% față de costul din planul din 2014, ~6 ani întârziere",
+   "bine": false,
+   "sursa": "analiza, 4",
+   "zi": "2014–2026"
+  },
+  "13": {
+   "sursa": "analiza, 7"
+  },
+  "14": {
+   "baza": "grupul; 2016, compania singură",
+   "sursa": "istoricul din fișierul firmei; analiza, 7"
+  },
+  "15": {
+   "baza": "grupul; 2016–2018, compania singură",
+   "sursa": "istoricul din fișierul firmei; analiza, 7"
+  },
+  "16": {
+   "datorii_nete": 3806.1,
+   "minoritari": 105.5,
+   "ebitda_12": 1239.4,
+   "sursa": "datoriile nete, interesele fără control și EBITDA la 30.09.2026: raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 23.11.2026), p. 21–23; analiza, 6 și 7"
+  },
+  "17": {
+   "sursa": "analiza, 7"
+  },
+  "18": {
+   "sursa": "analiza, 6",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 4.63,
+   "ce": "2025",
+   "sursa": "analiza, 6",
+   "zi": "2025"
+  },
+  "20": {
+   "valoare": 1.35,
+   "ce": "grupul, 2025",
+   "sursa": "analiza, 6",
+   "zi": "2025"
+  },
+  "21": {
+   "valoare": 1.29,
+   "ce": "2025",
+   "sursa": "analiza, 2",
+   "zi": "2025"
+  },
+  "22": {
+   "valoare": 1.78,
+   "ce": "2025",
+   "sursa": "analiza, 6",
+   "zi": "2025"
+  },
+  "23": {
+   "cifra": "Fitch, urcat de la „BBB-” la „BBB” pe 29.05.2026",
+   "bine": true,
+   "sursa": "analiza, 6",
+   "zi": "29.05.2026"
+  },
+  "24": {
+   "valoare": 25.6,
+   "cifra": "25,6% în euro (31.12.2025); ~45,6% dacă se trage tot creditul nou de 300 mil. euro",
+   "sursa": "analiza, 6",
+   "zi": "31.12.2025"
+  },
+  "25": {
+   "sursa": "analiza, 8"
+  },
+  "26": {
+   "numerar_liber": {
+    "2023": 238.2,
+    "2024": -1182.3,
+    "2025": -466.1
+   },
+   "dividende_platite": 401.8,
+   "sursa": "compania singură: situațiile individuale auditate pe 2024 și 2025 (transgaz.ro, citite 21.11.2026, auditul), p. 7; 2023 și 2024 din coloana anului trecut, 2023 retratat (494,4 − 236,0 − 20,1; în situațiile inițiale pe 2023, 379,3 din exploatare, adică +123,1). Numerarul liber = numerarul din exploatare − plățile pentru imobilizări necorporale și corporale (2025: 1.045,5 − 1.487,0 − 24,6). Dividendele plătite: 132,4 + 66,1 + 203,3. Filialele și asociații (autorul, 21.11.2026; „Investiții financiare/participații”, cu minus ce s-a întors): 2023, capital întors de Eurotransgaz, 13,5 (SFI 2024, p. 7; SFI 2023, nota Eurotransgaz); 2024, Transport România Hidrogen, înființată, 0,025; 2025, Petrostar (51%), 4,5 (SFI 2025, p. 7 și p. 45, nota 10.1)",
+   "zi": "2023–2025",
+   "filiale": {
+    "2023": -13.504,
+    "2024": 0.025,
+    "2025": 4.52
+   }
+  },
+  "28": {
+   "sursa": "analiza, 9"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1; analiza, 9"
+  },
+  "30": {
+   "cifra": "statul: 90,71% din profitul repartizabil pe 2024",
+   "numerar_liber": {
+    "2024": -1182.3
+   },
+   "filiale": {
+    "2024": 0.025
+   },
+   "sursa": "analiza, 8 și 10; numerarul liber și filialele, ca la rândul 26",
+   "zi": "2024"
+  },
+  "31": {
+   "valoare": 33.34,
+   "cifra": "33,34% (Depozitarul Central, 02.07.2026)",
+   "sursa": "analiza, 10",
+   "zi": "02.07.2026"
+  },
+  "32": {
+   "cifra": "ultima notificare, 19.03.2025 (mai veche de 12 luni)",
+   "net": 0,
+   "sursa": "analiza, 10",
+   "zi": "16.11.2026"
+  }
+ },
+ "de_refacut": {},
+ "editii": [
+  {
+   "zi": "2026-11-16",
+   "pe": 25.52,
+   "pbv": 3.39,
+   "pe_ce": "prețul 86,60 lei, din capul paginii companiei, 16.11.2026",
+   "dy": 2.46,
+   "dy_ce": "bvb.ro, 16.11.2026",
+   "titluri": 7.95,
+   "titluri_ce": "cel mai bun randament Fidelis din cont",
+   "inflatia": 6.8,
+   "inflatia_an": 2025,
+   "pe_17": 22.62,
+   "vecini": [
+    [
+     "SNG",
+     20.01
+    ],
+    [
+     "TEL",
+     15.69
+    ]
+   ],
+   "vecini_ce": "bvb.ro, „Indicatori”, 16.11.2026",
+   "cap": 16389.2,
+   "cap_ce": "capitalizarea din analiza TGN, 16.11.2026",
+   "scor": -11,
+   "maxim": 49,
+   "raport": "2026-06-30",
+   "randuri_ce": "punctul și cifra fiecărui rând, cum le-a dat ediția: refăcute cu codul din ziua ei (commitul 7802d51c, 16.11.2026), pe raportul la 30.06.2026; datoria 34, hotărârea autorului „a”, 5.12.2026",
+   "randuri": {
+    "1": [
+     -2,
+     "639,2 mil. pe 12 luni la 30.06.2026 (857,8 + 285,0 − 503,6), față de 724,3 la 30.06.2025 (404,1 + 503,6 − 183,4): −11,7%"
+    ],
+    "2": [
+     -1,
+     "2.875,9 mil. față de 2.784,1: +3,3%, față de inflația 6,8% (2025)"
+    ],
+    "3": [
+     -2,
+     "327,8 / 1.041,5 mil. = 31,5% (creanța concesiunii, 2025)"
+    ],
+    "4": [
+     1,
+     "3,35; 1,49; 2,66; 1,71; 1,43 (2021–2025): 5 din 5 peste 1"
+    ],
+    "5": [
+     1,
+     "7 din 9 (2025)"
+    ],
+    "6": [
+     0,
+     "−2,68 (2025)"
+    ],
+    "7": [
+     -1,
+     "EY, fără rezerve pe 2025; situațiile pe 2023 retratate în raportul pe 2024"
+    ],
+    "8": [
+     0,
+     "378,7 față de 345,0 mil.: +9,8%"
+    ],
+    "9": [
+     -1,
+     "378,7 × 1,92 = 727,7 mil., față de 788,2 pe 2025: −7,7%"
+    ],
+    "10": [
+     0,
+     "Fitch (29.05.2026): EBITDA în creștere, dar numerarul liber −210 mil. pe an în 2026–2028: amestecat"
+    ],
+    "11": [
+     2,
+     "ANRE, 2025–2026: +14,8%, față de inflația 6,8% (2025): +8,0 puncte; venitul pe 2026–2027 vine cu raportul din 23.11.2026"
+    ],
+    "12": [
+     -1,
+     "Tuzla–Podișor: +88% față de costul din planul din 2014, ~6 ani întârziere"
+    ],
+    "13": [
+     -2,
+     "100 / 25,52 = 3,92% / 7,95% = 0,49"
+    ],
+    "14": [
+     -2,
+     "25,52 / 11,75 (mediana 2016–2025, compania singură) = 2,17 ×"
+    ],
+    "15": [
+     -1,
+     "3,39 / 0,95 (mediana 2016–2025) = 3,57 ×"
+    ],
+    "16": [
+     -1,
+     "15,40"
+    ],
+    "17": [
+     -1,
+     "22,62, față de media SNG (20,01) și TEL (15,69), 17,85: +26,7%"
+    ],
+    "18": [
+     0,
+     "2,46 (30.06.2026)"
+    ],
+    "19": [
+     0,
+     "4,63 (2025)"
+    ],
+    "20": [
+     0,
+     "1,35 (grupul, 2025)"
+    ],
+    "21": [
+     0,
+     "1,29 (2025)"
+    ],
+    "22": [
+     0,
+     "1,78 (2025)"
+    ],
+    "23": [
+     2,
+     "Fitch, urcat de la „BBB-” la „BBB” pe 29.05.2026"
+    ],
+    "24": [
+     0,
+     "25,6% în euro (31.12.2025); ~45,6% dacă se trage tot creditul nou de 300 mil. euro"
+    ],
+    "25": [
+     -1,
+     "2,46% / 7,95% = 0,31"
+    ],
+    "26": [
+     -2,
+     "numerarul liber 2023–2025: +277,5 − 1.074,3 − 250,1 = −1.046,9 mil.; dividende 401,8 mil. plătite"
+    ],
+    "27": [
+     1,
+     "401 față de 134 mil. (2022–2024): +200%"
+    ],
+    "28": [
+     2,
+     "639,2 / 4.818,3 = 13,27% pe 12 luni la 30.06.2026, față de 7,95%: +5,32 puncte"
+    ],
+    "29": [
+     -1,
+     "22,0% la 30.06.2026 (631,5 / 2.875,9), față de 27,6% la 30.06.2025 (767,1 / 2.784,1)"
+    ],
+    "30": [
+     -1,
+     "statul: 90,71% din profitul repartizabil pe 2024, cu numerarul liber negativ"
+    ],
+    "31": [
+     0,
+     "33,34% (Depozitarul Central, 02.07.2026)"
+    ],
+    "32": [
+     0,
+     "ultima notificare, 19.03.2025 (mai veche de 12 luni)"
+    ]
+   }
+  }
+ ],
+ "actiuni": {
+  "bucati": 188381504,
+  "sursa": "neschimbat din 2023 (analiza, 7); prețurile ajustate le aduc pe toți anii la acest număr"
+ },
+ "istoric": {
+  "despre": "profitul și capitalurile pe ani, mil. lei, cifra cea mai nouă publicată pentru fiecare an (retratată, unde e cazul); P/E și P/BV pe an = capitalizarea la ultima ședință a anului (prețul ajustat × acțiunile) / profitul, / capitalurile",
+  "ani": {
+   "2016": {
+    "profit": 595.0,
+    "pbv": 0.9,
+    "baza": "compania singură, fără filiale în 2016; P/BV din analiza, 7"
+   },
+   "2017": {
+    "profit": 583.5,
+    "pbv": 1.21,
+    "baza": "profitul, grupul; P/BV, compania singură (analiza, 7)"
+   },
+   "2018": {
+    "profit": 490.5,
+    "pbv": 1.0,
+    "baza": "profitul, grupul; P/BV, compania singură (analiza, 7)"
+   },
+   "2019": {
+    "profit": 341.4,
+    "capitaluri": 3775.3,
+    "baza": "grupul"
+   },
+   "2020": {
+    "profit": 165.2,
+    "capitaluri": 3746.3,
+    "baza": "grupul"
+   },
+   "2021": {
+    "profit": 176.8,
+    "capitaluri": 3874.8,
+    "baza": "grupul; profitul, total"
+   },
+   "2022": {
+    "profit": 347.1,
+    "capitaluri": 3874.9,
+    "baza": "grupul; profitul, total; capitalurile retratate (situațiile consolidate 2024, coloana „01 ianuarie 2023”, p. 3; inițial 4.058,1)"
+   },
+   "2023": {
+    "profit": 200.4,
+    "capitaluri": 3951.4,
+    "baza": "grupul, retratat în raportul pe 2024; profitul, total"
+   },
+   "2024": {
+    "profit": 404.1,
+    "capitaluri": 4282.4,
+    "baza": "grupul"
+   },
+   "2025": {
+    "profit": 857.8,
+    "capitaluri": 4919.6,
+    "baza": "grupul"
+   }
+  },
+  "sursa": "capitalurile acționarilor companiei-mamă: rapoartele ESEF consolidate 2021–2025 (bvb.ro, „Informații financiare”, citite 19.11.2026; 2019 din coloana de început a raportului pe 2021); profitul: analiza, 2 (2017–2019 din situațiile consolidate 2018 și 2019; 2021–2023, profitul total al grupului, fiindcă partea companiei-mamă nu e etichetată, iar minoritarii au sub 3% din capitaluri); prețurile: date/piata/bvb/actiuni/TGN.csv"
+ }
+}

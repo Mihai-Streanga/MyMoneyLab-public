@@ -1,0 +1,20 @@
+{
+ "sursa": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?geo=RO&unit=RCH_A_AVG&coicop=CP00&sinceTimePeriod=2014",
+ "ce": "Eurostat, HICP (indicele armonizat), România, rata anuală medie, %, toate articolele (CP00)",
+ "actualizat_eurostat": "2026-02-06T23:00:00+0100",
+ "citit": "2026-11-08",
+ "procente": {
+  "2014": 1.4,
+  "2015": -0.4,
+  "2016": -1.1,
+  "2017": 1.1,
+  "2018": 4.1,
+  "2019": 3.9,
+  "2020": 2.3,
+  "2021": 4.1,
+  "2022": 12.0,
+  "2023": 9.7,
+  "2024": 5.8,
+  "2025": 6.8
+ }
+}

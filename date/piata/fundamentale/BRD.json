@@ -1,0 +1,177 @@
+{
+ "simbol": "BRD",
+ "familia": "banca",
+ "despre": "Cifrele scorului fundamental pe BRD (BRD - Groupe Société Générale SA, București: aproximativ 10% din activele băncilor din România, raportul anual 2025, p. 186; Société Générale are 60,17%; grupul cuprinde BRD Sogelease (leasing) și BRD Asset Management (fonduri de investiții)), transcrise din rapoartele băncii; regulile sunt în fundamental_scor.py, aceleași pe orice firmă, cu rândurile băncilor (familia „banca”, aprobate de autor pe 25.11.2026: un document de lucru privat). Sumele în lei la „perioade”, în mil. lei în rest. Fișa a patra a pasului 3 al planului autorului, scrisă pe 25.11.2026; cifrele, cu paginile, în un document de lucru privat Paginile sunt ale fișierelor PDF. Baza: grupul (situațiile consolidate, partea acționarilor Băncii; din 2025, grupul n-are interese fără control), ca rândul din rezultate-la-zi.csv; dividendul (27, 30), banca singură. Bugetul (8, 9): necitit, BRD nu-l publică în cifre. Fără „pe_trimestre”: EBITDA și profitul din exploatare n-au sens la o bancă.",
+ "nume_in_stiri": [
+  "brd"
+ ],
+ "vecini": [
+  "TLV"
+ ],
+ "baza": {
+  "2": "grupul: „Venit bancar net” (dobânzile nete + comisioanele nete + restul)",
+  "14": "grupul (situațiile consolidate)",
+  "15": "grupul (situațiile consolidate)",
+  "33": "grupul, 30.06.2026 (raportul „Pilonul 3”): pe trimestrul III, banca publică numai ratele băncii singure, preliminare",
+  "34": "banca singură, 30.09.2026, definiția EBA (pe grup, numai la 30.06.2026, în raportul „Pilonul 3”)",
+  "35": "grupul, 9 luni 2026"
+ },
+ "perioade": {
+  "despre": "grupul, situațiile consolidate IFRS, profitul net al grupului atribuibil acționarilor societății-mamă; veniturile = „Venit bancar net” (dobânzile nete + comisioanele nete + tranzacționarea și diferențele de curs + câștigurile din instrumente financiare + asociații + alte venituri), definiția băncii a rândului 2. Contribuția la fondurile de garantare și rezoluție e la BRD în cheltuielile operaționale, nu în venit. Din 2025, profitul grupului = profitul atribuibil (fără interese fără control)",
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 1095589000,
+   "venit": 2984334000
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 1524409000,
+   "venit": 4032034000
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 1157676000,
+   "venit": 3252142000
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 1545704000,
+   "venit": 4349607000
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 1175593000,
+   "venit": 3340974000
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 10877128000,
+  "active": 99601528000,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile interimare sumarizate consolidate și individuale, neauditate (bvb.ro, 29.10.2026), p. 8, „Total active” și „Total capitaluri proprii”, coloana Grup, 30 septembrie 2026 (fără interese fără control: totalul e al acționarilor Băncii, p. 11)"
+ },
+ "sursa_perioade": "raportul pe trimestrul III 2026, situațiile interimare sumarizate consolidate și individuale, neauditate (bvb.ro, 29.10.2026), p. 9 (9 luni 2026 și 2025) și p. 8 (capitalurile); raportul pe trimestrul III 2025 (bvb.ro, 30.10.2025), p. 8 (9 luni 2024, profitul atribuibil acționarilor societății-mamă); raportul anual 2025, situațiile consolidate și individuale IFRS, auditate (bvb.ro, 18.03.2026), p. 16 (2025 și 2024)",
+ "actiuni": {
+  "bucati": 696901518,
+  "sursa": "bvb.ro, pagina BRD, fila „Emitent”, structura acționariatului (emitentul, 30.06.2026): 696.901.518, neschimbat în ultimii 3 ani (raportul anual 2025, p. 154); același număr în raportul pe trimestrul III 2026, p. 71"
+ },
+ "istoric": {
+  "despre": "profitul net al grupului atribuibil acționarilor societății-mamă și capitalurile proprii atribuibile (totalul capitalurilor minus interesele fără control), pe ani, mil. lei, grupul (situațiile consolidate IFRS, fiecare an din raportul anual al lui sau al anului de după, pe bvb.ro): 2016 și 2017, raportul anual 2017 (bvb.ro, 19.04.2018), p. 2 și 3; 2018 și 2019, raportul anual 2019 (bvb.ro, 23.04.2020), p. 2 și 3; 2020 și 2021, raportul anual 2021 (bvb.ro, 28.04.2022), p. 2 și 3; 2022, raportul anual 2023 (bvb.ro, 25.04.2024), p. 2 și 3 (aceleași în raportul anual 2022); 2023, situațiile IFRS 2024 (bvb.ro, 24.04.2025), p. 3 și 4 (aceleași în raportul anual 2023); 2024 și 2025, raportul anual 2025 (bvb.ro, 18.03.2026), p. 15 (imagine, citită pe captură) și 16 (2024, aceleași în situațiile IFRS 2024)",
+  "ani": {
+   "2016": {
+    "profit": 757.53,
+    "capitaluri": 6623.462
+   },
+   "2017": {
+    "profit": 1406.36,
+    "capitaluri": 7315.339
+   },
+   "2018": {
+    "profit": 1555.702,
+    "capitaluri": 7610.833
+   },
+   "2019": {
+    "profit": 1492.217,
+    "capitaluri": 8136.229
+   },
+   "2020": {
+    "profit": 962.055,
+    "capitaluri": 9723.574
+   },
+   "2021": {
+    "profit": 1309.686,
+    "capitaluri": 9821.197
+   },
+   "2022": {
+    "profit": 1328.008,
+    "capitaluri": 6900.954
+   },
+   "2023": {
+    "profit": 1639.581,
+    "capitaluri": 8794.338
+   },
+   "2024": {
+    "profit": 1524.409,
+    "capitaluri": 9401.653
+   },
+   "2025": {
+    "profit": 1545.704,
+    "capitaluri": 10576.293
+   }
+  }
+ },
+ "randuri": {
+  "2": {
+   "sursa": "„Venit bancar net”, aceleași situații ca la rândul 1; inflația: Eurostat, HICP, media anuală"
+  },
+  "7": {
+   "cifra": "PricewaterhouseCoopers Audit, opinie fără rezerve pe 2025 și 2024; Ernst & Young Assurance Services, fără rezerve pe 2023 (situațiile consolidate și individuale); nicio retratare a profitului sau a capitalurilor (anul trecut din fiecare raport = cifra raportului de dinainte, 2021–2024); coloanele „Retratat” din situațiile pe 2024 sunt reclasificări de prezentare, cu totalurile neschimbate",
+   "bine": true,
+   "sursa": "raportul anual 2025 (bvb.ro, 18.03.2026), p. 4 („Opinia noastră”); raportul auditorului pe 2024 (bvb.ro, 24.04.2025, „Audit report and Financial Statements”, p. 3, traducerea engleză); raportul anual 2023 (bvb.ro, 25.04.2024), p. 229 (imagine, citită pe captură); situațiile IFRS 2024 (bvb.ro, 24.04.2025), p. 8 (reclasificările)",
+   "zi": "2025"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026"
+  },
+  "14": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul băncii (2016–2025, grupul)"
+  },
+  "15": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul băncii (2016–2025, grupul)"
+  },
+  "23": {
+   "cifra": "negativ: Fitch a confirmat în decembrie 2025 ratingul BBB+ (datoria în valută pe termen lung) cu perspectiva negativă, aliniată cu a țării; Moody’s, Baa1 pe depozitele pe termen lung, cu perspectiva negativă din martie 2025 (după a țării), neschimbată la analiza din octombrie 2025; nicio acțiune nouă în raportul pe trimestrul III 2026",
+   "bine": false,
+   "sursa": "raportul anual 2025 (bvb.ro, 18.03.2026), p. 150 („Rating extern”)",
+   "zi": "25.11.2026"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile atribuibile la 30.09.2026"
+  },
+  "30": {
+   "cifra": "Société Générale are 60,17% (bvb.ro, „Emitent”, 30.06.2026); dividendul pe 2025, 749,3 mil. (50% din profitul băncii, 1.498,7), pe 2024, 737,4 (50% din 1.474,8): sub profitul anului; după distribuire, rata fondurilor proprii totale a grupului, 25,71% la 31.12.2025, față de cerința globală de 17,96% (raportul „Pilonul 3”, p. 4)",
+   "bine": true,
+   "sursa": "raportul curent al AGA din 29.04.2026 (bvb.ro), punctul 5 (dividendul pe 2025, 749.308.512 lei, 1,0752 lei pe acțiune); raportul anual 2025 (bvb.ro, 18.03.2026), p. 154 (dividendul pe 2024, 737,4 mil., din rezultatul de 1.474,8) și p. 16 (profitul băncii); raportul „Pilonul 3” la 30.06.2026 (brd.ro), p. 4; bvb.ro, pagina BRD, fila „Emitent”",
+   "zi": "2024–2025"
+  },
+  "31": {
+   "valoare": 4.2568,
+   "cifra": "persoanele fizice 4,26% (29.665.401 din 696.901.518 acțiuni; emitentul, 30.06.2026)",
+   "sursa": "bvb.ro, pagina BRD, fila „Emitent”, structura acționariatului",
+   "zi": "30.06.2026"
+  },
+  "33": {
+   "cet1": 19.13,
+   "total": 21.88,
+   "cerinta": 18.61,
+   "ce": "grupul, 30.06.2026: cerința globală = cerința SREP 13,61% (8% minimul legal + 5,61% Pilonul 2) + amortizoarele 5% (2,5% conservare + 1,5% O-SII + 1% anticiclic); la BRD, nivelul 1 = nivelul 1 de bază (rândurile 1 și 2 ale tabelului, egale). La 30.09.2026, banca singură, preliminar: capitalul total 21,1%, nivelul 1 18,3% (raportul pe trimestrul III 2026, p. 108)",
+   "sursa": "raportul „Pilonul 3” (cerințele de publicare) la 30.06.2026 (brd.ro), p. 4, tabelul EU KM1, rândurile 5, 7, EU 7g, 11 și EU 11a",
+   "zi": "30.06.2026"
+  },
+  "34": {
+   "npl": 2.7,
+   "acoperire": 67.4,
+   "ce": "banca singură, 30.09.2026, definiția EBA (cum le publică banca pe trimestrul III). Pe grup, la 30.06.2026: NPL 3,21%, acoperirea 1.386,2 / 2.152,8 = 64,4% (raportul „Pilonul 3”, p. 14)",
+   "sursa": "raportul pe trimestrul III 2026 (bvb.ro, 29.10.2026), p. 2 și 5 (nota: „calculate la nivelul băncii”)",
+   "zi": "30.09.2026"
+  },
+  "35": {
+   "cir": 49.1,
+   "cir_fara_taxa": 42.8,
+   "ce": "grupul, 9 luni 2026, cum îl publică banca (1.639,1 / 3.341,0 = 49,06% din situații); fără taxa pe cifra de afaceri și fără contribuțiile la fondurile de garantare și rezoluție, 42,8%",
+   "sursa": "raportul pe trimestrul III 2026 (bvb.ro, 29.10.2026), p. 2 și 4; situațiile, p. 9",
+   "zi": "30.09.2026"
+  }
+ },
+ "necitite": {
+  "8": "BRD nu publică profitul bugetat în cifre: bugetul pe 2026 (brd.ro, arhiva AGA, „BVC 2026”, p. 5, grupul) dă numai direcția, „creștere mică, de o singură cifră” a rezultatului net; cel pe 2025 (p. 5), „între mijlocul și capătul de sus al intervalului de o singură cifră”; hotărârea AGA din 29.04.2026 (bvb.ro) aprobă bugetul, cu tabelul realizărilor 2024–2025, fără cifra bugetată",
+  "9": "fără profitul bugetat în cifre (rândul 8), nici raportul realizat / bugetat din ultimii 5 ani",
+  "10": "nicio prognoză publică de profit a unei agenții de rating: Fitch și Moody’s dau ratingul și perspectiva, fără cifre (RA 2025, p. 150); analiștii, necitiți",
+  "12": "cel mai mare proiect din ultimii 10 ani, neales: BRD n-a făcut achiziții mari, iar banii merg în transformarea digitală (aplicația YOU BRD) și în rețea, fără un plan cu cost și termen publicat"
+ }
+}

@@ -1,0 +1,4032 @@
+{
+ "sursa": [
+  "https://web.archive.org/web/20161218194859id_/https://bvb.ro/FinancialInstruments/CorporateActions/InfoDividend",
+  "https://web.archive.org/web/20171203104437id_/https://bvb.ro/FinancialInstruments/CorporateActions/InfoDividend",
+  "https://web.archive.org/web/20181202022140id_/https://bvb.ro/FinancialInstruments/CorporateActions/InfoDividend",
+  "https://web.archive.org/web/20191206150836id_/https://bvb.ro/FinancialInstruments/CorporateActions/InfoDividend",
+  "https://web.archive.org/web/20201211024658id_/https://bvb.ro/FinancialInstruments/CorporateActions/InfoDividend",
+  "https://web.archive.org/web/20211208024351id_/https://bvb.ro/FinancialInstruments/CorporateActions/InfoDividend",
+  "https://web.archive.org/web/20221221142707id_/https://bvb.ro/FinancialInstruments/CorporateActions/InfoDividend",
+  "https://web.archive.org/web/20231208045650id_/https://bvb.ro/FinancialInstruments/CorporateActions/InfoDividend",
+  "https://web.archive.org/web/20241208131618id_/https://bvb.ro/FinancialInstruments/CorporateActions/InfoDividend",
+  "https://web.archive.org/web/20251105041714id_/https://bvb.ro/FinancialInstruments/CorporateActions/InfoDividend",
+  "https://bvb.ro/FinancialInstruments/CorporateActions/InfoDividend"
+ ],
+ "citit": "2026-12-03",
+ "plati": [
+  {
+   "simbol": "AAG",
+   "data_ex": "2018-05-16",
+   "dividend": "0.090000",
+   "an": 2017
+  },
+  {
+   "simbol": "AAG",
+   "data_ex": "2019-05-14",
+   "dividend": "0.150000",
+   "an": 2018
+  },
+  {
+   "simbol": "AAG",
+   "data_ex": "2020-05-12",
+   "dividend": "0.210000",
+   "an": 2019
+  },
+  {
+   "simbol": "AAG",
+   "data_ex": "2021-05-17",
+   "dividend": "0.100000",
+   "an": 2020
+  },
+  {
+   "simbol": "AAG",
+   "data_ex": "2022-05-17",
+   "dividend": "0.200000",
+   "an": 2021
+  },
+  {
+   "simbol": "AAG",
+   "data_ex": "2023-05-16",
+   "dividend": "0.300000",
+   "an": 2022
+  },
+  {
+   "simbol": "AAG",
+   "data_ex": "2024-05-15",
+   "dividend": "0.250000",
+   "an": 2023
+  },
+  {
+   "simbol": "AAG",
+   "data_ex": "2025-05-06",
+   "dividend": "0.300000",
+   "an": 2024
+  },
+  {
+   "simbol": "AAG",
+   "data_ex": "2026-06-16",
+   "dividend": "0.110000",
+   "an": 2025
+  },
+  {
+   "simbol": "AER",
+   "data_ex": "2014-04-24",
+   "dividend": "1.7309",
+   "an": 2013
+  },
+  {
+   "simbol": "AER",
+   "data_ex": "2015-04-28",
+   "dividend": "2.8000",
+   "an": 2014
+  },
+  {
+   "simbol": "ALBZ",
+   "data_ex": "2013-05-16",
+   "dividend": "0.0105",
+   "an": 2012
+  },
+  {
+   "simbol": "ALBZ",
+   "data_ex": "2015-07-30",
+   "dividend": "0.0185",
+   "an": 2014
+  },
+  {
+   "simbol": "ALR",
+   "data_ex": "2012-05-11",
+   "dividend": "0.3165",
+   "an": 2011
+  },
+  {
+   "simbol": "ALR",
+   "data_ex": "2017-05-18",
+   "dividend": "0.094170",
+   "an": 2016
+  },
+  {
+   "simbol": "ALR",
+   "data_ex": "2018-05-14",
+   "dividend": "0.535230",
+   "an": 2017
+  },
+  {
+   "simbol": "ALR",
+   "data_ex": "2019-01-07",
+   "dividend": "0.457560",
+   "an": 2018
+  },
+  {
+   "simbol": "ALU",
+   "data_ex": "2014-05-13",
+   "dividend": "0.6400",
+   "an": 2013
+  },
+  {
+   "simbol": "ALU",
+   "data_ex": "2016-05-13",
+   "dividend": "0.1200",
+   "an": 2015
+  },
+  {
+   "simbol": "ALU",
+   "data_ex": "2018-05-18",
+   "dividend": "0.416000",
+   "an": 2017
+  },
+  {
+   "simbol": "ALU",
+   "data_ex": "2020-09-11",
+   "dividend": "0.096000",
+   "an": 2019
+  },
+  {
+   "simbol": "ALU",
+   "data_ex": "2021-05-24",
+   "dividend": "0.110000",
+   "an": 2020
+  },
+  {
+   "simbol": "ALU",
+   "data_ex": "2022-05-24",
+   "dividend": "0.192000",
+   "an": 2021
+  },
+  {
+   "simbol": "ALU",
+   "data_ex": "2023-05-24",
+   "dividend": "0.200000",
+   "an": 2022
+  },
+  {
+   "simbol": "ALU",
+   "data_ex": "2024-07-05",
+   "dividend": "0.200000",
+   "an": 2023
+  },
+  {
+   "simbol": "ALU",
+   "data_ex": "2025-07-04",
+   "dividend": "0.170000",
+   "an": 2024
+  },
+  {
+   "simbol": "ALU",
+   "data_ex": "2026-07-08",
+   "dividend": "0.200000",
+   "an": 2025
+  },
+  {
+   "simbol": "APC",
+   "data_ex": "2012-05-11",
+   "dividend": "0.0900",
+   "an": 2011
+  },
+  {
+   "simbol": "APC",
+   "data_ex": "2013-05-13",
+   "dividend": "0.0680",
+   "an": 2012
+  },
+  {
+   "simbol": "APC",
+   "data_ex": "2014-05-15",
+   "dividend": "0.0610",
+   "an": 2013
+  },
+  {
+   "simbol": "AQ",
+   "data_ex": "2022-05-16",
+   "dividend": "0.044200",
+   "an": 2021
+  },
+  {
+   "simbol": "AQ",
+   "data_ex": "2022-11-16",
+   "dividend": "0.026320",
+   "an": 2022
+  },
+  {
+   "simbol": "AQ",
+   "data_ex": "2023-05-16",
+   "dividend": "0.040770",
+   "an": 2022
+  },
+  {
+   "simbol": "AQ",
+   "data_ex": "2024-05-20",
+   "dividend": "0.070840",
+   "an": 2023
+  },
+  {
+   "simbol": "AQ",
+   "data_ex": "2025-05-20",
+   "dividend": "0.049900",
+   "an": 2024
+  },
+  {
+   "simbol": "AQ",
+   "data_ex": "2026-10-12",
+   "dividend": "0.014500",
+   "an": 2025
+  },
+  {
+   "simbol": "ARS",
+   "data_ex": "2012-04-25",
+   "dividend": "0.0720",
+   "an": 2011
+  },
+  {
+   "simbol": "ARS",
+   "data_ex": "2013-05-15",
+   "dividend": "0.0900",
+   "an": 2012
+  },
+  {
+   "simbol": "ARS",
+   "data_ex": "2014-05-14",
+   "dividend": "0.0890",
+   "an": 2013
+  },
+  {
+   "simbol": "ARS",
+   "data_ex": "2015-10-01",
+   "dividend": "0.0890",
+   "an": 2014
+  },
+  {
+   "simbol": "ARS",
+   "data_ex": "2016-08-31",
+   "dividend": "0.0840",
+   "an": 2015
+  },
+  {
+   "simbol": "ARS",
+   "data_ex": "2017-08-31",
+   "dividend": "0.0900",
+   "an": 2016
+  },
+  {
+   "simbol": "ARS",
+   "data_ex": "2018-08-30",
+   "dividend": "0.094000",
+   "an": 2017
+  },
+  {
+   "simbol": "ARS",
+   "data_ex": "2019-06-06",
+   "dividend": "0.108000",
+   "an": 2018
+  },
+  {
+   "simbol": "ARS",
+   "data_ex": "2020-06-03",
+   "dividend": "0.130000",
+   "an": 2019
+  },
+  {
+   "simbol": "ARS",
+   "data_ex": "2021-05-31",
+   "dividend": "0.120000",
+   "an": 2020
+  },
+  {
+   "simbol": "ARS",
+   "data_ex": "2022-05-09",
+   "dividend": "0.150000",
+   "an": 2021
+  },
+  {
+   "simbol": "ARS",
+   "data_ex": "2023-05-11",
+   "dividend": "0.180000",
+   "an": 2022
+  },
+  {
+   "simbol": "ARS",
+   "data_ex": "2024-05-08",
+   "dividend": "0.210000",
+   "an": 2023
+  },
+  {
+   "simbol": "ARS",
+   "data_ex": "2025-05-14",
+   "dividend": "0.240000",
+   "an": 2024
+  },
+  {
+   "simbol": "ARS",
+   "data_ex": "2026-05-14",
+   "dividend": "0.350000",
+   "an": 2025
+  },
+  {
+   "simbol": "ART",
+   "data_ex": "2019-09-12",
+   "dividend": "0.122922",
+   "an": 2018
+  },
+  {
+   "simbol": "ARTE",
+   "data_ex": "2012-04-17",
+   "dividend": "0.2381",
+   "an": 2011
+  },
+  {
+   "simbol": "ARTE",
+   "data_ex": "2013-05-16",
+   "dividend": "0.5953",
+   "an": 2012
+  },
+  {
+   "simbol": "ARTE",
+   "data_ex": "2014-04-24",
+   "dividend": "0.3571",
+   "an": 2013
+  },
+  {
+   "simbol": "ARTE",
+   "data_ex": "2015-05-25",
+   "dividend": "0.3571",
+   "an": 2014
+  },
+  {
+   "simbol": "ARTE",
+   "data_ex": "2016-06-14",
+   "dividend": "0.5264",
+   "an": 2015
+  },
+  {
+   "simbol": "ARTE",
+   "data_ex": "2017-06-14",
+   "dividend": "0.3158",
+   "an": 2016
+  },
+  {
+   "simbol": "ARTE",
+   "data_ex": "2018-06-13",
+   "dividend": "0.421060",
+   "an": 2017
+  },
+  {
+   "simbol": "ARTE",
+   "data_ex": "2019-05-13",
+   "dividend": "0.631578",
+   "an": 2018
+  },
+  {
+   "simbol": "ARTE",
+   "data_ex": "2020-08-20",
+   "dividend": "0.694740",
+   "an": 2019
+  },
+  {
+   "simbol": "ARTE",
+   "data_ex": "2021-05-13",
+   "dividend": "0.663170",
+   "an": 2020
+  },
+  {
+   "simbol": "ARTE",
+   "data_ex": "2022-08-10",
+   "dividend": "0.736840",
+   "an": 2021
+  },
+  {
+   "simbol": "ARTE",
+   "data_ex": "2023-05-09",
+   "dividend": "0.869560",
+   "an": 2022
+  },
+  {
+   "simbol": "ARTE",
+   "data_ex": "2024-05-13",
+   "dividend": "0.652170",
+   "an": 2023
+  },
+  {
+   "simbol": "ARTE",
+   "data_ex": "2025-07-14",
+   "dividend": "0.388889",
+   "an": 2024
+  },
+  {
+   "simbol": "ARTE",
+   "data_ex": "2026-06-02",
+   "dividend": "0.333334",
+   "an": 2024
+  },
+  {
+   "simbol": "ATB",
+   "data_ex": "2012-05-11",
+   "dividend": "0.0152",
+   "an": 2011
+  },
+  {
+   "simbol": "ATB",
+   "data_ex": "2013-05-13",
+   "dividend": "0.0364",
+   "an": 2012
+  },
+  {
+   "simbol": "ATB",
+   "data_ex": "2014-05-13",
+   "dividend": "0.0230",
+   "an": 2013
+  },
+  {
+   "simbol": "ATB",
+   "data_ex": "2015-09-14",
+   "dividend": "0.0234",
+   "an": 2014
+  },
+  {
+   "simbol": "ATB",
+   "data_ex": "2016-08-31",
+   "dividend": "0.020785",
+   "an": 2015
+  },
+  {
+   "simbol": "ATB",
+   "data_ex": "2017-08-31",
+   "dividend": "0.038351",
+   "an": 2016
+  },
+  {
+   "simbol": "ATB",
+   "data_ex": "2018-08-30",
+   "dividend": "0.026553",
+   "an": 2017
+  },
+  {
+   "simbol": "ATB",
+   "data_ex": "2019-09-02",
+   "dividend": "0.009991",
+   "an": 2018
+  },
+  {
+   "simbol": "ATB",
+   "data_ex": "2020-08-28",
+   "dividend": "0.029879",
+   "an": 2019
+  },
+  {
+   "simbol": "ATB",
+   "data_ex": "2021-09-02",
+   "dividend": "0.003306",
+   "an": 2020
+  },
+  {
+   "simbol": "ATB",
+   "data_ex": "2022-09-12",
+   "dividend": "0.003198",
+   "an": 2021
+  },
+  {
+   "simbol": "ATB",
+   "data_ex": "2023-09-12",
+   "dividend": "0.007922",
+   "an": 2022
+  },
+  {
+   "simbol": "ATB",
+   "data_ex": "2024-09-23",
+   "dividend": "0.082922",
+   "an": 2023
+  },
+  {
+   "simbol": "ATB",
+   "data_ex": "2025-09-25",
+   "dividend": "0.020557",
+   "an": 2024
+  },
+  {
+   "simbol": "ATB",
+   "data_ex": "2026-10-15",
+   "dividend": "0.035778",
+   "an": 2025
+  },
+  {
+   "simbol": "BCM",
+   "data_ex": "2012-05-07",
+   "dividend": "0.0090",
+   "an": 2011
+  },
+  {
+   "simbol": "BCM",
+   "data_ex": "2014-05-14",
+   "dividend": "0.0080",
+   "an": 2013
+  },
+  {
+   "simbol": "BCM",
+   "data_ex": "2015-06-29",
+   "dividend": "0.0033",
+   "an": 2014
+  },
+  {
+   "simbol": "BCM",
+   "data_ex": "2016-06-30",
+   "dividend": "0.0030",
+   "an": 2015
+  },
+  {
+   "simbol": "BCM",
+   "data_ex": "2017-06-30",
+   "dividend": "0.0034",
+   "an": 2016
+  },
+  {
+   "simbol": "BCM",
+   "data_ex": "2018-06-28",
+   "dividend": "0.004000",
+   "an": 2017
+  },
+  {
+   "simbol": "BCM",
+   "data_ex": "2020-05-19",
+   "dividend": "0.014000",
+   "an": 2019
+  },
+  {
+   "simbol": "BIO",
+   "data_ex": "2012-05-09",
+   "dividend": "0.0100",
+   "an": 2011
+  },
+  {
+   "simbol": "BIO",
+   "data_ex": "2013-05-08",
+   "dividend": "0.0130",
+   "an": 2012
+  },
+  {
+   "simbol": "BIO",
+   "data_ex": "2015-06-22",
+   "dividend": "0.0150",
+   "an": 2014
+  },
+  {
+   "simbol": "BIO",
+   "data_ex": "2016-08-01",
+   "dividend": "0.0160",
+   "an": 2015
+  },
+  {
+   "simbol": "BIO",
+   "data_ex": "2017-08-17",
+   "dividend": "0.0170",
+   "an": 2016
+  },
+  {
+   "simbol": "BIO",
+   "data_ex": "2018-08-16",
+   "dividend": "0.019000",
+   "an": 2017
+  },
+  {
+   "simbol": "BIO",
+   "data_ex": "2019-08-19",
+   "dividend": "0.010000",
+   "an": 2018
+  },
+  {
+   "simbol": "BIO",
+   "data_ex": "2020-03-05",
+   "dividend": "0.010000",
+   "an": 2018
+  },
+  {
+   "simbol": "BIO",
+   "data_ex": "2020-08-13",
+   "dividend": "0.021000",
+   "an": 2019
+  },
+  {
+   "simbol": "BIO",
+   "data_ex": "2021-08-16",
+   "dividend": "0.022000",
+   "an": 2020
+  },
+  {
+   "simbol": "BIO",
+   "data_ex": "2022-08-22",
+   "dividend": "0.024000",
+   "an": 2021
+  },
+  {
+   "simbol": "BIO",
+   "data_ex": "2023-08-21",
+   "dividend": "0.030000",
+   "an": 2022
+  },
+  {
+   "simbol": "BIO",
+   "data_ex": "2024-08-20",
+   "dividend": "0.031000",
+   "an": 2023
+  },
+  {
+   "simbol": "BIO",
+   "data_ex": "2025-08-18",
+   "dividend": "0.031000",
+   "an": 2024
+  },
+  {
+   "simbol": "BIO",
+   "data_ex": "2026-05-13",
+   "dividend": "0.042000",
+   "an": 2025
+  },
+  {
+   "simbol": "BIO",
+   "data_ex": "2026-06-29",
+   "dividend": "0.140263",
+   "an": 2025
+  },
+  {
+   "simbol": "BRD",
+   "data_ex": "2012-05-10",
+   "dividend": "0.1669",
+   "an": 2011
+  },
+  {
+   "simbol": "BRD",
+   "data_ex": "2016-04-29",
+   "dividend": "0.3200",
+   "an": 2015
+  },
+  {
+   "simbol": "BRD",
+   "data_ex": "2017-05-08",
+   "dividend": "0.7300",
+   "an": 2016
+  },
+  {
+   "simbol": "BRD",
+   "data_ex": "2018-05-08",
+   "dividend": "1.640000",
+   "an": 2017
+  },
+  {
+   "simbol": "BRD",
+   "data_ex": "2019-05-09",
+   "dividend": "1.640000",
+   "an": 2018
+  },
+  {
+   "simbol": "BRD",
+   "data_ex": "2021-05-12",
+   "dividend": "0.074900",
+   "an": 2020
+  },
+  {
+   "simbol": "BRD",
+   "data_ex": "2022-03-11",
+   "dividend": "2.416400",
+   "an": 2020
+  },
+  {
+   "simbol": "BRD",
+   "data_ex": "2022-05-13",
+   "dividend": "1.285000",
+   "an": 2021
+  },
+  {
+   "simbol": "BRD",
+   "data_ex": "2024-01-05",
+   "dividend": "0.922600",
+   "an": 2022
+  },
+  {
+   "simbol": "BRD",
+   "data_ex": "2024-05-16",
+   "dividend": "1.172500",
+   "an": 2023
+  },
+  {
+   "simbol": "BRD",
+   "data_ex": "2025-05-12",
+   "dividend": "1.058100",
+   "an": 2024
+  },
+  {
+   "simbol": "BRD",
+   "data_ex": "2026-05-18",
+   "dividend": "1.075200",
+   "an": 2025
+  },
+  {
+   "simbol": "BRK",
+   "data_ex": "2022-06-16",
+   "dividend": "0.021100",
+   "an": 2021
+  },
+  {
+   "simbol": "BRM",
+   "data_ex": "2012-05-11",
+   "dividend": "0.0600",
+   "an": 2011
+  },
+  {
+   "simbol": "BRM",
+   "data_ex": "2013-05-13",
+   "dividend": "0.0650",
+   "an": 2012
+  },
+  {
+   "simbol": "BRM",
+   "data_ex": "2014-04-28",
+   "dividend": "0.0550",
+   "an": 2013
+  },
+  {
+   "simbol": "BRM",
+   "data_ex": "2015-06-08",
+   "dividend": "0.0400",
+   "an": 2014
+  },
+  {
+   "simbol": "BRM",
+   "data_ex": "2016-06-08",
+   "dividend": "0.0600",
+   "an": 2015
+  },
+  {
+   "simbol": "BRM",
+   "data_ex": "2017-06-15",
+   "dividend": "0.0650",
+   "an": 2016
+  },
+  {
+   "simbol": "BRM",
+   "data_ex": "2018-05-30",
+   "dividend": "0.070000",
+   "an": 2017
+  },
+  {
+   "simbol": "BRM",
+   "data_ex": "2019-05-30",
+   "dividend": "0.070000",
+   "an": 2018
+  },
+  {
+   "simbol": "BRM",
+   "data_ex": "2020-07-28",
+   "dividend": "0.080000",
+   "an": 2019
+  },
+  {
+   "simbol": "BRM",
+   "data_ex": "2021-07-26",
+   "dividend": "0.070000",
+   "an": 2020
+  },
+  {
+   "simbol": "BRM",
+   "data_ex": "2022-07-26",
+   "dividend": "0.075000",
+   "an": 2021
+  },
+  {
+   "simbol": "BRM",
+   "data_ex": "2023-07-26",
+   "dividend": "0.068000",
+   "an": 2022
+  },
+  {
+   "simbol": "BRM",
+   "data_ex": "2024-07-25",
+   "dividend": "0.067000",
+   "an": 2023
+  },
+  {
+   "simbol": "BRM",
+   "data_ex": "2025-07-16",
+   "dividend": "0.070000",
+   "an": 2024
+  },
+  {
+   "simbol": "BRM",
+   "data_ex": "2026-07-17",
+   "dividend": "0.070000",
+   "an": 2025
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2015-06-29",
+   "dividend": "4.8000",
+   "an": 2014
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2015-08-27",
+   "dividend": "10.0000",
+   "an": 2014
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2016-06-29",
+   "dividend": "3.4500",
+   "an": 2015
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2016-09-06",
+   "dividend": "3.0700",
+   "an": 2015
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2016-09-29",
+   "dividend": "4.5000",
+   "an": 2015
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2016-10-25",
+   "dividend": "4.1000",
+   "an": 2015
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2017-09-27",
+   "dividend": "6.4000",
+   "an": 2016
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2017-10-26",
+   "dividend": "7.8000",
+   "an": 2016
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2018-06-28",
+   "dividend": "10.000000",
+   "an": 2017
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2018-09-27",
+   "dividend": "5.000000",
+   "an": 2017
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2018-10-24",
+   "dividend": "5.000000",
+   "an": 2017
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2019-05-29",
+   "dividend": "2.000000",
+   "an": 2018
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2019-06-14",
+   "dividend": "6.000000",
+   "an": 2018
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2019-06-28",
+   "dividend": "13.000000",
+   "an": 2018
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2019-10-23",
+   "dividend": "2.000000",
+   "an": 2018
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2020-06-10",
+   "dividend": "4.000000",
+   "an": 2019
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2020-06-30",
+   "dividend": "11.000000",
+   "an": 2019
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2020-10-23",
+   "dividend": "5.000000",
+   "an": 2019
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2021-06-10",
+   "dividend": "3.500000",
+   "an": 2020
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2021-06-18",
+   "dividend": "8.000000",
+   "an": 2020
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2021-08-26",
+   "dividend": "6.500000",
+   "an": 2020
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2022-02-18",
+   "dividend": "5.000000",
+   "an": 2021
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2022-06-09",
+   "dividend": "6.000000",
+   "an": 2021
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2022-06-24",
+   "dividend": "10.000000",
+   "an": 2021
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2022-07-27",
+   "dividend": "4.000000",
+   "an": 2021
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2023-06-02",
+   "dividend": "4.000000",
+   "an": 2022
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2023-06-22",
+   "dividend": "11.000000",
+   "an": 2022
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2023-09-28",
+   "dividend": "105.000000",
+   "an": 2022
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2024-06-06",
+   "dividend": "21.000000",
+   "an": 2023
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2024-07-19",
+   "dividend": "3.000000",
+   "an": 2023
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2025-06-12",
+   "dividend": "18.000000",
+   "an": 2024
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2025-10-27",
+   "dividend": "3.000000",
+   "an": 2024
+  },
+  {
+   "simbol": "BTF",
+   "data_ex": "2026-06-16",
+   "dividend": "9.000000",
+   "an": 2025
+  },
+  {
+   "simbol": "BVB",
+   "data_ex": "2012-05-17",
+   "dividend": "2.1417",
+   "an": 2011
+  },
+  {
+   "simbol": "BVB",
+   "data_ex": "2013-05-13",
+   "dividend": "1.1198",
+   "an": 2012
+  },
+  {
+   "simbol": "BVB",
+   "data_ex": "2014-05-13",
+   "dividend": "1.1777",
+   "an": 2013
+  },
+  {
+   "simbol": "BVB",
+   "data_ex": "2015-06-04",
+   "dividend": "1.4579",
+   "an": 2014
+  },
+  {
+   "simbol": "BVB",
+   "data_ex": "2016-05-16",
+   "dividend": "0.8687",
+   "an": 2015
+  },
+  {
+   "simbol": "BVB",
+   "data_ex": "2017-05-15",
+   "dividend": "0.920280",
+   "an": 2016
+  },
+  {
+   "simbol": "BVB",
+   "data_ex": "2018-05-21",
+   "dividend": "1.686200",
+   "an": 2017
+  },
+  {
+   "simbol": "BVB",
+   "data_ex": "2019-06-06",
+   "dividend": "1.125930",
+   "an": 2018
+  },
+  {
+   "simbol": "BVB",
+   "data_ex": "2020-05-18",
+   "dividend": "0.822227",
+   "an": 2019
+  },
+  {
+   "simbol": "BVB",
+   "data_ex": "2021-06-09",
+   "dividend": "1.067200",
+   "an": 2020
+  },
+  {
+   "simbol": "BVB",
+   "data_ex": "2022-06-02",
+   "dividend": "0.959200",
+   "an": 2021
+  },
+  {
+   "simbol": "BVB",
+   "data_ex": "2023-06-20",
+   "dividend": "1.291800",
+   "an": 2022
+  },
+  {
+   "simbol": "BVB",
+   "data_ex": "2024-08-19",
+   "dividend": "1.555000",
+   "an": 2023
+  },
+  {
+   "simbol": "CAOR",
+   "data_ex": "2024-05-30",
+   "dividend": "0.186600",
+   "an": 2023
+  },
+  {
+   "simbol": "CAOR",
+   "data_ex": "2025-05-15",
+   "dividend": "0.217000",
+   "an": 2024
+  },
+  {
+   "simbol": "CBC",
+   "data_ex": "2012-05-16",
+   "dividend": "0.5500",
+   "an": 2011
+  },
+  {
+   "simbol": "CBC",
+   "data_ex": "2014-05-15",
+   "dividend": "0.0200",
+   "an": 2013
+  },
+  {
+   "simbol": "CBC",
+   "data_ex": "2014-05-15",
+   "dividend": "0.0800",
+   "an": 2013
+  },
+  {
+   "simbol": "CBC",
+   "data_ex": "2015-05-27",
+   "dividend": "0.1900",
+   "an": 2014
+  },
+  {
+   "simbol": "CBC",
+   "data_ex": "2016-05-16",
+   "dividend": "0.4000",
+   "an": 2015
+  },
+  {
+   "simbol": "CBC",
+   "data_ex": "2018-05-15",
+   "dividend": "0.250000",
+   "an": 2017
+  },
+  {
+   "simbol": "CBC",
+   "data_ex": "2019-05-20",
+   "dividend": "0.300000",
+   "an": 2018
+  },
+  {
+   "simbol": "CBC",
+   "data_ex": "2023-07-06",
+   "dividend": "29.845522",
+   "an": 2023
+  },
+  {
+   "simbol": "CBC",
+   "data_ex": "2025-05-15",
+   "dividend": "1.130000",
+   "an": 2024
+  },
+  {
+   "simbol": "CFH",
+   "data_ex": "2026-06-05",
+   "dividend": "0.962600",
+   "an": 2025
+  },
+  {
+   "simbol": "CMCM",
+   "data_ex": "2014-05-12",
+   "dividend": "0.0040",
+   "an": 2013
+  },
+  {
+   "simbol": "CMCM",
+   "data_ex": "2015-05-26",
+   "dividend": "0.0024",
+   "an": 2014
+  },
+  {
+   "simbol": "CMF",
+   "data_ex": "2012-05-09",
+   "dividend": "0.0189",
+   "an": 2011
+  },
+  {
+   "simbol": "CMF",
+   "data_ex": "2013-05-02",
+   "dividend": "0.0800",
+   "an": 2012
+  },
+  {
+   "simbol": "CMF",
+   "data_ex": "2014-05-09",
+   "dividend": "0.1099",
+   "an": 2013
+  },
+  {
+   "simbol": "CMF",
+   "data_ex": "2015-06-25",
+   "dividend": "0.1910",
+   "an": 2014
+  },
+  {
+   "simbol": "CMF",
+   "data_ex": "2016-06-29",
+   "dividend": "0.1000",
+   "an": 2015
+  },
+  {
+   "simbol": "CMF",
+   "data_ex": "2017-06-28",
+   "dividend": "0.1650",
+   "an": 2016
+  },
+  {
+   "simbol": "CMF",
+   "data_ex": "2018-06-27",
+   "dividend": "0.072160",
+   "an": 2017
+  },
+  {
+   "simbol": "CMF",
+   "data_ex": "2019-06-26",
+   "dividend": "0.062500",
+   "an": 2018
+  },
+  {
+   "simbol": "CMF",
+   "data_ex": "2020-06-22",
+   "dividend": "0.066700",
+   "an": 2019
+  },
+  {
+   "simbol": "CMF",
+   "data_ex": "2021-06-23",
+   "dividend": "0.066700",
+   "an": 2020
+  },
+  {
+   "simbol": "CMF",
+   "data_ex": "2022-07-04",
+   "dividend": "0.066700",
+   "an": 2021
+  },
+  {
+   "simbol": "CMF",
+   "data_ex": "2023-04-27",
+   "dividend": "0.180000",
+   "an": 2022
+  },
+  {
+   "simbol": "CMF",
+   "data_ex": "2023-11-13",
+   "dividend": "0.208000",
+   "an": 2023
+  },
+  {
+   "simbol": "CMF",
+   "data_ex": "2024-08-28",
+   "dividend": "0.207000",
+   "an": 2023
+  },
+  {
+   "simbol": "CMF",
+   "data_ex": "2025-05-28",
+   "dividend": "0.249000",
+   "an": 2024
+  },
+  {
+   "simbol": "CMF",
+   "data_ex": "2025-10-27",
+   "dividend": "0.223000",
+   "an": 2025
+  },
+  {
+   "simbol": "CMF",
+   "data_ex": "2026-09-01",
+   "dividend": "0.073000",
+   "an": 2025
+  },
+  {
+   "simbol": "CMP",
+   "data_ex": "2021-05-17",
+   "dividend": "0.013200",
+   "an": 2020
+  },
+  {
+   "simbol": "CMP",
+   "data_ex": "2022-05-19",
+   "dividend": "0.014300",
+   "an": 2021
+  },
+  {
+   "simbol": "CMP",
+   "data_ex": "2023-05-22",
+   "dividend": "0.002300",
+   "an": 2022
+  },
+  {
+   "simbol": "CMP",
+   "data_ex": "2024-05-23",
+   "dividend": "0.007050",
+   "an": 2023
+  },
+  {
+   "simbol": "CMP",
+   "data_ex": "2025-05-22",
+   "dividend": "0.003050",
+   "an": 2024
+  },
+  {
+   "simbol": "CNTE",
+   "data_ex": "2013-03-14",
+   "dividend": "9.8100",
+   "an": 2012
+  },
+  {
+   "simbol": "CNTE",
+   "data_ex": "2014-03-27",
+   "dividend": "11.2770",
+   "an": 2013
+  },
+  {
+   "simbol": "CNTE",
+   "data_ex": "2015-03-20",
+   "dividend": "7.0498",
+   "an": 2014
+  },
+  {
+   "simbol": "CNTE",
+   "data_ex": "2016-03-25",
+   "dividend": "4.2070",
+   "an": 2015
+  },
+  {
+   "simbol": "CNTE",
+   "data_ex": "2017-03-31",
+   "dividend": "0.8100",
+   "an": 2016
+  },
+  {
+   "simbol": "COTE",
+   "data_ex": "2012-05-15",
+   "dividend": "2.5715",
+   "an": 2011
+  },
+  {
+   "simbol": "COTE",
+   "data_ex": "2013-05-17",
+   "dividend": "3.2678",
+   "an": 2012
+  },
+  {
+   "simbol": "COTE",
+   "data_ex": "2014-05-15",
+   "dividend": "3.4119",
+   "an": 2013
+  },
+  {
+   "simbol": "COTE",
+   "data_ex": "2015-07-02",
+   "dividend": "5.9410",
+   "an": 2014
+  },
+  {
+   "simbol": "COTE",
+   "data_ex": "2016-07-05",
+   "dividend": "7.299888",
+   "an": 2015
+  },
+  {
+   "simbol": "COTE",
+   "data_ex": "2017-06-29",
+   "dividend": "16.582363",
+   "an": 2016
+  },
+  {
+   "simbol": "COTE",
+   "data_ex": "2017-11-09",
+   "dividend": "9.818045",
+   "an": 2016
+  },
+  {
+   "simbol": "COTE",
+   "data_ex": "2018-06-11",
+   "dividend": "8.041683",
+   "an": 2017
+  },
+  {
+   "simbol": "COTE",
+   "data_ex": "2019-06-10",
+   "dividend": "7.467827",
+   "an": 2018
+  },
+  {
+   "simbol": "COTE",
+   "data_ex": "2020-06-10",
+   "dividend": "7.052311",
+   "an": 2019
+  },
+  {
+   "simbol": "COTE",
+   "data_ex": "2021-06-07",
+   "dividend": "6.896592",
+   "an": 2020
+  },
+  {
+   "simbol": "COTE",
+   "data_ex": "2022-05-24",
+   "dividend": "7.283585",
+   "an": 2021
+  },
+  {
+   "simbol": "COTE",
+   "data_ex": "2023-05-24",
+   "dividend": "6.873805",
+   "an": 2022
+  },
+  {
+   "simbol": "COTE",
+   "data_ex": "2024-05-28",
+   "dividend": "6.786409",
+   "an": 2023
+  },
+  {
+   "simbol": "COTE",
+   "data_ex": "2025-05-28",
+   "dividend": "6.763163",
+   "an": 2024
+  },
+  {
+   "simbol": "COTE",
+   "data_ex": "2026-05-27",
+   "dividend": "5.361894",
+   "an": 2025
+  },
+  {
+   "simbol": "COTR",
+   "data_ex": "2013-05-16",
+   "dividend": "1.2000",
+   "an": 2012
+  },
+  {
+   "simbol": "COTR",
+   "data_ex": "2017-08-29",
+   "dividend": "1.2000",
+   "an": 2016
+  },
+  {
+   "simbol": "COTR",
+   "data_ex": "2017-11-22",
+   "dividend": "1.6500",
+   "an": 2016
+  },
+  {
+   "simbol": "COTR",
+   "data_ex": "2018-05-15",
+   "dividend": "2.800000",
+   "an": 2017
+  },
+  {
+   "simbol": "COTR",
+   "data_ex": "2018-09-24",
+   "dividend": "3.000000",
+   "an": 2018
+  },
+  {
+   "simbol": "COTR",
+   "data_ex": "2019-01-07",
+   "dividend": "1.900000",
+   "an": 2018
+  },
+  {
+   "simbol": "COTR",
+   "data_ex": "2019-11-25",
+   "dividend": "5.000000",
+   "an": 2019
+  },
+  {
+   "simbol": "COTR",
+   "data_ex": "2020-05-21",
+   "dividend": "4.250000",
+   "an": 2019
+  },
+  {
+   "simbol": "CRC",
+   "data_ex": "2021-05-17",
+   "dividend": "0.005099",
+   "an": 2020
+  },
+  {
+   "simbol": "CRC",
+   "data_ex": "2022-03-31",
+   "dividend": "0.196780",
+   "an": 2021
+  },
+  {
+   "simbol": "CRC",
+   "data_ex": "2022-09-30",
+   "dividend": "0.131187",
+   "an": 2022
+  },
+  {
+   "simbol": "CRC",
+   "data_ex": "2022-12-15",
+   "dividend": "0.416519",
+   "an": 2022
+  },
+  {
+   "simbol": "CRC",
+   "data_ex": "2023-07-06",
+   "dividend": "0.088551",
+   "an": 2022
+  },
+  {
+   "simbol": "DIGI",
+   "data_ex": "2018-05-21",
+   "dividend": "0.350000",
+   "an": 2017
+  },
+  {
+   "simbol": "DIGI",
+   "data_ex": "2019-05-15",
+   "dividend": "0.500000",
+   "an": 2018
+  },
+  {
+   "simbol": "DIGI",
+   "data_ex": "2020-05-15",
+   "dividend": "0.650000",
+   "an": 2019
+  },
+  {
+   "simbol": "DIGI",
+   "data_ex": "2021-06-02",
+   "dividend": "0.750000",
+   "an": 2020
+  },
+  {
+   "simbol": "DIGI",
+   "data_ex": "2022-09-13",
+   "dividend": "0.850000",
+   "an": 2021
+  },
+  {
+   "simbol": "DIGI",
+   "data_ex": "2023-08-30",
+   "dividend": "1.000000",
+   "an": 2022
+  },
+  {
+   "simbol": "DIGI",
+   "data_ex": "2024-07-03",
+   "dividend": "1.250000",
+   "an": 2023
+  },
+  {
+   "simbol": "DIGI",
+   "data_ex": "2025-06-26",
+   "dividend": "1.350000",
+   "an": 2024
+  },
+  {
+   "simbol": "DIGI",
+   "data_ex": "2026-07-07",
+   "dividend": "0.500000",
+   "an": 2025
+  },
+  {
+   "simbol": "EAI",
+   "data_ex": "2026-06-29",
+   "dividend": "0.210000",
+   "an": 2025
+  },
+  {
+   "simbol": "EFO",
+   "data_ex": "2013-04-17",
+   "dividend": "0.0018",
+   "an": 2012
+  },
+  {
+   "simbol": "EFO",
+   "data_ex": "2015-09-24",
+   "dividend": "0.0035",
+   "an": 2014
+  },
+  {
+   "simbol": "EFO",
+   "data_ex": "2016-08-16",
+   "dividend": "0.0054",
+   "an": 2015
+  },
+  {
+   "simbol": "EFO",
+   "data_ex": "2017-08-21",
+   "dividend": "0.0068",
+   "an": 2016
+  },
+  {
+   "simbol": "EFO",
+   "data_ex": "2018-08-22",
+   "dividend": "0.001450",
+   "an": 2017
+  },
+  {
+   "simbol": "EFO",
+   "data_ex": "2019-08-16",
+   "dividend": "0.008480",
+   "an": 2018
+  },
+  {
+   "simbol": "EFO",
+   "data_ex": "2020-08-18",
+   "dividend": "0.005500",
+   "an": 2019
+  },
+  {
+   "simbol": "EFO",
+   "data_ex": "2020-10-19",
+   "dividend": "0.018000",
+   "an": 2019
+  },
+  {
+   "simbol": "EFO",
+   "data_ex": "2021-08-18",
+   "dividend": "0.007000",
+   "an": 2020
+  },
+  {
+   "simbol": "EFO",
+   "data_ex": "2023-07-13",
+   "dividend": "0.021701",
+   "an": 2022
+  },
+  {
+   "simbol": "EFO",
+   "data_ex": "2026-07-13",
+   "dividend": "0.070000",
+   "an": 2025
+  },
+  {
+   "simbol": "EL",
+   "data_ex": "2015-07-09",
+   "dividend": "0.7217",
+   "an": 2014
+  },
+  {
+   "simbol": "EL",
+   "data_ex": "2016-07-11",
+   "dividend": "0.8600",
+   "an": 2015
+  },
+  {
+   "simbol": "EL",
+   "data_ex": "2017-06-07",
+   "dividend": "0.7415",
+   "an": 2016
+  },
+  {
+   "simbol": "EL",
+   "data_ex": "2018-06-07",
+   "dividend": "0.723700",
+   "an": 2017
+  },
+  {
+   "simbol": "EL",
+   "data_ex": "2019-06-06",
+   "dividend": "0.730000",
+   "an": 2018
+  },
+  {
+   "simbol": "EL",
+   "data_ex": "2020-06-05",
+   "dividend": "0.724800",
+   "an": 2019
+  },
+  {
+   "simbol": "EL",
+   "data_ex": "2021-06-02",
+   "dividend": "0.730000",
+   "an": 2020
+  },
+  {
+   "simbol": "EL",
+   "data_ex": "2022-05-24",
+   "dividend": "0.450000",
+   "an": 2021
+  },
+  {
+   "simbol": "EL",
+   "data_ex": "2023-05-30",
+   "dividend": "0.117800",
+   "an": 2022
+  },
+  {
+   "simbol": "EL",
+   "data_ex": "2024-05-30",
+   "dividend": "0.117800",
+   "an": 2023
+  },
+  {
+   "simbol": "EL",
+   "data_ex": "2025-06-03",
+   "dividend": "0.176700",
+   "an": 2024
+  },
+  {
+   "simbol": "EL",
+   "data_ex": "2026-06-02",
+   "dividend": "0.294500",
+   "an": 2025
+  },
+  {
+   "simbol": "ELGS",
+   "data_ex": "2015-05-13",
+   "dividend": "0.0600",
+   "an": 2014
+  },
+  {
+   "simbol": "ELGS",
+   "data_ex": "2016-09-01",
+   "dividend": "0.0950",
+   "an": 2015
+  },
+  {
+   "simbol": "ELGS",
+   "data_ex": "2017-05-15",
+   "dividend": "0.1800",
+   "an": 2016
+  },
+  {
+   "simbol": "ELGS",
+   "data_ex": "2018-05-15",
+   "dividend": "0.120000",
+   "an": 2017
+  },
+  {
+   "simbol": "ELGS",
+   "data_ex": "2019-06-10",
+   "dividend": "0.120000",
+   "an": 2018
+  },
+  {
+   "simbol": "ELMA",
+   "data_ex": "2012-04-26",
+   "dividend": "0.0040",
+   "an": 2011
+  },
+  {
+   "simbol": "ELMA",
+   "data_ex": "2013-05-29",
+   "dividend": "0.0040",
+   "an": 2012
+  },
+  {
+   "simbol": "ELMA",
+   "data_ex": "2014-05-28",
+   "dividend": "0.0040",
+   "an": 2013
+  },
+  {
+   "simbol": "ELMA",
+   "data_ex": "2015-05-26",
+   "dividend": "0.0040",
+   "an": 2014
+  },
+  {
+   "simbol": "ELMA",
+   "data_ex": "2019-05-14",
+   "dividend": "0.004000",
+   "an": 2018
+  },
+  {
+   "simbol": "ELMA",
+   "data_ex": "2020-08-17",
+   "dividend": "0.004000",
+   "an": 2019
+  },
+  {
+   "simbol": "ELMA",
+   "data_ex": "2023-08-16",
+   "dividend": "0.005000",
+   "an": 2022
+  },
+  {
+   "simbol": "EVER",
+   "data_ex": "2019-05-09",
+   "dividend": "0.030400",
+   "an": 2018
+  },
+  {
+   "simbol": "EVER",
+   "data_ex": "2020-05-18",
+   "dividend": "0.060000",
+   "an": 2019
+  },
+  {
+   "simbol": "EVER",
+   "data_ex": "2021-05-18",
+   "dividend": "0.043000",
+   "an": 2020
+  },
+  {
+   "simbol": "EVER",
+   "data_ex": "2022-05-17",
+   "dividend": "0.065000",
+   "an": 2021
+  },
+  {
+   "simbol": "EVER",
+   "data_ex": "2023-06-08",
+   "dividend": "0.090000",
+   "an": 2022
+  },
+  {
+   "simbol": "EVER",
+   "data_ex": "2024-05-21",
+   "dividend": "0.090000",
+   "an": 2023
+  },
+  {
+   "simbol": "EVER",
+   "data_ex": "2025-05-22",
+   "dividend": "0.110000",
+   "an": 2024
+  },
+  {
+   "simbol": "EVER",
+   "data_ex": "2026-06-02",
+   "dividend": "0.135000",
+   "an": 2024
+  },
+  {
+   "simbol": "FP",
+   "data_ex": "2012-05-10",
+   "dividend": "0.0385",
+   "an": 2011
+  },
+  {
+   "simbol": "FP",
+   "data_ex": "2013-05-13",
+   "dividend": "0.0409",
+   "an": 2012
+  },
+  {
+   "simbol": "FP",
+   "data_ex": "2018-06-08",
+   "dividend": "0.067800",
+   "an": 2017
+  },
+  {
+   "simbol": "FP",
+   "data_ex": "2019-06-07",
+   "dividend": "0.090300",
+   "an": 2018
+  },
+  {
+   "simbol": "FP",
+   "data_ex": "2020-06-09",
+   "dividend": "0.064200",
+   "an": 2019
+  },
+  {
+   "simbol": "FP",
+   "data_ex": "2021-05-27",
+   "dividend": "0.072000",
+   "an": 2020
+  },
+  {
+   "simbol": "FP",
+   "data_ex": "2021-08-05",
+   "dividend": "0.070000",
+   "an": 2020
+  },
+  {
+   "simbol": "FP",
+   "data_ex": "2022-01-27",
+   "dividend": "0.060000",
+   "an": 2020
+  },
+  {
+   "simbol": "FP",
+   "data_ex": "2022-06-02",
+   "dividend": "0.125000",
+   "an": 2021
+  },
+  {
+   "simbol": "FP",
+   "data_ex": "2023-05-11",
+   "dividend": "0.050000",
+   "an": 2022
+  },
+  {
+   "simbol": "FP",
+   "data_ex": "2023-09-07",
+   "dividend": "1.722500",
+   "an": 2023
+  },
+  {
+   "simbol": "FP",
+   "data_ex": "2024-05-16",
+   "dividend": "0.060000",
+   "an": 2023
+  },
+  {
+   "simbol": "FP",
+   "data_ex": "2025-05-27",
+   "dividend": "0.040900",
+   "an": 2024
+  },
+  {
+   "simbol": "FP",
+   "data_ex": "2025-11-03",
+   "dividend": "0.012283",
+   "an": 2024
+  },
+  {
+   "simbol": "FP",
+   "data_ex": "2026-10-15",
+   "dividend": "0.046000",
+   "an": 2026
+  },
+  {
+   "simbol": "H2O",
+   "data_ex": "2024-06-07",
+   "dividend": "13.990000",
+   "an": 2023
+  },
+  {
+   "simbol": "H2O",
+   "data_ex": "2025-06-03",
+   "dividend": "8.988897",
+   "an": 2024
+  },
+  {
+   "simbol": "H2O",
+   "data_ex": "2026-06-03",
+   "dividend": "7.348365",
+   "an": 2025
+  },
+  {
+   "simbol": "H2O",
+   "data_ex": "2026-09-08",
+   "dividend": "2.223197",
+   "an": 2025
+  },
+  {
+   "simbol": "IARV",
+   "data_ex": "2013-05-29",
+   "dividend": "0.0522",
+   "an": 2012
+  },
+  {
+   "simbol": "IARV",
+   "data_ex": "2014-05-13",
+   "dividend": "0.0752",
+   "an": 2013
+  },
+  {
+   "simbol": "IARV",
+   "data_ex": "2015-06-12",
+   "dividend": "0.1547",
+   "an": 2014
+  },
+  {
+   "simbol": "IARV",
+   "data_ex": "2016-06-14",
+   "dividend": "0.3473",
+   "an": 2015
+  },
+  {
+   "simbol": "IARV",
+   "data_ex": "2017-06-14",
+   "dividend": "0.3300",
+   "an": 2016
+  },
+  {
+   "simbol": "IARV",
+   "data_ex": "2018-06-14",
+   "dividend": "0.225000",
+   "an": 2017
+  },
+  {
+   "simbol": "IARV",
+   "data_ex": "2019-06-13",
+   "dividend": "0.630000",
+   "an": 2018
+  },
+  {
+   "simbol": "IARV",
+   "data_ex": "2020-06-25",
+   "dividend": "1.000000",
+   "an": 2019
+  },
+  {
+   "simbol": "IARV",
+   "data_ex": "2021-06-24",
+   "dividend": "0.422619",
+   "an": 2020
+  },
+  {
+   "simbol": "IARV",
+   "data_ex": "2022-06-27",
+   "dividend": "0.300000",
+   "an": 2021
+  },
+  {
+   "simbol": "IARV",
+   "data_ex": "2023-06-14",
+   "dividend": "0.291000",
+   "an": 2022
+  },
+  {
+   "simbol": "IARV",
+   "data_ex": "2024-06-13",
+   "dividend": "0.640000",
+   "an": 2023
+  },
+  {
+   "simbol": "IARV",
+   "data_ex": "2025-06-16",
+   "dividend": "0.290000",
+   "an": 2024
+  },
+  {
+   "simbol": "IARV",
+   "data_ex": "2026-06-25",
+   "dividend": "1.342000",
+   "an": 2025
+  },
+  {
+   "simbol": "IFR",
+   "data_ex": "2014-05-08",
+   "dividend": "25.0000",
+   "an": 2013
+  },
+  {
+   "simbol": "IMP",
+   "data_ex": "2017-10-02",
+   "dividend": "0.0404",
+   "an": 2016
+  },
+  {
+   "simbol": "IMP",
+   "data_ex": "2019-10-02",
+   "dividend": "0.034000",
+   "an": 2018
+  },
+  {
+   "simbol": "IMP",
+   "data_ex": "2020-07-24",
+   "dividend": "0.040000",
+   "an": 2019
+  },
+  {
+   "simbol": "INFINITY",
+   "data_ex": "2022-07-13",
+   "dividend": "0.030000",
+   "an": 2021
+  },
+  {
+   "simbol": "LION",
+   "data_ex": "2022-07-11",
+   "dividend": "0.060000",
+   "an": 2021
+  },
+  {
+   "simbol": "MECF",
+   "data_ex": "2013-05-13",
+   "dividend": "0.0060",
+   "an": 2012
+  },
+  {
+   "simbol": "MECF",
+   "data_ex": "2015-05-04",
+   "dividend": "0.0060",
+   "an": 2014
+  },
+  {
+   "simbol": "MECF",
+   "data_ex": "2016-06-07",
+   "dividend": "0.0050",
+   "an": 2015
+  },
+  {
+   "simbol": "MECF",
+   "data_ex": "2017-06-07",
+   "dividend": "0.0049",
+   "an": 2016
+  },
+  {
+   "simbol": "MECF",
+   "data_ex": "2020-05-11",
+   "dividend": "0.045850",
+   "an": 2019
+  },
+  {
+   "simbol": "MPN",
+   "data_ex": "2012-02-16",
+   "dividend": "0.0120",
+   "an": 2011
+  },
+  {
+   "simbol": "NC",
+   "data_ex": "2024-01-04",
+   "dividend": "0.040190",
+   "an": 2023
+  },
+  {
+   "simbol": "OIL",
+   "data_ex": "2012-05-14",
+   "dividend": "0.0034",
+   "an": 2011
+  },
+  {
+   "simbol": "OIL",
+   "data_ex": "2013-05-15",
+   "dividend": "0.0009",
+   "an": 2012
+  },
+  {
+   "simbol": "OIL",
+   "data_ex": "2015-07-23",
+   "dividend": "0.0004",
+   "an": 2014
+  },
+  {
+   "simbol": "OIL",
+   "data_ex": "2016-05-13",
+   "dividend": "0.004899",
+   "an": 2015
+  },
+  {
+   "simbol": "OIL",
+   "data_ex": "2017-05-12",
+   "dividend": "0.024424",
+   "an": 2016
+  },
+  {
+   "simbol": "OIL",
+   "data_ex": "2018-05-14",
+   "dividend": "0.007745",
+   "an": 2017
+  },
+  {
+   "simbol": "OIL",
+   "data_ex": "2019-05-16",
+   "dividend": "0.000078",
+   "an": 2018
+  },
+  {
+   "simbol": "OIL",
+   "data_ex": "2020-05-13",
+   "dividend": "0.001952",
+   "an": 2019
+  },
+  {
+   "simbol": "OIL",
+   "data_ex": "2021-05-17",
+   "dividend": "0.002762",
+   "an": 2020
+  },
+  {
+   "simbol": "OIL",
+   "data_ex": "2022-05-16",
+   "dividend": "0.007257",
+   "an": 2021
+  },
+  {
+   "simbol": "OIL",
+   "data_ex": "2023-05-18",
+   "dividend": "0.003180",
+   "an": 2022
+  },
+  {
+   "simbol": "OIL",
+   "data_ex": "2024-05-20",
+   "dividend": "0.003203",
+   "an": 2023
+  },
+  {
+   "simbol": "OIL",
+   "data_ex": "2025-05-16",
+   "dividend": "0.004477",
+   "an": 2024
+  },
+  {
+   "simbol": "OIL",
+   "data_ex": "2026-05-28",
+   "dividend": "0.006839",
+   "an": 2025
+  },
+  {
+   "simbol": "ONE",
+   "data_ex": "2021-09-27",
+   "dividend": "0.022726",
+   "an": 2020
+  },
+  {
+   "simbol": "ONE",
+   "data_ex": "2022-05-12",
+   "dividend": "0.016500",
+   "an": 2021
+  },
+  {
+   "simbol": "ONE",
+   "data_ex": "2022-10-17",
+   "dividend": "0.013000",
+   "an": 2022
+  },
+  {
+   "simbol": "ONE",
+   "data_ex": "2023-05-11",
+   "dividend": "0.010000",
+   "an": 2022
+  },
+  {
+   "simbol": "ONE",
+   "data_ex": "2024-01-15",
+   "dividend": "0.010000",
+   "an": 2023
+  },
+  {
+   "simbol": "ONE",
+   "data_ex": "2024-06-27",
+   "dividend": "0.010000",
+   "an": 2023
+  },
+  {
+   "simbol": "ONE",
+   "data_ex": "2024-10-29",
+   "dividend": "0.010000",
+   "an": 2024
+  },
+  {
+   "simbol": "ONE",
+   "data_ex": "2025-05-20",
+   "dividend": "0.360000",
+   "an": 2024
+  },
+  {
+   "simbol": "ONE",
+   "data_ex": "2025-11-03",
+   "dividend": "0.360000",
+   "an": 2024
+  },
+  {
+   "simbol": "ONE",
+   "data_ex": "2026-05-19",
+   "dividend": "0.440000",
+   "an": 2025
+  },
+  {
+   "simbol": "ONE",
+   "data_ex": "2026-11-25",
+   "dividend": "1.890000",
+   "an": 2026
+  },
+  {
+   "simbol": "PE",
+   "data_ex": "2025-06-19",
+   "dividend": "0.597276",
+   "an": 2024
+  },
+  {
+   "simbol": "PREB",
+   "data_ex": "2013-06-13",
+   "dividend": "0.0084",
+   "an": 2012
+  },
+  {
+   "simbol": "PREB",
+   "data_ex": "2016-05-30",
+   "dividend": "0.0110",
+   "an": 2015
+  },
+  {
+   "simbol": "PREB",
+   "data_ex": "2017-05-30",
+   "dividend": "0.0280",
+   "an": 2016
+  },
+  {
+   "simbol": "PREB",
+   "data_ex": "2019-05-09",
+   "dividend": "0.020760",
+   "an": 2018
+  },
+  {
+   "simbol": "PREB",
+   "data_ex": "2020-05-19",
+   "dividend": "0.020800",
+   "an": 2019
+  },
+  {
+   "simbol": "PREB",
+   "data_ex": "2021-05-24",
+   "dividend": "0.044000",
+   "an": 2020
+  },
+  {
+   "simbol": "PREH",
+   "data_ex": "2016-05-16",
+   "dividend": "0.013370",
+   "an": 2015
+  },
+  {
+   "simbol": "PREH",
+   "data_ex": "2017-06-14",
+   "dividend": "0.011629",
+   "an": 2016
+  },
+  {
+   "simbol": "PREH",
+   "data_ex": "2018-05-14",
+   "dividend": "0.013400",
+   "an": 2017
+  },
+  {
+   "simbol": "PREH",
+   "data_ex": "2019-06-20",
+   "dividend": "0.019000",
+   "an": 2018
+  },
+  {
+   "simbol": "PREH",
+   "data_ex": "2021-06-16",
+   "dividend": "0.090000",
+   "an": 2020
+  },
+  {
+   "simbol": "PREH",
+   "data_ex": "2022-06-16",
+   "dividend": "0.144000",
+   "an": 2021
+  },
+  {
+   "simbol": "PREH",
+   "data_ex": "2023-06-22",
+   "dividend": "0.100000",
+   "an": 2022
+  },
+  {
+   "simbol": "PTR",
+   "data_ex": "2012-05-11",
+   "dividend": "0.0290",
+   "an": 2011
+  },
+  {
+   "simbol": "PTR",
+   "data_ex": "2013-05-16",
+   "dividend": "0.0290",
+   "an": 2012
+  },
+  {
+   "simbol": "PTR",
+   "data_ex": "2014-05-16",
+   "dividend": "0.0300",
+   "an": 2013
+  },
+  {
+   "simbol": "PTR",
+   "data_ex": "2015-08-31",
+   "dividend": "0.0200",
+   "an": 2014
+  },
+  {
+   "simbol": "PTR",
+   "data_ex": "2018-05-15",
+   "dividend": "0.002600",
+   "an": 2017
+  },
+  {
+   "simbol": "PTR",
+   "data_ex": "2019-06-11",
+   "dividend": "0.018000",
+   "an": 2018
+  },
+  {
+   "simbol": "PTR",
+   "data_ex": "2020-06-18",
+   "dividend": "0.043700",
+   "an": 2019
+  },
+  {
+   "simbol": "PTR",
+   "data_ex": "2021-06-17",
+   "dividend": "0.120683",
+   "an": 2020
+  },
+  {
+   "simbol": "PTR",
+   "data_ex": "2022-10-05",
+   "dividend": "0.170900",
+   "an": 2021
+  },
+  {
+   "simbol": "PTR",
+   "data_ex": "2023-06-21",
+   "dividend": "0.008805",
+   "an": 2022
+  },
+  {
+   "simbol": "PTR",
+   "data_ex": "2024-06-25",
+   "dividend": "0.042301",
+   "an": 2023
+  },
+  {
+   "simbol": "PTR",
+   "data_ex": "2025-07-03",
+   "dividend": "0.036799",
+   "an": 2024
+  },
+  {
+   "simbol": "PTR",
+   "data_ex": "2026-07-06",
+   "dividend": "0.060092",
+   "an": 2025
+  },
+  {
+   "simbol": "RMAH",
+   "data_ex": "2012-04-26",
+   "dividend": "0.0200",
+   "an": 2011
+  },
+  {
+   "simbol": "RMAH",
+   "data_ex": "2013-05-02",
+   "dividend": "0.0200",
+   "an": 2012
+  },
+  {
+   "simbol": "RMAH",
+   "data_ex": "2014-04-25",
+   "dividend": "0.0150",
+   "an": 2013
+  },
+  {
+   "simbol": "RMAH",
+   "data_ex": "2015-09-14",
+   "dividend": "0.0150",
+   "an": 2014
+  },
+  {
+   "simbol": "RMAH",
+   "data_ex": "2017-09-05",
+   "dividend": "0.0066",
+   "an": 2016
+  },
+  {
+   "simbol": "RMAH",
+   "data_ex": "2018-08-16",
+   "dividend": "0.010000",
+   "an": 2017
+  },
+  {
+   "simbol": "RMAH",
+   "data_ex": "2019-09-09",
+   "dividend": "0.015000",
+   "an": 2018
+  },
+  {
+   "simbol": "RMAH",
+   "data_ex": "2020-05-14",
+   "dividend": "0.020000",
+   "an": 2019
+  },
+  {
+   "simbol": "RMAH",
+   "data_ex": "2021-05-17",
+   "dividend": "0.150000",
+   "an": 2020
+  },
+  {
+   "simbol": "RMAH",
+   "data_ex": "2022-07-18",
+   "dividend": "0.050000",
+   "an": 2021
+  },
+  {
+   "simbol": "RMAH",
+   "data_ex": "2023-09-05",
+   "dividend": "0.050000",
+   "an": 2022
+  },
+  {
+   "simbol": "RMAH",
+   "data_ex": "2024-09-11",
+   "dividend": "0.050000",
+   "an": 2023
+  },
+  {
+   "simbol": "RMAH",
+   "data_ex": "2025-09-11",
+   "dividend": "0.040000",
+   "an": 2024
+  },
+  {
+   "simbol": "RMAH",
+   "data_ex": "2026-09-14",
+   "dividend": "0.050000",
+   "an": 2025
+  },
+  {
+   "simbol": "ROCE",
+   "data_ex": "2012-05-16",
+   "dividend": "0.0099",
+   "an": 2011
+  },
+  {
+   "simbol": "ROCE",
+   "data_ex": "2013-08-28",
+   "dividend": "0.0061",
+   "an": 2012
+  },
+  {
+   "simbol": "ROCE",
+   "data_ex": "2014-05-16",
+   "dividend": "0.0038",
+   "an": 2013
+  },
+  {
+   "simbol": "ROCE",
+   "data_ex": "2015-10-20",
+   "dividend": "0.0076",
+   "an": 2014
+  },
+  {
+   "simbol": "ROCE",
+   "data_ex": "2016-10-13",
+   "dividend": "0.0085",
+   "an": 2015
+  },
+  {
+   "simbol": "ROCE",
+   "data_ex": "2017-10-03",
+   "dividend": "0.0076",
+   "an": 2016
+  },
+  {
+   "simbol": "ROCE",
+   "data_ex": "2018-10-03",
+   "dividend": "0.007600",
+   "an": 2017
+  },
+  {
+   "simbol": "ROCE",
+   "data_ex": "2019-10-03",
+   "dividend": "0.004000",
+   "an": 2018
+  },
+  {
+   "simbol": "ROCE",
+   "data_ex": "2021-05-24",
+   "dividend": "0.010000",
+   "an": 2020
+  },
+  {
+   "simbol": "ROCE",
+   "data_ex": "2022-10-03",
+   "dividend": "0.010000",
+   "an": 2021
+  },
+  {
+   "simbol": "ROCE",
+   "data_ex": "2022-12-08",
+   "dividend": "0.090000",
+   "an": 2021
+  },
+  {
+   "simbol": "ROCE",
+   "data_ex": "2023-05-24",
+   "dividend": "0.050000",
+   "an": 2022
+  },
+  {
+   "simbol": "ROCE",
+   "data_ex": "2024-08-08",
+   "dividend": "0.005000",
+   "an": 2023
+  },
+  {
+   "simbol": "ROCE",
+   "data_ex": "2026-05-06",
+   "dividend": "0.002900",
+   "an": 2024
+  },
+  {
+   "simbol": "SAFE",
+   "data_ex": "2021-07-19",
+   "dividend": "0.140000",
+   "an": 2020
+  },
+  {
+   "simbol": "SAFE",
+   "data_ex": "2022-06-08",
+   "dividend": "0.250000",
+   "an": 2021
+  },
+  {
+   "simbol": "SAFE",
+   "data_ex": "2023-06-22",
+   "dividend": "0.030000",
+   "an": 2022
+  },
+  {
+   "simbol": "SAFE",
+   "data_ex": "2025-11-27",
+   "dividend": "0.010000",
+   "an": 2024
+  },
+  {
+   "simbol": "SCD",
+   "data_ex": "2012-05-11",
+   "dividend": "0.0812",
+   "an": 2011
+  },
+  {
+   "simbol": "SCD",
+   "data_ex": "2013-05-13",
+   "dividend": "0.0480",
+   "an": 2012
+  },
+  {
+   "simbol": "SCD",
+   "data_ex": "2014-05-14",
+   "dividend": "0.0720",
+   "an": 2013
+  },
+  {
+   "simbol": "SCD",
+   "data_ex": "2015-06-18",
+   "dividend": "0.1679",
+   "an": 2014
+  },
+  {
+   "simbol": "SCD",
+   "data_ex": "2016-05-16",
+   "dividend": "0.0959",
+   "an": 2015
+  },
+  {
+   "simbol": "SCD",
+   "data_ex": "2017-05-16",
+   "dividend": "0.155890",
+   "an": 2016
+  },
+  {
+   "simbol": "SFG",
+   "data_ex": "2019-10-03",
+   "dividend": "0.352400",
+   "an": 2018
+  },
+  {
+   "simbol": "SFG",
+   "data_ex": "2020-03-18",
+   "dividend": "0.352500",
+   "an": 2018
+  },
+  {
+   "simbol": "SFG",
+   "data_ex": "2021-09-16",
+   "dividend": "0.902100",
+   "an": 2020
+  },
+  {
+   "simbol": "SFG",
+   "data_ex": "2022-05-06",
+   "dividend": "0.902100",
+   "an": 2020
+  },
+  {
+   "simbol": "SFG",
+   "data_ex": "2023-03-10",
+   "dividend": "0.515500",
+   "an": 2021
+  },
+  {
+   "simbol": "SFG",
+   "data_ex": "2023-09-18",
+   "dividend": "1.160000",
+   "an": 2022
+  },
+  {
+   "simbol": "SFG",
+   "data_ex": "2024-05-16",
+   "dividend": "1.050000",
+   "an": 2023
+  },
+  {
+   "simbol": "SFG",
+   "data_ex": "2024-10-21",
+   "dividend": "1.050000",
+   "an": 2023
+  },
+  {
+   "simbol": "SFG",
+   "data_ex": "2025-05-15",
+   "dividend": "1.090000",
+   "an": 2024
+  },
+  {
+   "simbol": "SFG",
+   "data_ex": "2025-11-24",
+   "dividend": "1.040000",
+   "an": 2024
+  },
+  {
+   "simbol": "SFG",
+   "data_ex": "2026-05-18",
+   "dividend": "1.060000",
+   "an": 2025
+  },
+  {
+   "simbol": "SFG",
+   "data_ex": "2026-11-12",
+   "dividend": "0.932000",
+   "an": 2025
+  },
+  {
+   "simbol": "SIF1",
+   "data_ex": "2012-05-16",
+   "dividend": "0.1000",
+   "an": 2011
+  },
+  {
+   "simbol": "SIF1",
+   "data_ex": "2015-08-13",
+   "dividend": "0.1000",
+   "an": 2014
+  },
+  {
+   "simbol": "SIF1",
+   "data_ex": "2022-07-11",
+   "dividend": "0.060000",
+   "an": 2021
+  },
+  {
+   "simbol": "SIF2",
+   "data_ex": "2012-04-25",
+   "dividend": "0.2200",
+   "an": 2011
+  },
+  {
+   "simbol": "SIF2",
+   "data_ex": "2013-04-18",
+   "dividend": "0.2400",
+   "an": 2012
+  },
+  {
+   "simbol": "SIF2",
+   "data_ex": "2014-04-30",
+   "dividend": "0.0660",
+   "an": 2013
+  },
+  {
+   "simbol": "SIF2",
+   "data_ex": "2015-06-08",
+   "dividend": "0.1012",
+   "an": 2014
+  },
+  {
+   "simbol": "SIF2",
+   "data_ex": "2016-06-07",
+   "dividend": "0.0450",
+   "an": 2015
+  },
+  {
+   "simbol": "SIF2",
+   "data_ex": "2017-09-11",
+   "dividend": "0.0440",
+   "an": 2016
+  },
+  {
+   "simbol": "SIF2",
+   "data_ex": "2018-09-11",
+   "dividend": "0.050000",
+   "an": 2017
+  },
+  {
+   "simbol": "SIF2",
+   "data_ex": "2019-05-09",
+   "dividend": "0.030400",
+   "an": 2018
+  },
+  {
+   "simbol": "SIF2",
+   "data_ex": "2020-05-18",
+   "dividend": "0.060000",
+   "an": 2019
+  },
+  {
+   "simbol": "SIF3",
+   "data_ex": "2012-05-16",
+   "dividend": "0.1712",
+   "an": 2011
+  },
+  {
+   "simbol": "SIF3",
+   "data_ex": "2013-05-08",
+   "dividend": "0.1750",
+   "an": 2012
+  },
+  {
+   "simbol": "SIF3",
+   "data_ex": "2015-06-24",
+   "dividend": "0.0125",
+   "an": 2014
+  },
+  {
+   "simbol": "SIF3",
+   "data_ex": "2016-10-05",
+   "dividend": "0.026530",
+   "an": 2015
+  },
+  {
+   "simbol": "SIF3",
+   "data_ex": "2017-10-05",
+   "dividend": "0.0200",
+   "an": 2016
+  },
+  {
+   "simbol": "SIF3",
+   "data_ex": "2018-10-04",
+   "dividend": "0.010000",
+   "an": 2017
+  },
+  {
+   "simbol": "SIF3",
+   "data_ex": "2019-10-02",
+   "dividend": "0.012100",
+   "an": 2018
+  },
+  {
+   "simbol": "SIF3",
+   "data_ex": "2020-10-05",
+   "dividend": "0.035500",
+   "an": 2019
+  },
+  {
+   "simbol": "SIF4",
+   "data_ex": "2012-04-26",
+   "dividend": "0.0810",
+   "an": 2011
+  },
+  {
+   "simbol": "SIF4",
+   "data_ex": "2013-05-13",
+   "dividend": "0.1340",
+   "an": 2012
+  },
+  {
+   "simbol": "SIF4",
+   "data_ex": "2015-08-27",
+   "dividend": "0.0715",
+   "an": 2014
+  },
+  {
+   "simbol": "SIF4",
+   "data_ex": "2016-08-17",
+   "dividend": "0.0450",
+   "an": 2015
+  },
+  {
+   "simbol": "SIF4",
+   "data_ex": "2017-09-11",
+   "dividend": "0.0400",
+   "an": 2016
+  },
+  {
+   "simbol": "SIF4",
+   "data_ex": "2018-09-18",
+   "dividend": "0.034700",
+   "an": 2017
+  },
+  {
+   "simbol": "SIF5",
+   "data_ex": "2012-05-11",
+   "dividend": "0.1300",
+   "an": 2011
+  },
+  {
+   "simbol": "SIF5",
+   "data_ex": "2013-05-13",
+   "dividend": "0.1300",
+   "an": 2012
+  },
+  {
+   "simbol": "SIF5",
+   "data_ex": "2014-08-12",
+   "dividend": "0.1600",
+   "an": 2013
+  },
+  {
+   "simbol": "SIF5",
+   "data_ex": "2015-08-27",
+   "dividend": "0.1200",
+   "an": 2014
+  },
+  {
+   "simbol": "SIF5",
+   "data_ex": "2016-09-09",
+   "dividend": "0.1300",
+   "an": 2015
+  },
+  {
+   "simbol": "SIF5",
+   "data_ex": "2017-10-10",
+   "dividend": "0.0900",
+   "an": 2016
+  },
+  {
+   "simbol": "SIF5",
+   "data_ex": "2018-10-02",
+   "dividend": "0.070000",
+   "an": 2017
+  },
+  {
+   "simbol": "SIF5",
+   "data_ex": "2019-05-27",
+   "dividend": "0.150000",
+   "an": 2018
+  },
+  {
+   "simbol": "SIF5",
+   "data_ex": "2020-06-11",
+   "dividend": "0.100000",
+   "an": 2019
+  },
+  {
+   "simbol": "SIF5",
+   "data_ex": "2021-07-13",
+   "dividend": "0.050000",
+   "an": 2020
+  },
+  {
+   "simbol": "SIF5",
+   "data_ex": "2022-07-13",
+   "dividend": "0.030000",
+   "an": 2021
+  },
+  {
+   "simbol": "SMTL",
+   "data_ex": "2023-07-13",
+   "dividend": "0.260000",
+   "an": 2022
+  },
+  {
+   "simbol": "SNG",
+   "data_ex": "2014-05-14",
+   "dividend": "2.5700",
+   "an": 2013
+  },
+  {
+   "simbol": "SNG",
+   "data_ex": "2015-07-03",
+   "dividend": "3.1500",
+   "an": 2014
+  },
+  {
+   "simbol": "SNG",
+   "data_ex": "2016-07-04",
+   "dividend": "2.7000",
+   "an": 2015
+  },
+  {
+   "simbol": "SNG",
+   "data_ex": "2017-07-04",
+   "dividend": "3.8200",
+   "an": 2016
+  },
+  {
+   "simbol": "SNG",
+   "data_ex": "2017-11-07",
+   "dividend": "1.9400",
+   "an": 2016
+  },
+  {
+   "simbol": "SNG",
+   "data_ex": "2018-07-05",
+   "dividend": "4.990000",
+   "an": 2017
+  },
+  {
+   "simbol": "SNG",
+   "data_ex": "2018-12-20",
+   "dividend": "1.860000",
+   "an": 2017
+  },
+  {
+   "simbol": "SNG",
+   "data_ex": "2019-05-30",
+   "dividend": "4.170000",
+   "an": 2018
+  },
+  {
+   "simbol": "SNG",
+   "data_ex": "2020-07-02",
+   "dividend": "1.610000",
+   "an": 2019
+  },
+  {
+   "simbol": "SNG",
+   "data_ex": "2021-06-07",
+   "dividend": "1.790000",
+   "an": 2020
+  },
+  {
+   "simbol": "SNG",
+   "data_ex": "2022-07-05",
+   "dividend": "3.800000",
+   "an": 2021
+  },
+  {
+   "simbol": "SNG",
+   "data_ex": "2023-07-05",
+   "dividend": "3.420000",
+   "an": 2022
+  },
+  {
+   "simbol": "SNG",
+   "data_ex": "2024-07-04",
+   "dividend": "0.142500",
+   "an": 2023
+  },
+  {
+   "simbol": "SNG",
+   "data_ex": "2025-07-03",
+   "dividend": "0.156800",
+   "an": 2024
+  },
+  {
+   "simbol": "SNG",
+   "data_ex": "2026-07-06",
+   "dividend": "0.157200",
+   "an": 2025
+  },
+  {
+   "simbol": "SNN",
+   "data_ex": "2014-05-14",
+   "dividend": "1.2100",
+   "an": 2013
+  },
+  {
+   "simbol": "SNN",
+   "data_ex": "2015-06-05",
+   "dividend": "0.3000",
+   "an": 2014
+  },
+  {
+   "simbol": "SNN",
+   "data_ex": "2016-06-07",
+   "dividend": "0.3300",
+   "an": 2015
+  },
+  {
+   "simbol": "SNN",
+   "data_ex": "2017-06-08",
+   "dividend": "0.3300",
+   "an": 2016
+  },
+  {
+   "simbol": "SNN",
+   "data_ex": "2017-10-16",
+   "dividend": "0.364825",
+   "an": 2016
+  },
+  {
+   "simbol": "SNN",
+   "data_ex": "2018-06-07",
+   "dividend": "0.900000",
+   "an": 2017
+  },
+  {
+   "simbol": "SNN",
+   "data_ex": "2018-12-21",
+   "dividend": "1.610000",
+   "an": 2017
+  },
+  {
+   "simbol": "SNN",
+   "data_ex": "2019-06-11",
+   "dividend": "1.256706",
+   "an": 2018
+  },
+  {
+   "simbol": "SNN",
+   "data_ex": "2020-06-15",
+   "dividend": "1.653063",
+   "an": 2019
+  },
+  {
+   "simbol": "SNN",
+   "data_ex": "2021-06-07",
+   "dividend": "1.565148",
+   "an": 2020
+  },
+  {
+   "simbol": "SNN",
+   "data_ex": "2022-06-06",
+   "dividend": "1.975592",
+   "an": 2021
+  },
+  {
+   "simbol": "SNN",
+   "data_ex": "2023-06-06",
+   "dividend": "4.254074",
+   "an": 2022
+  },
+  {
+   "simbol": "SNN",
+   "data_ex": "2024-05-30",
+   "dividend": "3.716010",
+   "an": 2023
+  },
+  {
+   "simbol": "SNN",
+   "data_ex": "2025-06-02",
+   "dividend": "2.702432",
+   "an": 2024
+  },
+  {
+   "simbol": "SNN",
+   "data_ex": "2026-06-22",
+   "dividend": "3.910684",
+   "an": 2025
+  },
+  {
+   "simbol": "SNO",
+   "data_ex": "2017-08-09",
+   "dividend": "0.2000",
+   "an": 2016
+  },
+  {
+   "simbol": "SNO",
+   "data_ex": "2018-07-02",
+   "dividend": "0.160000",
+   "an": 2017
+  },
+  {
+   "simbol": "SNO",
+   "data_ex": "2019-09-11",
+   "dividend": "0.220000",
+   "an": 2018
+  },
+  {
+   "simbol": "SNO",
+   "data_ex": "2020-08-13",
+   "dividend": "0.240000",
+   "an": 2019
+  },
+  {
+   "simbol": "SNO",
+   "data_ex": "2021-06-17",
+   "dividend": "1.000000",
+   "an": 2020
+  },
+  {
+   "simbol": "SNO",
+   "data_ex": "2022-12-12",
+   "dividend": "0.530000",
+   "an": 2021
+  },
+  {
+   "simbol": "SNO",
+   "data_ex": "2024-11-05",
+   "dividend": "0.530000",
+   "an": 2023
+  },
+  {
+   "simbol": "SNO",
+   "data_ex": "2025-06-11",
+   "dividend": "0.510000",
+   "an": 2024
+  },
+  {
+   "simbol": "SNO",
+   "data_ex": "2026-05-19",
+   "dividend": "0.670000",
+   "an": 2025
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2012-05-15",
+   "dividend": "0.0310",
+   "an": 2011
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2013-05-10",
+   "dividend": "0.0280",
+   "an": 2012
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2014-05-14",
+   "dividend": "0.0308",
+   "an": 2013
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2015-05-20",
+   "dividend": "0.0112",
+   "an": 2014
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2017-05-22",
+   "dividend": "0.0150",
+   "an": 2016
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2018-05-24",
+   "dividend": "0.020000",
+   "an": 2017
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2019-05-22",
+   "dividend": "0.027000",
+   "an": 2018
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2020-05-13",
+   "dividend": "0.031000",
+   "an": 2019
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2021-05-13",
+   "dividend": "0.031000",
+   "an": 2020
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2022-05-12",
+   "dividend": "0.034100",
+   "an": 2021
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2022-08-10",
+   "dividend": "0.045000",
+   "an": 2022
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2023-05-12",
+   "dividend": "0.037500",
+   "an": 2022
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2023-09-27",
+   "dividend": "0.045000",
+   "an": 2022
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2024-05-14",
+   "dividend": "0.041300",
+   "an": 2023
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2024-08-09",
+   "dividend": "0.030000",
+   "an": 2023
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2025-05-12",
+   "dividend": "0.044400",
+   "an": 2024
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2025-11-10",
+   "dividend": "0.020000",
+   "an": 2024
+  },
+  {
+   "simbol": "SNP",
+   "data_ex": "2026-05-14",
+   "dividend": "0.057800",
+   "an": 2025
+  },
+  {
+   "simbol": "SOCP",
+   "data_ex": "2013-05-15",
+   "dividend": "0.0020",
+   "an": 2012
+  },
+  {
+   "simbol": "SOCP",
+   "data_ex": "2015-05-19",
+   "dividend": "0.0043",
+   "an": 2014
+  },
+  {
+   "simbol": "SOCP",
+   "data_ex": "2016-05-19",
+   "dividend": "0.0032",
+   "an": 2015
+  },
+  {
+   "simbol": "SOCP",
+   "data_ex": "2018-05-17",
+   "dividend": "0.014500",
+   "an": 2017
+  },
+  {
+   "simbol": "SOCP",
+   "data_ex": "2020-11-16",
+   "dividend": "0.012900",
+   "an": 2019
+  },
+  {
+   "simbol": "SOCP",
+   "data_ex": "2021-10-05",
+   "dividend": "0.014100",
+   "an": 2020
+  },
+  {
+   "simbol": "SOCP",
+   "data_ex": "2022-05-17",
+   "dividend": "0.007600",
+   "an": 2021
+  },
+  {
+   "simbol": "SOCP",
+   "data_ex": "2022-10-13",
+   "dividend": "0.072200",
+   "an": 2021
+  },
+  {
+   "simbol": "SOCP",
+   "data_ex": "2025-01-09",
+   "dividend": "0.087000",
+   "an": 2023
+  },
+  {
+   "simbol": "SOCP",
+   "data_ex": "2025-09-02",
+   "dividend": "0.023000",
+   "an": 2024
+  },
+  {
+   "simbol": "SOCP",
+   "data_ex": "2026-02-26",
+   "dividend": "0.109400",
+   "an": 2024
+  },
+  {
+   "simbol": "SOCP",
+   "data_ex": "2026-06-11",
+   "dividend": "0.054700",
+   "an": 2025
+  },
+  {
+   "simbol": "SPCU",
+   "data_ex": "2015-05-15",
+   "dividend": "0.0107",
+   "an": 2014
+  },
+  {
+   "simbol": "STIB",
+   "data_ex": "2014-05-19",
+   "dividend": "0.1096",
+   "an": 2013
+  },
+  {
+   "simbol": "STIB",
+   "data_ex": "2015-05-06",
+   "dividend": "0.3029",
+   "an": 2014
+  },
+  {
+   "simbol": "STIB",
+   "data_ex": "2016-05-03",
+   "dividend": "0.941050",
+   "an": 2015
+  },
+  {
+   "simbol": "STIB",
+   "data_ex": "2016-11-01",
+   "dividend": "1.175938",
+   "an": 2015
+  },
+  {
+   "simbol": "STK",
+   "data_ex": "2013-05-29",
+   "dividend": "9.0000",
+   "an": 2012
+  },
+  {
+   "simbol": "STK",
+   "data_ex": "2014-05-13",
+   "dividend": "4.5000",
+   "an": 2013
+  },
+  {
+   "simbol": "STK",
+   "data_ex": "2015-06-29",
+   "dividend": "4.7500",
+   "an": 2014
+  },
+  {
+   "simbol": "STK",
+   "data_ex": "2017-05-29",
+   "dividend": "10.0000",
+   "an": 2016
+  },
+  {
+   "simbol": "STZ",
+   "data_ex": "2013-05-02",
+   "dividend": "0.0187",
+   "an": 2012
+  },
+  {
+   "simbol": "STZ",
+   "data_ex": "2017-05-09",
+   "dividend": "0.068060",
+   "an": 2016
+  },
+  {
+   "simbol": "TBK",
+   "data_ex": "2018-01-04",
+   "dividend": "1.210672",
+   "an": 2016
+  },
+  {
+   "simbol": "TBK",
+   "data_ex": "2018-05-10",
+   "dividend": "1.040000",
+   "an": 2017
+  },
+  {
+   "simbol": "TBK",
+   "data_ex": "2019-06-03",
+   "dividend": "1.280000",
+   "an": 2018
+  },
+  {
+   "simbol": "TBK",
+   "data_ex": "2020-05-18",
+   "dividend": "1.520000",
+   "an": 2019
+  },
+  {
+   "simbol": "TBK",
+   "data_ex": "2021-05-18",
+   "dividend": "1.720000",
+   "an": 2020
+  },
+  {
+   "simbol": "TBK",
+   "data_ex": "2022-05-26",
+   "dividend": "1.500000",
+   "an": 2021
+  },
+  {
+   "simbol": "TBK",
+   "data_ex": "2023-05-25",
+   "dividend": "2.000000",
+   "an": 2022
+  },
+  {
+   "simbol": "TBK",
+   "data_ex": "2024-05-27",
+   "dividend": "1.000000",
+   "an": 2023
+  },
+  {
+   "simbol": "TBK",
+   "data_ex": "2025-06-03",
+   "dividend": "0.600000",
+   "an": 2024
+  },
+  {
+   "simbol": "TBK",
+   "data_ex": "2026-06-03",
+   "dividend": "1.200000",
+   "an": 2025
+  },
+  {
+   "simbol": "TBM",
+   "data_ex": "2017-05-17",
+   "dividend": "0.0105",
+   "an": 2016
+  },
+  {
+   "simbol": "TBM",
+   "data_ex": "2018-06-07",
+   "dividend": "0.024200",
+   "an": 2017
+  },
+  {
+   "simbol": "TBM",
+   "data_ex": "2019-06-27",
+   "dividend": "0.040000",
+   "an": 2018
+  },
+  {
+   "simbol": "TBM",
+   "data_ex": "2022-10-11",
+   "dividend": "0.027350",
+   "an": 2021
+  },
+  {
+   "simbol": "TBM",
+   "data_ex": "2023-10-09",
+   "dividend": "0.023010",
+   "an": 2022
+  },
+  {
+   "simbol": "TBM",
+   "data_ex": "2024-10-10",
+   "dividend": "0.024361",
+   "an": 2023
+  },
+  {
+   "simbol": "TBM",
+   "data_ex": "2025-10-09",
+   "dividend": "0.024361",
+   "an": 2024
+  },
+  {
+   "simbol": "TEL",
+   "data_ex": "2012-05-11",
+   "dividend": "1.1000",
+   "an": 2011
+  },
+  {
+   "simbol": "TEL",
+   "data_ex": "2013-05-20",
+   "dividend": "0.4040",
+   "an": 2012
+  },
+  {
+   "simbol": "TEL",
+   "data_ex": "2014-05-15",
+   "dividend": "2.2280",
+   "an": 2013
+  },
+  {
+   "simbol": "TEL",
+   "data_ex": "2015-06-05",
+   "dividend": "2.8033",
+   "an": 2014
+  },
+  {
+   "simbol": "TEL",
+   "data_ex": "2016-06-06",
+   "dividend": "2.6500",
+   "an": 2015
+  },
+  {
+   "simbol": "TEL",
+   "data_ex": "2017-06-06",
+   "dividend": "2.2570",
+   "an": 2016
+  },
+  {
+   "simbol": "TEL",
+   "data_ex": "2017-10-31",
+   "dividend": "2.3300",
+   "an": 2016
+  },
+  {
+   "simbol": "TEL",
+   "data_ex": "2019-01-03",
+   "dividend": "0.910000",
+   "an": 2017
+  },
+  {
+   "simbol": "TEL",
+   "data_ex": "2020-06-03",
+   "dividend": "0.480000",
+   "an": 2019
+  },
+  {
+   "simbol": "TEL",
+   "data_ex": "2021-07-19",
+   "dividend": "0.870000",
+   "an": 2020
+  },
+  {
+   "simbol": "TEL",
+   "data_ex": "2023-07-06",
+   "dividend": "0.710000",
+   "an": 2022
+  },
+  {
+   "simbol": "TEL",
+   "data_ex": "2024-06-06",
+   "dividend": "0.280000",
+   "an": 2023
+  },
+  {
+   "simbol": "TEL",
+   "data_ex": "2025-07-10",
+   "dividend": "3.810000",
+   "an": 2024
+  },
+  {
+   "simbol": "TEL",
+   "data_ex": "2026-07-09",
+   "dividend": "0.480000",
+   "an": 2025
+  },
+  {
+   "simbol": "TGN",
+   "data_ex": "2012-05-10",
+   "dividend": "29.7600",
+   "an": 2011
+  },
+  {
+   "simbol": "TGN",
+   "data_ex": "2013-06-12",
+   "dividend": "21.2900",
+   "an": 2012
+  },
+  {
+   "simbol": "TGN",
+   "data_ex": "2014-05-15",
+   "dividend": "17.5800",
+   "an": 2013
+  },
+  {
+   "simbol": "TGN",
+   "data_ex": "2015-06-23",
+   "dividend": "21.8000",
+   "an": 2014
+  },
+  {
+   "simbol": "TGN",
+   "data_ex": "2016-06-21",
+   "dividend": "27.6100",
+   "an": 2015
+  },
+  {
+   "simbol": "TGN",
+   "data_ex": "2017-06-26",
+   "dividend": "46.3300",
+   "an": 2016
+  },
+  {
+   "simbol": "TGN",
+   "data_ex": "2017-11-07",
+   "dividend": "14.5200",
+   "an": 2016
+  },
+  {
+   "simbol": "TGN",
+   "data_ex": "2018-06-25",
+   "dividend": "45.380000",
+   "an": 2017
+  },
+  {
+   "simbol": "TGN",
+   "data_ex": "2018-12-18",
+   "dividend": "1.140000",
+   "an": 2017
+  },
+  {
+   "simbol": "TGN",
+   "data_ex": "2019-06-24",
+   "dividend": "21.660000",
+   "an": 2018
+  },
+  {
+   "simbol": "TGN",
+   "data_ex": "2020-06-25",
+   "dividend": "15.470000",
+   "an": 2019
+  },
+  {
+   "simbol": "TGN",
+   "data_ex": "2021-06-24",
+   "dividend": "8.140000",
+   "an": 2020
+  },
+  {
+   "simbol": "TGN",
+   "data_ex": "2022-06-22",
+   "dividend": "14.820000",
+   "an": 2021
+  },
+  {
+   "simbol": "TGN",
+   "data_ex": "2023-06-27",
+   "dividend": "0.700000",
+   "an": 2022
+  },
+  {
+   "simbol": "TGN",
+   "data_ex": "2024-06-27",
+   "dividend": "0.350000",
+   "an": 2023
+  },
+  {
+   "simbol": "TGN",
+   "data_ex": "2025-06-24",
+   "dividend": "1.080000",
+   "an": 2024
+  },
+  {
+   "simbol": "TGN",
+   "data_ex": "2026-07-01",
+   "dividend": "2.130000",
+   "an": 2025
+  },
+  {
+   "simbol": "TLV",
+   "data_ex": "2016-05-30",
+   "dividend": "0.396558",
+   "an": 2015
+  },
+  {
+   "simbol": "TLV",
+   "data_ex": "2017-08-03",
+   "dividend": "0.060065",
+   "an": 2016
+  },
+  {
+   "simbol": "TLV",
+   "data_ex": "2018-06-04",
+   "dividend": "0.140506",
+   "an": 2017
+  },
+  {
+   "simbol": "TLV",
+   "data_ex": "2019-06-04",
+   "dividend": "0.170000",
+   "an": 2018
+  },
+  {
+   "simbol": "TLV",
+   "data_ex": "2020-10-02",
+   "dividend": "0.115028",
+   "an": 2019
+  },
+  {
+   "simbol": "TLV",
+   "data_ex": "2021-09-22",
+   "dividend": "0.079220",
+   "an": 2020
+  },
+  {
+   "simbol": "TLV",
+   "data_ex": "2022-06-03",
+   "dividend": "0.126753",
+   "an": 2021
+  },
+  {
+   "simbol": "TLV",
+   "data_ex": "2023-10-20",
+   "dividend": "1.130000",
+   "an": 2022
+  },
+  {
+   "simbol": "TLV",
+   "data_ex": "2024-06-11",
+   "dividend": "1.252100",
+   "an": 2023
+  },
+  {
+   "simbol": "TLV",
+   "data_ex": "2025-06-13",
+   "dividend": "1.733329",
+   "an": 2024
+  },
+  {
+   "simbol": "TLV",
+   "data_ex": "2025-11-24",
+   "dividend": "0.642034",
+   "an": 2024
+  },
+  {
+   "simbol": "TLV",
+   "data_ex": "2026-06-15",
+   "dividend": "1.284024",
+   "an": 2025
+  },
+  {
+   "simbol": "TRANSI",
+   "data_ex": "2020-10-05",
+   "dividend": "0.035500",
+   "an": 2019
+  },
+  {
+   "simbol": "TRANSI",
+   "data_ex": "2023-05-30",
+   "dividend": "0.014000",
+   "an": 2022
+  },
+  {
+   "simbol": "TRANSI",
+   "data_ex": "2024-06-28",
+   "dividend": "0.015000",
+   "an": 2023
+  },
+  {
+   "simbol": "TRANSI",
+   "data_ex": "2025-10-17",
+   "dividend": "0.015000",
+   "an": 2024
+  },
+  {
+   "simbol": "TRANSI",
+   "data_ex": "2026-10-16",
+   "dividend": "0.016500",
+   "an": 2025
+  },
+  {
+   "simbol": "TRP",
+   "data_ex": "2016-05-19",
+   "dividend": "0.0210",
+   "an": 2015
+  },
+  {
+   "simbol": "TRP",
+   "data_ex": "2017-05-17",
+   "dividend": "0.0169",
+   "an": 2016
+  },
+  {
+   "simbol": "TRP",
+   "data_ex": "2018-06-08",
+   "dividend": "0.011800",
+   "an": 2017
+  },
+  {
+   "simbol": "TRP",
+   "data_ex": "2020-12-15",
+   "dividend": "0.026000",
+   "an": 2020
+  },
+  {
+   "simbol": "TRP",
+   "data_ex": "2021-07-12",
+   "dividend": "0.130000",
+   "an": 2021
+  },
+  {
+   "simbol": "TRP",
+   "data_ex": "2022-07-08",
+   "dividend": "0.015000",
+   "an": 2021
+  },
+  {
+   "simbol": "TRP",
+   "data_ex": "2026-05-15",
+   "dividend": "0.001700",
+   "an": 2025
+  },
+  {
+   "simbol": "TTS",
+   "data_ex": "2022-05-24",
+   "dividend": "0.297500",
+   "an": 2021
+  },
+  {
+   "simbol": "TTS",
+   "data_ex": "2023-05-15",
+   "dividend": "0.550000",
+   "an": 2022
+  },
+  {
+   "simbol": "TTS",
+   "data_ex": "2024-05-24",
+   "dividend": "1.140000",
+   "an": 2023
+  },
+  {
+   "simbol": "TTS",
+   "data_ex": "2025-05-23",
+   "dividend": "0.155000",
+   "an": 2024
+  },
+  {
+   "simbol": "TTS",
+   "data_ex": "2026-05-22",
+   "dividend": "0.075000",
+   "an": 2025
+  },
+  {
+   "simbol": "TUFE",
+   "data_ex": "2013-04-08",
+   "dividend": "0.0030",
+   "an": 2012
+  },
+  {
+   "simbol": "TUFE",
+   "data_ex": "2014-04-16",
+   "dividend": "0.0042",
+   "an": 2013
+  },
+  {
+   "simbol": "TUFE",
+   "data_ex": "2015-08-18",
+   "dividend": "0.0039",
+   "an": 2014
+  },
+  {
+   "simbol": "TUFE",
+   "data_ex": "2016-09-05",
+   "dividend": "0.0064",
+   "an": 2015
+  },
+  {
+   "simbol": "TUFE",
+   "data_ex": "2017-08-30",
+   "dividend": "0.0058",
+   "an": 2016
+  },
+  {
+   "simbol": "TUFE",
+   "data_ex": "2018-08-29",
+   "dividend": "0.004500",
+   "an": 2017
+  },
+  {
+   "simbol": "TUFE",
+   "data_ex": "2019-09-04",
+   "dividend": "0.009300",
+   "an": 2018
+  },
+  {
+   "simbol": "TUFE",
+   "data_ex": "2020-09-09",
+   "dividend": "0.010100",
+   "an": 2019
+  },
+  {
+   "simbol": "TUFE",
+   "data_ex": "2023-09-07",
+   "dividend": "0.008700",
+   "an": 2022
+  },
+  {
+   "simbol": "VNC",
+   "data_ex": "2015-05-25",
+   "dividend": "0.0030",
+   "an": 2014
+  },
+  {
+   "simbol": "VNC",
+   "data_ex": "2016-09-12",
+   "dividend": "0.0160",
+   "an": 2015
+  },
+  {
+   "simbol": "VNC",
+   "data_ex": "2017-10-11",
+   "dividend": "0.0136",
+   "an": 2016
+  },
+  {
+   "simbol": "VNC",
+   "data_ex": "2018-10-10",
+   "dividend": "0.011000",
+   "an": 2017
+  },
+  {
+   "simbol": "VNC",
+   "data_ex": "2019-10-07",
+   "dividend": "0.009500",
+   "an": 2018
+  },
+  {
+   "simbol": "VNC",
+   "data_ex": "2020-10-08",
+   "dividend": "0.011600",
+   "an": 2019
+  },
+  {
+   "simbol": "VNC",
+   "data_ex": "2021-08-11",
+   "dividend": "0.009700",
+   "an": 2020
+  },
+  {
+   "simbol": "VNC",
+   "data_ex": "2022-09-12",
+   "dividend": "0.004200",
+   "an": 2021
+  },
+  {
+   "simbol": "VNC",
+   "data_ex": "2023-09-12",
+   "dividend": "0.010000",
+   "an": 2022
+  },
+  {
+   "simbol": "WINE",
+   "data_ex": "2019-07-10",
+   "dividend": "0.950000",
+   "an": 2018
+  },
+  {
+   "simbol": "WINE",
+   "data_ex": "2021-08-19",
+   "dividend": "0.650000",
+   "an": 2020
+  },
+  {
+   "simbol": "WINE",
+   "data_ex": "2022-08-22",
+   "dividend": "0.510000",
+   "an": 2021
+  },
+  {
+   "simbol": "WINE",
+   "data_ex": "2023-07-28",
+   "dividend": "0.550000",
+   "an": 2022
+  },
+  {
+   "simbol": "WINE",
+   "data_ex": "2024-07-26",
+   "dividend": "0.650000",
+   "an": 2023
+  },
+  {
+   "simbol": "WINE",
+   "data_ex": "2025-09-01",
+   "dividend": "0.650000",
+   "an": 2024
+  }
+ ]
+}

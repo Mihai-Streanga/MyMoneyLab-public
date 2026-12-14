@@ -1,0 +1,407 @@
+{
+ "simbol": "IMP",
+ "despre": "Cifrele scorului fundamental pe IMP (Impact Developer & Contractor S.A., București: cel mai vechi dezvoltator imobiliar de la BVB, listat din 1996 — cartiere de locuințe, mai ales Greenfield Băneasa în București, Boreal Plus în Constanța, din 2026 Aria Verdi; firma de construcții RCTI, 51,01%, lucrează și pentru alții), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade” (firma raportează în mii lei), în mil. lei în rest; bugetul, în euro. A patra fișă din BET-XT după grupul BET, scrisă în două sesiuni: cifrele, cu paginile, în un document de lucru privat (5.12.2026); fișierul, testele și documentul, aici (5.12.2026). Paginile sunt ale fișierelor PDF, în date/cache/documente-imp/. Baza: grupul (tipul C în rezultate-la-zi.csv; profitul și capitalurile acționarilor IMP, fără minoritari), și la rândurile 8–9 (bugetul se aprobă numai pe grup, ca la ONE, SFG și AROBS); compania singură la rândurile 26 și 30 (decizia din 19.11.2026). Ultimul raport: trimestrul III 2026 (23.11.2026, neauditat). La un dezvoltator, profitul din exploatare cuprinde reevaluarea clădirilor de închiriat și a terenurilor, fără bani (55,4 mil. pe 12 luni la 30.09.2026, mai mult decât tot profitul din exploatare): rândurile 3, 16, 18 și 19 au scrisă alături și cifra fără ea (precedentul ONE). Fără dividend din 2020. Hotărârea autorului (5.12.2026): vecinul ONE (varianta a, singurul alt dezvoltator rezidențial de pe piața principală; fișa ONE are deja vecinul IMP).",
+ "nume_in_stiri": [
+  "impact developer"
+ ],
+ "vecini": [
+  "ONE"
+ ],
+ "baza": {
+  "8": "grupul: bugetul aprobat de acționari e numai cel consolidat, în euro, fără câștigurile din reevaluarea clădirilor",
+  "9": "grupul: bugetele consolidate, în euro; realizatul, din documentul bugetului de anul următor, pe aceeași bază (fără reevaluări)",
+  "14": "grupul (situațiile consolidate)",
+  "15": "grupul (situațiile consolidate)"
+ },
+ "perioade": {
+  "despre": "grupul, situațiile consolidate IFRS-UE, în mii lei la firmă, aici în lei; profitul = profitul atribuibil societății-mamă (fără interesele care nu controlează: 993 mii pe 9 luni 2026); veniturile = rândul „Venituri” (vânzările de apartamente, serviciile de construcții, chiriile, administrarea), fără câștigurile din reevaluarea investițiilor imobiliare (21,6 mil. pe 9 luni 2026, 62,9 pe 2025, 27,6 pe 2024); profitul din exploatare = rândul firmei, cu câștigurile din reevaluare (precedentul ONE). Comparativele, din raportul cel mai nou care arată perioada, cu o excepție: la 9 luni 2024, raportul T3 2025 (p. 65) are pe rândul profitului atribuibil cifrele semestrului (−11.701 mii), deși profitul net e al celor 9 luni (−22.883 mii); rândul rezultatului global de pe aceeași pagină și raportul T3 2024 (p. 34) dau −20.930 mii: s-a luat acesta (o greșeală de copiere a firmei). Retratarea din 2023 (RA 2024, nota 7, p. 105: o eroare, un teren mutat greșit dintr-o filială, care umflase câștigul din reevaluare cu 10,49 mil.): profitul pe 2023, 16.317.000 în loc de 26.811.000 (un document de lucru privat, „Perioadele”)",
+  "2021-12-31": {
+   "luni": 12,
+   "profit": 78800000,
+   "venit": 137585000,
+   "exploatare": 98748000
+  },
+  "2022-12-31": {
+   "luni": 12,
+   "profit": 85623000,
+   "venit": 219199000,
+   "exploatare": 109070000
+  },
+  "2023-12-31": {
+   "luni": 12,
+   "profit": 16317000,
+   "venit": 171217000,
+   "exploatare": 41725000
+  },
+  "2024-03-31": {
+   "luni": 3,
+   "profit": -7291000,
+   "venit": 41075000,
+   "exploatare": 4212000
+  },
+  "2024-06-30": {
+   "luni": 6,
+   "profit": -11701000,
+   "venit": 97966000,
+   "exploatare": 9521000
+  },
+  "2024-09-30": {
+   "luni": 9,
+   "profit": -20930000,
+   "venit": 137891000,
+   "exploatare": 9303000
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 58675000,
+   "venit": 308254000,
+   "exploatare": 102686000
+  },
+  "2025-03-31": {
+   "luni": 3,
+   "profit": 4678000,
+   "venit": 86934000,
+   "exploatare": 11347000
+  },
+  "2025-06-30": {
+   "luni": 6,
+   "profit": 43882000,
+   "venit": 176649000,
+   "exploatare": 67929000
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 54545000,
+   "venit": 280666000,
+   "exploatare": 84971000
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 74746000,
+   "venit": 331077000,
+   "exploatare": 117982000
+  },
+  "2026-03-31": {
+   "luni": 3,
+   "profit": -3815000,
+   "venit": 55415000,
+   "exploatare": -968000
+  },
+  "2026-06-30": {
+   "luni": 6,
+   "profit": 5372000,
+   "venit": 112156000,
+   "exploatare": 20240000
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 48000,
+   "venit": 168342000,
+   "exploatare": 20810000
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 1031006000,
+  "active": 1418365000,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile financiare interimare consolidate IFRS-UE, neauditate (bvb.ro, 23.11.2026), p. 57, „Total active”, coloana 30 septembrie 2026; capitalurile atribuibile societății-mamă, 1.031.006.000 (p. 58; rezultatul reportat 331.606.000; interesele care nu controlează, 7.883.000, în afară)"
+ },
+ "sursa_perioade": "grupul: raportul pe trimestrul III 2026, situațiile financiare interimare consolidate IFRS-UE, neauditate (bvb.ro, 23.11.2026), p. 57–59 (9 luni 2026 și 2025, capitalurile); raportul pe semestrul I 2026 (bvb.ro, 19.08.2026), p. 57; raportul pe trimestrul I 2026 (bvb.ro, 26.05.2026), p. 61; rapoartele pe trimestrul I și semestrul I 2025 (comparativele pe 2024: p. 33 și 66); raportul pe trimestrul III 2024, p. 34 (profitul pe 9 luni 2024); raportul anual 2025, situațiile financiare consolidate IFRS-UE, auditate de KPMG (bvb.ro, 31.03.2026), p. 110 (2025 și 2024); raportul anual 2024, p. 82 (2023, retratat); raportul anual 2023, p. 73 (2022); raportul anual 2022, p. 61 (2021)",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, grupul (profitul atribuibil societății-mamă), cu aceleași definiții ca în `perioade`; amortizarea = „Amortizarea imobilizărilor corporale și necorporale”, din fluxul de numerar (clădirile de închiriat nu se amortizează, se reevaluează: de aceea e mică); EBITDA = profitul din exploatare + amortizarea, cu câștigurile din reevaluare (58,4 mil. pe 12 luni la 30.09.2026; fără ele, 3,0). Firma reevaluează la sfârșit de an și, din 2025, și la jumătatea anului: trimestrele II și IV au saltul reevaluării. Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Fiecare perioadă, din raportul cel mai nou care o arată (la 9 luni 2024, profitul din raportul T3 2024: vezi `perioade`).",
+  "baza": "grupul",
+  "cumulate": {
+   "2024-03-31": {
+    "luni": 3,
+    "venit": 41075000,
+    "exploatare": 4212000,
+    "amortizare": 982000,
+    "profit": -7291000,
+    "sursa": "raportul pe trimestrul I 2025 (bvb.ro, 15.05.2025), p. 33 și 36, coloana trei luni 2024, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont25/IMP_20250515153405_Raport-trimestrial-T1-2025.pdf"
+   },
+   "2024-06-30": {
+    "luni": 6,
+    "venit": 97966000,
+    "exploatare": 9521000,
+    "amortizare": 2045000,
+    "profit": -11701000,
+    "sursa": "raportul pe semestrul I 2025 (bvb.ro, 20.08.2025), p. 66, coloana șase luni 2024, mii lei; amortizarea, raportul pe semestrul I 2024, p. 37",
+    "pdf": "https://bvb.ro/infocont/infocont25/IMP_20250820161427_Raport-S1-2025-RO.pdf"
+   },
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 137891000,
+    "exploatare": 9303000,
+    "amortizare": 2763000,
+    "profit": -20930000,
+    "sursa": "raportul pe trimestrul III 2025 (bvb.ro, 14.11.2025), p. 65 și 68, coloana nouă luni 2024, mii lei; profitul atribuibil, raportul pe trimestrul III 2024, p. 34 (comparativul din T3 2025 are pe rândul acesta cifra semestrului)",
+    "pdf": "https://bvb.ro/infocont/infocont25/IMP_20251114171228_Raport-T3-2025.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 308254000,
+    "exploatare": 102686000,
+    "amortizare": 3875000,
+    "profit": 58675000,
+    "sursa": "raportul anual 2025, situațiile financiare consolidate IFRS-UE, auditate de KPMG (bvb.ro, 31.03.2026), p. 110 și 113, coloana 2024, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/IMP_20260331074225_Raport-anual-2025-IMP.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 86934000,
+    "exploatare": 11347000,
+    "amortizare": 1522000,
+    "profit": 4678000,
+    "sursa": "raportul pe trimestrul I 2026 (bvb.ro, 26.05.2026), p. 61 și 64, coloana trei luni 2025, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/IMP_20260526181524_Raport-T1-2026-IMP-RO.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 176649000,
+    "exploatare": 67929000,
+    "amortizare": 2698000,
+    "profit": 43882000,
+    "sursa": "raportul pe semestrul I 2026 (bvb.ro, 19.08.2026), p. 57 și 60, coloana șase luni 2025, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/IMP_20260819181446_Raport-S1-2026-IMP.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 280666000,
+    "exploatare": 84971000,
+    "amortizare": 3983000,
+    "profit": 54545000,
+    "sursa": "raportul pe trimestrul III 2026, situațiile financiare interimare consolidate IFRS-UE, neauditate (bvb.ro, 23.11.2026), p. 59 și 62, coloana nouă luni 2025, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/IMP_20261123182444_Raport-T3-2026-IMP.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 331077000,
+    "exploatare": 117982000,
+    "amortizare": 4952000,
+    "profit": 74746000,
+    "sursa": "raportul anual 2025, situațiile financiare consolidate IFRS-UE, auditate de KPMG (bvb.ro, 31.03.2026), p. 110 și 113, coloana 2025, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/IMP_20260331074225_Raport-anual-2025-IMP.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 55415000,
+    "exploatare": -968000,
+    "amortizare": 1150000,
+    "profit": -3815000,
+    "sursa": "raportul pe trimestrul I 2026 (bvb.ro, 26.05.2026), p. 61 și 64, coloana trei luni 2026, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/IMP_20260526181524_Raport-T1-2026-IMP-RO.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 112156000,
+    "exploatare": 20240000,
+    "amortizare": 2856000,
+    "profit": 5372000,
+    "sursa": "raportul pe semestrul I 2026 (bvb.ro, 19.08.2026), p. 57 și 60, coloana șase luni 2026, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/IMP_20260819181446_Raport-S1-2026-IMP.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 168342000,
+    "exploatare": 20810000,
+    "amortizare": 3612000,
+    "profit": 48000,
+    "sursa": "raportul pe trimestrul III 2026, situațiile financiare interimare consolidate IFRS-UE, neauditate (bvb.ro, 23.11.2026), p. 59 și 62, coloana nouă luni 2026, mii lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/IMP_20261123182444_Raport-T3-2026-IMP.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 118247071,
+  "sursa": "buletinul lunar BVB (numar-actiuni.json); 118.247.071 acțiuni de 5 lei din august 2025, după comasarea 20:1 (2.364.941.410 → 118.247.071; tranzacționarea oprită între 29.07 și 18.08.2025); prețul ajustat din IMP.csv ține comasarea. Mai devreme: acțiuni gratuite în 2021 și în iulie 2022 și două majorări mici în 2022. Acțiunile proprii: 99.768 la AGA din 29.04.2026"
+ },
+ "istoric": {
+  "despre": "profitul atribuibil societății-mamă și capitalurile ei pe ani, mil. lei, grupul (situațiile consolidate), fiecare an din raportul anual al anului sau din cel mai nou care îl arată: 2016, RA 2016, p. 157 și 159; 2017, RA 2017, p. 153 și 155; 2018, RA 2018, p. 38–40; 2019, RA 2019, p. 43–45; 2020, RA 2020, p. 47–49; 2021, RA 2022, p. 59 și 61; 2022, RA 2023, p. 71 și 73; 2023 retratat, RA 2024, p. 80 și 82; 2024–2025, RA 2025, p. 108 și 110. Niciun an cu pierdere; profitul pe 2019 e umflat de mutarea unor terenuri din stocuri în investiții imobiliare (80,9 mil. câștig). Capitalizarea pe ani o face aplicația cu acțiunile de azi (datoria 35): la IMP diferența față de acțiunile de atunci e de cel mult 7% (2021); medianele ies 7,36 și 0,692 pe calea aplicației, 7,31 și 0,688 cu acțiunile de atunci: aceleași puncte (un document de lucru privat, „Istoricul pe ani”)",
+  "ani": {
+   "2016": {
+    "profit": 29.611815,
+    "capitaluri": 387.582789
+   },
+   "2017": {
+    "profit": 51.097599,
+    "capitaluri": 427.449455
+   },
+   "2018": {
+    "profit": 20.827,
+    "capitaluri": 446.808
+   },
+   "2019": {
+    "profit": 154.484,
+    "capitaluri": 583.941
+   },
+   "2020": {
+    "profit": 74.856,
+    "capitaluri": 640.828
+   },
+   "2021": {
+    "profit": 78.8,
+    "capitaluri": 716.854
+   },
+   "2022": {
+    "profit": 85.623,
+    "capitaluri": 879.766
+   },
+   "2023": {
+    "profit": 16.317,
+    "capitaluri": 898.377
+   },
+   "2024": {
+    "profit": 58.675,
+    "capitaluri": 957.052
+   },
+   "2025": {
+    "profit": 74.746,
+    "capitaluri": 1037.859
+   }
+  }
+ },
+ "randuri": {
+  "1": {
+   "sursa": "aceleași situații ca în `perioade`; 12 luni la 30.09.2026 = 2025 + 9 luni 2026 − 9 luni 2025; la 30.09.2025 = 2024 + 9 luni 2025 − 9 luni 2024. Vânzările de apartamente au scăzut de cinci ori (45 pe 9 luni 2026, față de 227; firma pune scăderea pe TVA-ul urcat la 21% și pe nesiguranța economică, T3 2026, p. 7–8). Profitul pe 12 luni e aproape tot din reevaluări (55,4 mil. câștiguri, față de 20,2 profit)"
+  },
+  "2": {
+   "sursa": "rândul „Venituri”, aceleași situații ca la rândul 1 (fără câștigurile din reevaluare); veniturile de acum vin mai ales din construcțiile RCTI pentru alții (22,2 mil. euro din 32,5 pe 9 luni 2026, T3 2026, p. 8); inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": 70.513,
+   "inainte_de_impozit": 34.755,
+   "ce": "pe 12 luni la 30.09.2026: profitul înainte de impozit 34,76 minus banii din exploatare înainte de impozit −35,76 (numerarul din exploatare −48,98 + impozitul plătit pe 2025, 13,22; pe 9 luni, rândul impozitului plătit lipsește din flux) = 70,51: câștigurile din reevaluare (55,4, fără bani) și creșterea stocurilor și a creanțelor",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare interimare consolidate IFRS-UE, neauditate (bvb.ro, 23.11.2026), p. 59 și 62; raportul anual 2025, situațiile financiare consolidate IFRS-UE, auditate de KPMG (bvb.ro, 31.03.2026), p. 110 și 113",
+   "zi": "30.09.2026"
+  },
+  "4": {
+   "valori": [
+    -0.66,
+    -0.58,
+    1.63,
+    2.5,
+    1.84
+   ],
+   "ani": "2021–2025: −52,24 / 78,80; −49,31 / 84,77; 30,38 / 18,61 (retratat); 151,20 / 60,60; 141,69 / 77,21",
+   "sursa": "numerarul net din exploatare la profitul net al grupului (2021: profitul atribuibil), fiecare an din cel mai nou raport anual care îl arată: 2021–2022, raportul anual 2022, p. 64; 2023–2024, raportul anual 2024, p. 85; 2025, raportul anual 2025, p. 113. Negativ în 2021–2022: banii merg în stocurile de apartamente (faza 4 Greenfield)",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "Ernst & Young (2022–2023), KPMG (2024–2025): opinii fără rezerve. Situații retratate în ultimii 3 ani: raportul anual 2024 (30.04.2025) a corectat o eroare din 2023 (un teren mutat greșit dintr-o filială, care umflase câștigul din reevaluare: profitul pe 2023, −10,49 mil., de la 26,81 la 16,32; capitalurile la 31.12.2023, de la 908,87 la 898,38), verificată de auditorul nou; nu numai așezarea rândurilor, ca la BVB",
+   "bine": false,
+   "sursa": "raportul anual 2024 (bvb.ro, 30.04.2025), raportul auditorului, p. 72, și nota 7, p. 105–108; raportul anual 2025, situațiile financiare consolidate IFRS-UE, auditate de KPMG (bvb.ro, 31.03.2026), raportul auditorului, p. ~95",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": 9033337,
+   "buget_anterior": 18527379,
+   "sursa": "grupul, bugetele consolidate aprobate de acționari, în euro, fără câștigurile din investiții imobiliare (reevaluările): rezultatul perioadei 9.033.337 euro pe 2026 (IMP-BVC-2026.pdf, materialul AGOA din 29.04.2026, p. 1–2; aprobat la punctul 8, 99,998% din voturi) și 18.527.379 euro pe 2025 (bugetul pe 2025, p. 1). În bugete-emitenti.csv, bugetul pe 2026 e în lei, la cursul BNR din ziua adunării (5,1004): 46,07 mil. lei. Conducerea a spus în raportul pe trimestrul III 2026 (p. 8) că după 9 luni rezultatul e 0,2 mil. euro față de 6,5 bugetat",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "9": {
+   "realizat_pe_bugetat": [
+    0.7171,
+    0.1533
+   ],
+   "realizat_anterior": 2840708,
+   "ani": "2024–2025",
+   "sursa": "grupul, în euro, fără reevaluări, ca bugetul, realizat / bugetat: 2024, 6.632.545 / 9.248.693 (bugetul, AGOA din 20.08.2024, p. 1; realizatul, bugetul pe 2025, p. 1); 2025, 2.840.708 / 18.527.379 (bugetul pe 2025, p. 1; realizatul, bugetul pe 2026, p. 1). Doi ani, nu cinci: bugetele pe 2022 și 2023 n-au fost găsite (pagina AGA a firmei începe cu 2024). Pe profitul raportat, cu reevaluări, în euro la cursul mediu (12,18 pe 2024, 15,32 pe 2025): 0,827 × 9,03 = 7,47 față de 15,32, tot −51%",
+   "zi": "2024–2025"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "IMP vinde apartamente și servicii de construcții la prețul pieței: nicio autoritate nu-i aprobă venitul"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026 (rândul IMP din rezultate-la-zi.csv); fără el, aplicația ar lua P/E-ul de pe bvb.ro (11,59, pe profitul la 30.06.2026), iar rândul ar ieși +3"
+  },
+  "14": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul firmei (2016–2025, grupul; 2023 retratat); capitalizarea pe ani, cu acțiunile de azi (datoria 35, fără efect aici)"
+  },
+  "15": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul firmei (2016–2025, grupul; 2023 retratat)"
+  },
+  "16": {
+   "datorii_nete": 202.747,
+   "minoritari": 7.883,
+   "ebitda_12": 58.402,
+   "sursa": "datoriile nete la 30.09.2026 = împrumuturile (123,11 pe termen lung + 106,70 curente, cu obligațiunile, 51,30, și leasingul, 0,52) − numerarul (27,06) = 202,75; interesele care nu controlează, 7,88; EBITDA pe 12 luni = profitul din exploatare 53,82 (20,81 + 117,98 − 84,97) + amortizarea 4,58 (3,61 + 4,95 − 3,98) = 58,40, cu câștigurile din reevaluare (55,38 pe 12 luni); fără ele, 3,03 (EV/EBITDA 213,7, datoriile 66,98 ani). raportul pe trimestrul III 2026, situațiile financiare interimare consolidate IFRS-UE, neauditate (bvb.ro, 23.11.2026), p. 57–59 și 62; raportul anual 2025, situațiile financiare consolidate IFRS-UE, auditate de KPMG (bvb.ro, 31.03.2026), p. 110 și 113"
+  },
+  "17": {
+   "sursa": "vecinul: One United Properties (ONE), singurul alt dezvoltator rezidențial de pe piața principală BVB (apartamente în București, vândute în euro); ONE are și clădiri de birouri de închiriat și e de 8 ori mai mare. Hotărârea autorului, 5.12.2026 („a”)"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16; fără reevaluări, 66,98 (−2)",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 4.27,
+   "ce": "pe 12 luni la 30.09.2026: 53,82 profitul din exploatare / 12,60 dobânzile plătite (8,54 + 15,01 − 10,95); fără reevaluări, profitul din exploatare e negativ (−1,55)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare interimare consolidate IFRS-UE, neauditate (bvb.ro, 23.11.2026), p. 62 și 81; raportul anual 2025, situațiile financiare consolidate IFRS-UE, auditate de KPMG (bvb.ro, 31.03.2026), p. 113",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 0.37,
+   "ce": "30.09.2026: 379,48 datorii / 1.038,89 capitalurile totale (cu minoritarii); din datorii, împrumuturile 229,81 și impozitul amânat 69,31",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare interimare consolidate IFRS-UE, neauditate (bvb.ro, 23.11.2026), p. 57–58",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 3.04,
+   "ce": "30.09.2026: 542,55 active curente / 178,68 datorii curente; activele curente sunt mai ales stocurile de apartamente și terenuri (465,19)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare interimare consolidate IFRS-UE, neauditate (bvb.ro, 23.11.2026), p. 57–58",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": 5.57,
+   "ce": "30.09.2026: 6,56 × 0,2565 + 3,26 × 0,2338 + 6,72 × 0,0379 + 1,05 × 2,7377 (capitalul de lucru 363,87, rezultatul reportat 331,61 și profitul din exploatare pe 12 luni 53,82, la activele totale 1.418,37; capitalurile totale la datoriile totale)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare interimare consolidate IFRS-UE, neauditate (bvb.ro, 23.11.2026), p. 57–58; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "fără rating de credit al firmei (căutat „rating” în rapoartele anuale 2024–2025 și în T3 2026: numai „ratingul de credit al clienților”)",
+   "bine": null,
+   "sursa": "raportul anual 2025, situațiile financiare consolidate IFRS-UE, auditate de KPMG (bvb.ro, 31.03.2026)",
+   "zi": "5.12.2026"
+  },
+  "24": {
+   "valoare": 69.8,
+   "cifra": "69,8% din credite în euro la 30.09.2026: obligațiunile 50,58, Libra 15,63, Alpha Bank 43,01, Garanti BBVA 49,57, leasingul 0,52 = 159,31 din 228,20 mil. lei (fără dobânda de plătit), la EURIBOR plus marjă; în lei, numai Vista Bank (49,19 + 19,70). Fără instrumente de acoperire; apartamentele se vând în euro (acoperire „naturală”, nemăsurată de firmă). Obligațiunile de 6,58 mil. euro se plătesc pe 24.12.2026, cele de 3 mil. euro pe 12.02.2027. Regula neschimbată (precedentele ONE, M, PE)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare interimare consolidate IFRS-UE, neauditate (bvb.ro, 23.11.2026), p. 80–81; raportul anual 2025, situațiile financiare consolidate IFRS-UE, auditate de KPMG (bvb.ro, 31.03.2026), riscul valutar",
+   "zi": "30.09.2026"
+  },
+  "25": {
+   "sursa": "bvb.ro. Observație (5.12.2026), fără schimbare de cod: randamentul 2,46% al bvb.ro e „pe 2019”, din dividendul de acum șase ani (0,04 lei, ex 24.07.2020, înainte de comasare); IMP n-a mai plătit dividend din 2020, deci cu dividendul de acum (zero) rândul ar ieși −2, nu −1. Regula rămâne cea din 16.11.2026 (randamentul de pe bvb.ro)"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile atribuibile societății-mamă la 30.09.2026"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1, veniturile ca la rândul 2; profitul din exploatare, rândul firmei, cu reevaluarea clădirilor"
+  },
+  "30": {
+   "cifra": "nimeni n-a cerut dividend: fără dividend din 2020; profitul companiei pe 2025 (101,1 mil. în repartizarea AGOA; 100,1 în situațiile individuale) a rămas aproape tot nerepartizat (95,74 mil.; AGOA din 29.04.2026, punctul 5); din 2026, programul de răscumpărare (cel mult 10% din acțiuni, la cel mult 6 lei). Gheorghe Iaciu are 58,52% (30.09.2026)",
+   "bine": true,
+   "sursa": "hotărârea AGOA din 29.04.2026, punctul 5 (impactsa.ro); hotărârea AGEA din aceeași zi; raportul pe trimestrul III 2026, situațiile financiare interimare consolidate IFRS-UE, neauditate (bvb.ro, 23.11.2026), p. 79",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 18.93,
+   "cifra": "18,93% (persoanele fizice, 30.09.2026, raportul firmei; 20,15% la 31.12.2025)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare interimare consolidate IFRS-UE, neauditate (bvb.ro, 23.11.2026), p. 79",
+   "zi": "30.09.2026"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "10": "fără rating, deci fără prognoza unei agenții; analiștii: pagina firmei trimite la bvbresearch.ro, care se încarcă din JavaScript, și niciun raport de analist n-a fost găsit (5.12.2026)",
+  "12": "cel mai mare proiect din ultimii 10 ani, neales: candidații sunt (a) Greenfield Băneasa, proiectul mare al firmei (faza 4, 1.167 de apartamente, 2020–2024), al cărui plan inițial, cu cost și termen, n-a fost găsit; (b) faza 5, Cartierul Teilor (250 de apartamente, 27,5 mil. euro valoare brută): planificată pentru 2024 (BVC 2024, p. 2) și 2025 (raportul anual 2024), e prioritatea trimestrului IV 2026 (T3 2026, p. 8), cu ~2 ani întârziere, dar e un proiect mic; (c) Greenfield Copou, Iași (1.062 de apartamente, 175 mil. euro), „lansare” în 2024 după BVC 2024, încă „în pregătire” în T3 2026. Dacă se ia (b) sau (c), rândul iese −1",
+  "26": "fără dividend: IMP n-a plătit dividend din 2020 (ultimul, pe 2019, ex 24.07.2020); regula măsoară din ce bani se plătește dividendul, deci n-are ce măsura (ca la M și AROBS). Ca informație, numerarul liber al companiei singure (numerarul din exploatare − imobilizările corporale și necorporale − banii puși net în filiale): 2023, −52,89; 2024, +72,51; 2025, +92,90; pe 3 ani, +112,53 mil.; dividendele primite de la filiale (49,6 mil. pe 2024, 49,4 pe 2025) nu intră (raportul anual 2024, p. 161; raportul anual 2025, p. 179)",
+  "27": "fără dividend: în „Info dividend” bvb.ro, anii 2020–2024 sunt toți zero (dividende_pe_ani), deci ultimul an față de media celor 3 dinainte, 0 față de 0, n-are creștere de măsurat (ca LION din 2027); profitul pe 2025 a rămas nerepartizat (AGOA din 29.04.2026)"
+ }
+}

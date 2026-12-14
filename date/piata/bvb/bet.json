@@ -1,0 +1,9 @@
+{
+  "sursa": "bvb.ro, Indices, profilul BET (https://bvb.ro/FinancialInstruments/Indices/IndicesProfiles.aspx?i=BET), compoziția din 06.11.2026, citită 8.11.2026",
+  "data": "2026-11-06",
+  "ponderi": {
+    "TLV": 20.68, "SNP": 16.96, "SNG": 14.16, "H2O": 11.74, "BRD": 6.01, "EL": 5.83, "TGN": 5.71, "DIGI": 4.72,
+    "M": 2.62, "SNN": 2.52, "TEL": 1.95, "PE": 1.40, "FP": 1.09, "ONE": 1.03, "CFH": 0.73, "AQ": 0.72,
+    "TTS": 0.66, "EAI": 0.62, "ATB": 0.44, "TRP": 0.40
+  }
+}

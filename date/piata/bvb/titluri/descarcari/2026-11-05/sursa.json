@@ -1,0 +1,20 @@
+{
+ "sursa": "API-ul brokerului (istoricul, tranzacțiile)",
+ "comenzi": "DailyValues, Trades",
+ "formule": "Pret mediu = Σ preț × volum / Σ volum (Trades); Var. = închiderea / închiderea precedentă − 1 (prima zi pe REGT: față de 100); Valoare (tranzacții) = volum × (preț + dobânda la decontare), dobânda la 4 zecimale, brutul la ban; la acțiuni și ETF-uri (titlurile din portofoliu): Valoare = volum × preț, iar în istoric Value rotunjit la ban",
+ "registru": "pagina bvb.ro, gvMMOrderBook (Level2 omite niveluri bid)",
+ "modul": "descarca_api.py",
+ "zile_sarite": {
+  "TVBETETF": {
+   "2026-10-05": "Trades dă 1835 execuții și 207351 titluri, DailyValues 1759 și 191173",
+   "2026-10-26": "Trades dă 1058 execuții și 34476 titluri, DailyValues 1052 și 34083"
+  }
+ },
+ "descarcat": "2026-11-05T19:29:48",
+ "simboluri": {
+  "TVBETETF": 129
+ },
+ "fara_dobanda": [
+  "TVBETETF"
+ ]
+}

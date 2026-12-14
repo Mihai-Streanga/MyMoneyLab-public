@@ -1,0 +1,136 @@
+{
+ "sursa": "API-ul brokerului (istoricul, tranzacțiile)",
+ "comenzi": "DailyValues, Trades",
+ "formule": "Pret mediu = Σ preț × volum / Σ volum (Trades); Var. = închiderea / închiderea precedentă − 1 (prima zi pe REGT: față de 100); Valoare (tranzacții) = volum × (preț + dobânda la decontare), dobânda la 4 zecimale, brutul la ban; titlurile fără dobândă (acțiuni, ETF-uri, lista fara_dobanda): toate trei fișierele de pe pagina bvb.ro, verificate pe DailyValues",
+ "registru": "pagina bvb.ro, gvMMOrderBook (Level2 omite niveluri bid)",
+ "modul": "descarca_api.py",
+ "zile_sarite": {
+  "R2708A": {
+   "2026-10-05": "Trades dă 13 execuții și 741 titluri, DailyValues 12 și 450"
+  },
+  "R2802C": {
+   "2026-10-05": "Trades dă 11 execuții și 1905 titluri, DailyValues 9 și 1638"
+  },
+  "R2803A": {
+   "2026-10-05": "Trades dă 9 execuții și 442 titluri, DailyValues 8 și 342"
+  },
+  "R2803B": {
+   "2026-10-05": "Trades dă 3 execuții și 1055 titluri, DailyValues 2 și 530"
+  },
+  "R2803C": {
+   "2026-10-05": "Trades dă 13 execuții și 1145 titluri, DailyValues 11 și 960"
+  },
+  "R2804A": {
+   "2026-10-05": "Trades dă 14 execuții și 1109 titluri, DailyValues 8 și 609"
+  },
+  "R2807B": {
+   "2026-07-16": "Trades dă 2 execuții și 10 titluri, DailyValues 3 și 20"
+  },
+  "R2810A": {
+   "2026-10-15": "Trades dă 2 execuții și 3 titluri, DailyValues 9 și 57"
+  },
+  "R2810B": {
+   "2026-10-15": "Trades dă 4 execuții și 206 titluri, DailyValues 6 și 277"
+  },
+  "R3002A": {
+   "2026-09-04": "Trades dă 31 execuții și 1965 titluri, DailyValues 30 și 1728"
+  },
+  "R3004A": {
+   "2026-10-06": "diferă de istoricul lipit: mediu 98.3242 → 98.4002"
+  },
+  "R3201A": {
+   "2026-10-05": "Trades dă 11 execuții și 226 titluri, DailyValues 10 și 220"
+  },
+  "R3204A": {
+   "2026-10-05": "Trades dă 13 execuții și 1130 titluri, DailyValues 12 și 1105"
+  },
+  "R3610A": {
+   "2026-10-15": "Trades dă 1 execuții și 40 titluri, DailyValues 4 și 74",
+   "2026-11-10": "Trades dă 14 execuții și 595 titluri, DailyValues 12 și 585",
+   "2026-10-19": "diferă de istoricul lipit: mediu 100.2582 → 100.2578"
+  }
+ },
+ "descarcat": "2026-12-02T19:05:06",
+ "simboluri": {
+  "R2706A": 125,
+  "R2706B": 126,
+  "R2707B": 123,
+  "R2707C": 123,
+  "R2708A": 119,
+  "R2708B": 109,
+  "R2709A": 117,
+  "R2709B": 123,
+  "R2710A": 127,
+  "R2710B": 124,
+  "R2711A": 103,
+  "R2711B": 112,
+  "R2712A": 85,
+  "R2712D": 103,
+  "R2801A": 99,
+  "R2801B": 110,
+  "R2802A": 124,
+  "R2802B": 91,
+  "R2802C": 82,
+  "R2803A": 97,
+  "R2803B": 101,
+  "R2803C": 89,
+  "R2804A": 91,
+  "R2804B": 125,
+  "R2804C": 118,
+  "R2805A": 51,
+  "R2805B": 91,
+  "R2805C": 89,
+  "R2806A": 63,
+  "R2806B": 75,
+  "R2807A": 64,
+  "R2807B": 77,
+  "R2808A": 33,
+  "R2808B": 60,
+  "R2809A": 24,
+  "R2809B": 45,
+  "R2810A": 25,
+  "R2810B": 31,
+  "R2811A": 6,
+  "R2811B": 7,
+  "R2906A": 42,
+  "R2907A": 62,
+  "R2908C": 64,
+  "R2909A": 50,
+  "R2910C": 73,
+  "R2911A": 66,
+  "R2912C": 40,
+  "R3001A": 69,
+  "R3002A": 129,
+  "R3002C": 38,
+  "R3003A": 123,
+  "R3003C": 48,
+  "R3004A": 113,
+  "R3004C": 45,
+  "R3005A": 84,
+  "R3005C": 24,
+  "R3006A": 31,
+  "R3007A": 26,
+  "R3008A": 17,
+  "R3009A": 17,
+  "R3010A": 21,
+  "R3011A": 3,
+  "R3106A": 117,
+  "R3107A": 123,
+  "R3108A": 120,
+  "R3109A": 121,
+  "R3110A": 115,
+  "R3111A": 113,
+  "R3112A": 100,
+  "R3201A": 125,
+  "R3202A": 116,
+  "R3203A": 119,
+  "R3204A": 121,
+  "R3205A": 61,
+  "R3606A": 79,
+  "R3607A": 58,
+  "R3608A": 61,
+  "R3609A": 40,
+  "R3610A": 30,
+  "R3611A": 8
+ }
+}

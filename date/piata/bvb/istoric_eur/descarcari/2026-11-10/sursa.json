@@ -1,0 +1,618 @@
+{
+ "sursa": "API-ul brokerului, DailyValues și Trades de la listare (datoria 21)",
+ "formule": "Pret mediu = Σ preț × volum / Σ volum (Trades); Var. = închiderea / închiderea precedentă − 1 (prima zi pe REGT: față de 100); gardianul valorii: pe fiecare zi, Σ volum × (preț + dobânda calculată la decontare, la 4 zecimale), brutul la ban, = Value din DailyValues, exact (verifică și dobânda pe euro)",
+ "modul": "descarca_api.py, istoric_de_la_listare",
+ "pana_la": "2026-11-10",
+ "descarcat": "2026-11-11T15:01:44",
+ "emisiuni": {
+  "R2702AE": {
+   "zile": 379,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 379,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2703AE": {
+   "zile": 260,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 260,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2704AE": {
+   "zile": 193,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 193,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2705AE": {
+   "zile": 216,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 216,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2706AE": {
+   "zile": 221,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 221,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2707AE": {
+   "zile": 196,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 196,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2707BE": {
+   "zile": 150,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 150,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2708AE": {
+   "zile": 142,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 142,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2708BE": {
+   "zile": 116,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 116,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2709AE": {
+   "zile": 183,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 183,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2709BE": {
+   "zile": 151,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 151,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2810CE": {
+   "zile": 178,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 178,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2811AE": {
+   "zile": 104,
+   "sarite": {
+    "2026-11-05": "Trades dă 0 execuții și 0 titluri, DailyValues 1 și 300"
+   },
+   "valoarea": {
+    "la_fel": 104,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2812CE": {
+   "zile": 113,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 113,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2901AE": {
+   "zile": 82,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 82,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2902AE": {
+   "zile": 53,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 53,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2903CE": {
+   "zile": 47,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 47,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2904CE": {
+   "zile": 69,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 69,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2905AE": {
+   "zile": 51,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 51,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2906AE": {
+   "zile": 26,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 26,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2907CE": {
+   "zile": 11,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 11,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2908BE": {
+   "zile": 46,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 46,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2908CE": {
+   "zile": 37,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 37,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2909AE": {
+   "zile": 20,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 20,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2909BE": {
+   "zile": 23,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 23,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2910BE": {
+   "zile": 18,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 18,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R2910CE": {
+   "zile": 10,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 10,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3006AE": {
+   "zile": 159,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 159,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3007AE": {
+   "zile": 116,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 116,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3008AE": {
+   "zile": 124,
+   "sarite": {
+    "2026-10-05": "Trades dă 6 execuții și 49 titluri, DailyValues 4 și 28"
+   },
+   "valoarea": {
+    "la_fel": 124,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3009AE": {
+   "zile": 140,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 140,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3010AE": {
+   "zile": 126,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 126,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3011AE": {
+   "zile": 127,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 127,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3012AE": {
+   "zile": 87,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 87,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3101AE": {
+   "zile": 116,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 116,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3102AE": {
+   "zile": 57,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 57,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3103AE": {
+   "zile": 80,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 80,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3104AE": {
+   "zile": 47,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 47,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3105AE": {
+   "zile": 26,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 26,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3106AE": {
+   "zile": 19,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 19,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3107AE": {
+   "zile": 12,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 12,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3202AE": {
+   "zile": 427,
+   "sarite": {
+    "2026-05-05": "Trades dă 25 execuții și 2850 titluri, DailyValues 24 și 2839",
+    "2026-10-05": "Trades dă 33 execuții și 1636 titluri, DailyValues 31 și 1609"
+   },
+   "valoarea": {
+    "la_fel": 426,
+    "diferite": {
+     "2026-10-19": "R3202AE: valoarea tranzacțiilor refăcută 65934.6100 față de DailyValues 65934.31"
+    },
+    "refuzate": {}
+   }
+  },
+  "R3203AE": {
+   "zile": 398,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 398,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3204AE": {
+   "zile": 365,
+   "sarite": {
+    "2025-04-17": "Trades dă 13 execuții și 1707 titluri, DailyValues 15 și 2274",
+    "2025-09-02": "Trades dă 14 execuții și 190 titluri, DailyValues 13 și 175"
+   },
+   "valoarea": {
+    "la_fel": 365,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3205AE": {
+   "zile": 312,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 312,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3206AE": {
+   "zile": 346,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 346,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3207AE": {
+   "zile": 322,
+   "sarite": {
+    "2025-09-16": "Trades dă 7 execuții și 197 titluri, DailyValues 6 și 195",
+    "2026-10-05": "Trades dă 31 execuții și 352 titluri, DailyValues 30 și 331"
+   },
+   "valoarea": {
+    "la_fel": 322,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3508AE": {
+   "zile": 304,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 304,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3509AE": {
+   "zile": 276,
+   "sarite": {
+    "2026-01-15": "Trades dă 12 execuții și 274 titluri, DailyValues 10 și 224"
+   },
+   "valoarea": {
+    "la_fel": 275,
+    "diferite": {
+     "2026-10-19": "R3509AE: valoarea tranzacțiilor refăcută 34157.5400 față de DailyValues 34155.29"
+    },
+    "refuzate": {}
+   }
+  },
+  "R3510AE": {
+   "zile": 251,
+   "sarite": {
+    "2026-10-05": "Trades dă 17 execuții și 546 titluri, DailyValues 16 și 536"
+   },
+   "valoarea": {
+    "la_fel": 251,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3511AE": {
+   "zile": 227,
+   "sarite": {
+    "2026-01-15": "Trades dă 10 execuții și 287 titluri, DailyValues 9 și 277",
+    "2026-10-05": "Trades dă 9 execuții și 58 titluri, DailyValues 8 și 57"
+   },
+   "valoarea": {
+    "la_fel": 227,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3512AE": {
+   "zile": 210,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 209,
+    "diferite": {
+     "2026-11-05": "R3512AE: valoarea tranzacțiilor refăcută 8746.0800 față de DailyValues 8746.28"
+    },
+    "refuzate": {}
+   }
+  },
+  "R3601AE": {
+   "zile": 195,
+   "sarite": {
+    "2026-03-10": "Trades dă 41 execuții și 2609 titluri, DailyValues 38 și 2229",
+    "2026-05-05": "Trades dă 44 execuții și 448 titluri, DailyValues 42 și 411"
+   },
+   "valoarea": {
+    "la_fel": 193,
+    "diferite": {
+     "2026-03-16": "R3601AE: valoarea tranzacțiilor refăcută 378409.2700 față de DailyValues 378410.6",
+     "2026-09-17": "R3601AE: valoarea tranzacțiilor refăcută 30365.1400 față de DailyValues 30365.07"
+    },
+    "refuzate": {}
+   }
+  },
+  "R3602AE": {
+   "zile": 182,
+   "sarite": {
+    "2026-03-10": "Trades dă 12 execuții și 181 titluri, DailyValues 10 și 170"
+   },
+   "valoarea": {
+    "la_fel": 182,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3603AE": {
+   "zile": 162,
+   "sarite": {
+    "2026-10-26": "Trades dă 4 execuții și 36 titluri, DailyValues 3 și 19"
+   },
+   "valoarea": {
+    "la_fel": 162,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3604AE": {
+   "zile": 137,
+   "sarite": {
+    "2026-10-26": "Trades dă 23 execuții și 1307 titluri, DailyValues 22 și 1304"
+   },
+   "valoarea": {
+    "la_fel": 136,
+    "diferite": {
+     "2026-08-26": "R3604AE: valoarea tranzacțiilor refăcută 15343.2600 față de DailyValues 15344.34"
+    },
+    "refuzate": {}
+   }
+  },
+  "R3605AE": {
+   "zile": 111,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 111,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3606AE": {
+   "zile": 73,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 73,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3606BE": {
+   "zile": 94,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 94,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3607AE": {
+   "zile": 80,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 80,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3608AE": {
+   "zile": 59,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 59,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3609AE": {
+   "zile": 38,
+   "sarite": {},
+   "valoarea": {
+    "la_fel": 38,
+    "diferite": {},
+    "refuzate": {}
+   }
+  },
+  "R3610AE": {
+   "zile": 18,
+   "sarite": {
+    "2026-10-15": "Trades dă 48 execuții și 1037 titluri, DailyValues 55 și 1091"
+   },
+   "valoarea": {
+    "la_fel": 18,
+    "diferite": {},
+    "refuzate": {}
+   }
+  }
+ }
+}

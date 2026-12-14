@@ -1,0 +1,383 @@
+{
+ "simbol": "AROBS",
+ "despre": "Cifrele scorului fundamental pe AROBS (AROBS Transilvania Software S.A., Cluj-Napoca: software la comandă pentru clienți din străinătate, 64% din venituri pe 9 luni 2026; produse proprii, ca TrackGPS și programele pentru farmacii și firme, 18%; sisteme integrate pentru stat, de la preluarea GESS în 2026, 18%; 69% din venituri în valută), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. A treia fișă din BET-XT după grupul BET, scrisă în două sesiuni: cifrele, cu paginile, în un document de lucru privat (4.12.2026); fișierul, testele și documentul, aici (4.12.2026). Paginile sunt ale fișierelor PDF, în date/cache/documente-arobs/. Baza: grupul (tipul C în rezultate-la-zi.csv; profitul și capitalurile acționarilor AROBS), și la rândurile 8–9 (bugetul se aprobă numai pe grup, ca la ONE și SFG); compania singură la rândurile 26 și 30 (decizia din 19.11.2026). Listată pe AeRO în decembrie 2021, pe piața principală din 25.09.2023. Fără dividend în bani de la listare. Ultimul raport: trimestrul III 2026 (19.11.2026, neauditat). Hotărârea autorului (4.12.2026): vecinul SAFE (varianta b, singura firmă de la BVB cu aceeași meserie).",
+ "nume_in_stiri": [
+  "arobs"
+ ],
+ "vecini": [
+  "SAFE"
+ ],
+ "baza": {
+  "8": "grupul: bugetul aprobat de acționari e numai cel consolidat („2026 Consolidated Revenue and Expense Budget”), pe IFRS",
+  "9": "grupul: bugetele consolidate există din 2023; realizatul, profitul net al grupului întreg, pe aceeași bază ca bugetul",
+  "14": "grupul (situațiile consolidate)",
+  "15": "grupul (situațiile consolidate)"
+ },
+ "perioade": {
+  "despre": "grupul, situațiile consolidate IFRS, lei; profitul = profitul atribuibil acționarilor AROBS, luat din tabelul capitalurilor proprii (rândul „Rezultatul exercițiului”, coloana acționarilor AROBS): în unele tabele ale conducerii, „aferent societății-mamă” e rezultatul global, cu diferențele de curs din conversia filialelor (pe S1 2026, 23.849.611 față de profitul 22.594.498); minoritarii sunt mici (15.964 lei pe 9 luni 2026). Veniturile = cifra de afaceri; profitul din exploatare = rândul „Profit din exploatare”. Comparativele, din raportul cel mai nou care arată perioada. Retratarea din 2024: în raportul anual 2025, firma a mutat 5,05 mil. din cheltuielile generale în rezultatul financiar pe 2024 (profitul din exploatare pe 2024, 23.689.063 în raportul anual 2024, 28.743.336 acum; profitul net și EBITDA, neschimbate); trimestrele 2024 n-au fost retratate, deci 9 luni 2024 e pe baza veche (un document de lucru privat, „Perioadele”)",
+  "2021-12-31": {
+   "luni": 12,
+   "profit": 45758147,
+   "venit": 186582712,
+   "exploatare": 46188634
+  },
+  "2022-12-31": {
+   "luni": 12,
+   "profit": 46993924,
+   "venit": 299815687,
+   "exploatare": 53182303
+  },
+  "2023-12-31": {
+   "luni": 12,
+   "profit": 31851026,
+   "venit": 427294137,
+   "exploatare": 43559373
+  },
+  "2024-03-31": {
+   "luni": 3,
+   "profit": 8030439,
+   "venit": 105045329,
+   "exploatare": 9670635
+  },
+  "2024-06-30": {
+   "luni": 6,
+   "profit": 10468615,
+   "venit": 206266435,
+   "exploatare": 13807852
+  },
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 15832786,
+   "venit": 306159012,
+   "exploatare": 20633657
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 20992052,
+   "venit": 414250215,
+   "exploatare": 28743336
+  },
+  "2025-03-31": {
+   "luni": 3,
+   "profit": 6328449,
+   "venit": 119617569,
+   "exploatare": 9068459
+  },
+  "2025-06-30": {
+   "luni": 6,
+   "profit": 10362718,
+   "venit": 215351753,
+   "exploatare": 14696298
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 18744552,
+   "venit": 328478173,
+   "exploatare": 25097628
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 30328033,
+   "venit": 447806799,
+   "exploatare": 34653561
+  },
+  "2026-03-31": {
+   "luni": 3,
+   "profit": 6779938,
+   "venit": 143779988,
+   "exploatare": 8898570
+  },
+  "2026-06-30": {
+   "luni": 6,
+   "profit": 22594498,
+   "venit": 292123645,
+   "exploatare": 22039556
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 35752061,
+   "venit": 453212832,
+   "exploatare": 38281230
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 535559639,
+  "active": 737133326,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 19.11.2026), p. 36, „Total active”, coloana 30 septembrie 2026; capitalurile atribuibile acționarilor AROBS, 535.559.639 (rezultatul reportat 223.616.219; interesele fără control, 8.205.225, în afară)"
+ },
+ "sursa_perioade": "grupul: raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 19.11.2026), p. 35 și 64 (9 luni 2026 și 2025, EBITDA); raportul pe semestrul I 2026 (bvb.ro, 27.08.2026), p. 42, 45 și 70; raportul pe trimestrul I 2026 (bvb.ro, 19.05.2026), p. 29, 31 și 55; rapoartele pe trimestrul I, semestrul I și trimestrul III 2025 (comparativele pe 2024); raportul anual 2025, situațiile financiare consolidate IFRS, auditate de BDO (bvb.ro, 26.03.2026), p. 239, 241–242 și 265 (2025 și 2024); situațiile consolidate IFRS 2023, p. 4, 6–7 și 32 (2023 și 2022); situațiile consolidate IFRS 2020–2022, p. 3 și 85 (2021)",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, grupul (profitul atribuibil acționarilor AROBS), cu aceleași definiții ca în `perioade`; amortizarea = EBITDA-ul firmei (nota EBITDA) minus profitul din exploatare: cuprinde și amortizarea „relațiilor cu clienții” venite din cumpărările de firme (pe 9 luni 2026, 10,07 mil. din 27,20); EBITDA pe 12 luni la 30.09.2026, 84.522.510. Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`); trimestrul IV 2024 amestecă baza veche (9 luni, neretratat) cu cea nouă (anul, retratat). Fiecare perioadă, din raportul cel mai nou care o arată.",
+  "baza": "grupul",
+  "cumulate": {
+   "2024-03-31": {
+    "luni": 3,
+    "venit": 105045329,
+    "exploatare": 9670635,
+    "amortizare": 7132259,
+    "profit": 8030439,
+    "sursa": "raportul pe trimestrul I 2025 (bvb.ro, 14.05.2025), p. 28 și 30, coloana trei luni 2024, lei",
+    "pdf": "https://bvb.ro/infocont/infocont25/AROBS_20250514165309_RO-AROBS-Raport-T1-2025-140525-final_rv1.pdf"
+   },
+   "2024-06-30": {
+    "luni": 6,
+    "venit": 206266435,
+    "exploatare": 13807852,
+    "amortizare": 15033781,
+    "profit": 10468615,
+    "sursa": "raportul pe semestrul I 2025 (bvb.ro, 27.08.2025), p. 39, coloana șase luni 2024, lei",
+    "pdf": "https://bvb.ro/infocont/infocont25/AROBS_20250827175222_RO-AROBS-Raport-S1-2025-270825.pdf"
+   },
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 306159012,
+    "exploatare": 20633657,
+    "amortizare": 22768255,
+    "profit": 15832786,
+    "sursa": "raportul pe trimestrul III 2025 (bvb.ro, 13.11.2025), p. 29 și 31, coloana nouă luni 2024, lei",
+    "pdf": "https://bvb.ro/infocont/infocont25/AROBS_20251113170936_RO-AROBS-Raport-T3-2025-131125.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 414250215,
+    "exploatare": 28743336,
+    "amortizare": 30893425,
+    "profit": 20992052,
+    "sursa": "raportul anual 2025, situațiile financiare consolidate IFRS, auditate de BDO (bvb.ro, 26.03.2026), p. 239, 241 și 265, coloana 2024 (retratată: 5,05 mil. mutate din cheltuielile generale în rezultatul financiar), lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/AROBS_20260326185542_RO-AROBS-Raport-Anual-2025-26032026-final.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 119617569,
+    "exploatare": 9068459,
+    "amortizare": 8042521,
+    "profit": 6328449,
+    "sursa": "raportul pe trimestrul I 2026 (bvb.ro, 19.05.2026), p. 29, 31 și 55, coloana trei luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/AROBS_20260519174415_RO-AROBS-Raport-T1-2026-190526.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 215351753,
+    "exploatare": 14696298,
+    "amortizare": 16380251,
+    "profit": 10362718,
+    "sursa": "raportul pe semestrul I 2026 (bvb.ro, 27.08.2026), p. 42, 45 și 70, coloana șase luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/AROBS_20260827181828_RO-AROBS-Raport-S1-2026-27082026.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 328478173,
+    "exploatare": 25097628,
+    "amortizare": 24887180,
+    "profit": 18744552,
+    "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 19.11.2026), p. 35 și 64, coloana nouă luni 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/AROBS_20261119185127_RO-AROBS-Raport-T3-2026-19112026.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 447806799,
+    "exploatare": 34653561,
+    "amortizare": 34368719,
+    "profit": 30328033,
+    "sursa": "raportul anual 2025, situațiile financiare consolidate IFRS, auditate de BDO (bvb.ro, 26.03.2026), p. 239, 242 și 265, coloana 2025, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/AROBS_20260326185542_RO-AROBS-Raport-Anual-2025-26032026-final.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 143779988,
+    "exploatare": 8898570,
+    "amortizare": 8793404,
+    "profit": 6779938,
+    "sursa": "raportul pe trimestrul I 2026 (bvb.ro, 19.05.2026), p. 29, 31 și 55, coloana trei luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/AROBS_20260519174415_RO-AROBS-Raport-T1-2026-190526.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 292123645,
+    "exploatare": 22039556,
+    "amortizare": 17988208,
+    "profit": 22594498,
+    "sursa": "raportul pe semestrul I 2026 (bvb.ro, 27.08.2026), p. 42, 45 și 70, coloana șase luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/AROBS_20260827181828_RO-AROBS-Raport-S1-2026-27082026.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 453212832,
+    "exploatare": 38281230,
+    "amortizare": 27203808,
+    "profit": 35752061,
+    "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 19.11.2026), p. 35 și 64, coloana nouă luni 2026, lei",
+    "pdf": "https://bvb.ro/infocont/infocont26/AROBS_20261119185127_RO-AROBS-Raport-T3-2026-19112026.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 1103100493,
+  "sursa": "buletinul lunar BVB (numar-actiuni.json); raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 19.11.2026), p. 22: 1.103.100.493 acțiuni de 0,10 lei din 15.07.2026 (certificatul ASF), după emiterea a 57.548.163 acțiuni noi pentru vânzătorii Codingscape (32.481.448) și pentru Quest Global GmbH (25.066.715), plătiți cu acțiuni; până atunci 1.045.552.330 (din iulie 2024, după majorarea cu bani de la investitorii instituționali) și 871.293.609"
+ },
+ "istoric": {
+  "despre": "profitul atribuibil acționarilor AROBS și capitalurile lor pe ani, mil. lei, grupul: 2021, situațiile IFRS 2020–2022, p. 3; 2022, situațiile IFRS 2023, p. 6; 2023, aceleași, p. 7; 2024, raportul anual 2024 (EN), p. 90, și raportul anual 2025, p. 241; 2025, raportul anual 2025, p. 242. Listată în decembrie 2021: 5 ani, nu 10; niciun an cu pierdere. Capitalizarea pe ani o face aplicația cu acțiunile de azi (datoria 35): la AROBS, acțiunile noi din 2024 și 2026 umflă anii vechi cu 5–27%; cu acțiunile de atunci, medianele ar fi P/E 23,10 și P/BV 3,00, iar punctele rândurilor 14 și 15 rămân aceleași (un document de lucru privat, „Istoricul pe ani”)",
+  "ani": {
+   "2021": {
+    "profit": 45.758147,
+    "capitaluri": 181.039496
+   },
+   "2022": {
+    "profit": 46.993924,
+    "capitaluri": 229.798705
+   },
+   "2023": {
+    "profit": 31.851026,
+    "capitaluri": 274.370522
+   },
+   "2024": {
+    "profit": 20.992052,
+    "capitaluri": 440.404715
+   },
+   "2025": {
+    "profit": 30.328033,
+    "capitaluri": 453.651262
+   }
+  }
+ },
+ "randuri": {
+  "1": {
+   "sursa": "aceleași situații ca în `perioade`; 12 luni la 30.09.2026 = 2025 + 9 luni 2026 − 9 luni 2025; la 30.09.2025 = 2024 + 9 luni 2025 − 9 luni 2024. Pe 9 luni față de 9 luni: +90,7%. O parte vine din curs: 7,4 mil. câștiguri din diferențe de curs pe 9 luni 2026, cele mai multe nerealizate (transcrierea conferinței pe 9 luni, 24.11.2026, p. 7); fără rezultatul financiar, profitul pe 9 luni ar fi 28,2 mil. (raportul curent 68/2026, p. 1). Firma dă, în nota rezultatului pe acțiune, 24.018.701 pe 12 luni la 30.09.2025: diferența, 114.883, vine din profitul pe 2024 al notei (21.106.935) față de cel din tabelul capitalurilor (20.992.052)"
+  },
+  "2": {
+   "sursa": "cifra de afaceri, aceleași situații ca la rândul 1 (organic, fără firmele cumpărate, cam +20%); inflația: Eurostat, HICP, media anuală"
+  },
+  "3": {
+   "fara_bani": -41.73,
+   "inainte_de_impozit": 59.77,
+   "ce": "pe 12 luni la 30.09.2026: profitul înainte de impozit 59,77 minus banii din exploatare înainte de impozit 101,50 (60,02 + 101,64 − 60,16): banii depășesc profitul. Cu plata leasingului scăzută (11,48 pe 12 luni), 90,02: tot peste",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 19.11.2026), p. 35 și 39 (cu comparativele pe 9 luni 2025); raportul anual 2025, situațiile financiare consolidate IFRS, auditate de BDO (bvb.ro, 26.03.2026), p. 239 și 243",
+   "zi": "30.09.2026"
+  },
+  "4": {
+   "valori": [
+    1.55,
+    1.33,
+    1.71,
+    4.25,
+    3.04
+   ],
+   "ani": "2021–2025: 70,88 / 45,85; 62,71 / 47,07; 54,56 / 31,92; 90,29 / 21,23; 93,83 / 30,82 (profitul net al grupului, cu minoritarii; pe 2022, documentul IFRS 2020–2022 dă 79,45 numerar, situațiile 2023, 62,71)",
+   "sursa": "numerarul net din exploatare la profitul net, grupul: situațiile IFRS 2020–2022, p. 7; situațiile IFRS 2023, p. 8; raportul anual 2025, situațiile financiare consolidate IFRS, auditate de BDO (bvb.ro, 26.03.2026), p. 243",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "BDO Auditors & Accountants (2021–2025): opinii fără rezerve, pe consolidate și pe individuale; paragraful de evidențiere din raportul anual 2025 (p. 369) e numai în raportul de asigurare limitată pe sustenabilitate (emisiile „Scope 3”). Fără notă de retratare: mutarea din 2024 (5,05 mil., din exploatare în rezultatul financiar) schimbă numai prezentarea (profitul net neschimbat, ca la BVB); corecții de erori mărunte (2.823 lei în 2025; 607.600 în 2022)",
+   "bine": true,
+   "sursa": "raportul anual 2025, p. 231 (consolidate) și 303 (individuale); raportul auditorului pe 2024; rapoartele auditorului pe 2023",
+   "zi": "2025"
+  },
+  "8": {
+   "buget": 35000000,
+   "buget_anterior": 37000000,
+   "sursa": "grupul, bugetele consolidate aprobate de AGOA (profitul net, IFRS, fără cumpărările de firme viitoare): 35,0 mil. pe 2026 (bugetul 2026, arobs.com, p. 1; AROBS-BVC-2026.pdf; aprobat de AGOA din 27.04.2026, hotărârea nr. 2, p. 3, cu 99,92% din voturi; AROBS-BVC-2026-hotarare-AGOA.pdf) și 37,0 mil. pe 2025 (bugetul 2025, p. 1). Aceleași cifre în bugete-2026.csv (agregatorul brokerului). Bugetul pe 2026 e depășit după 9 luni (35,77 mil. profitul grupului): firma spune că, fără câștigurile din curs, profitul ajustat e cam 80% din buget (T3 2026, p. 4–6) și nu dă estimări noi",
+   "zi": "bugetele 2025 și 2026"
+  },
+  "9": {
+   "realizat_pe_bugetat": [
+    0.7058,
+    0.52,
+    0.833
+   ],
+   "realizat_anterior": 30820873,
+   "ani": "2023–2025",
+   "sursa": "grupul, profitul net al grupului întreg, realizat / bugetat: 2023, 31,92 / 45,22 (bugetul 2023, p. 1; normalizat, fără planurile de acțiuni, 63,45); 2024, 21,23 / 40,83 (bugetul 2024, p. 1; normalizat 48,83); 2025, 30,82 / 37,00 (bugetul 2025, p. 1). Trei ani, nu cinci: pe 2022 bugetul era numai al companiei singure (47,3 mil.), înainte de 2022 firma nu era listată. Pe profitul atribuibil, raportul minim iese tot pe 2024: 0,514. Regula dă −3, deși profitul pe 9 luni a trecut deja de bugetul pe 2026: bugetul e prudent, iar 2024 a fost anul slab; regula neschimbată, nota aici",
+   "zi": "2023–2025"
+  },
+  "11": {
+   "nu_se_aplica": true,
+   "sursa": "prețurile software-ului nu le aprobă o autoritate; contractele publice se câștigă la licitație"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026 (rândul AROBS din rezultate-la-zi.csv)"
+  },
+  "14": {
+   "sursa": "istoricul din fișierul firmei (2021–2025, grupul); capitalizarea pe ani, cu acțiunile de azi (datoria 35)"
+  },
+  "15": {
+   "sursa": "istoricul din fișierul firmei (2021–2025, grupul); capitalizarea pe ani, cu acțiunile de azi (datoria 35)"
+  },
+  "16": {
+   "datorii_nete": -162.23,
+   "minoritari": 8.21,
+   "ebitda_12": 84.52,
+   "sursa": "datoriile nete la 30.09.2026 = creditele bancare (4,21 pe termen lung + 15,40 curente) + leasingul (13,30 + 10,08) − numerarul (205,22) = −162,23: numerar net (firma dă tot 162 mil., T3 2026, p. 6). Plățile amânate către vânzătorii firmelor cumpărate (9,77 + 12,88 = 22,65) nu sunt datorie bancară; cu ele, EV/EBITDA 8,13 și −1,65 ani. Interesele fără control, 8,21. EBITDA pe 12 luni = profitul din exploatare 47,84 (38,28 + 34,65 − 25,10) + amortizarea 36,69 (27,20 + 34,37 − 24,89) = 84,52 (EBITDA-ul firmei, nota 15). raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 19.11.2026), p. 36 și 64; raportul anual 2025, situațiile financiare consolidate IFRS, auditate de BDO (bvb.ro, 26.03.2026), p. 265"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16: numerar net, −1,92 ani (firma, −1,92 ×); cu plățile amânate, −1,65",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 26.06,
+   "ce": "pe 12 luni la 30.09.2026: 47,84 profitul din exploatare / 1,84 dobânzile plătite (1,72 + 2,44 − 2,33)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 19.11.2026), p. 39; raportul anual 2025, situațiile financiare consolidate IFRS, auditate de BDO (bvb.ro, 26.03.2026), p. 243",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 0.36,
+   "ce": "30.09.2026: 193,37 datorii / 543,76 capitalurile totale",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 19.11.2026), p. 36",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 2.94,
+   "ce": "30.09.2026: 357,15 active curente (numerar 205,22) / 121,35 datorii curente",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 19.11.2026), p. 36",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": 6.48,
+   "ce": "30.09.2026: 6,56 × 0,3199 + 3,26 × 0,3034 + 6,72 × 0,0649 + 1,05 × 2,8121 (capitalul de lucru 235,80, rezultatul reportat 223,62 și profitul din exploatare pe 12 luni 47,84, la activele totale 737,13; capitalurile totale 543,76 la datoriile totale 193,37)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 19.11.2026), p. 36; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "fără rating de credit al firmei (căutat pe tot textul rapoartelor: numai texte generale despre riscul de credit)",
+   "bine": null,
+   "sursa": "raportul anual 2025, situațiile financiare consolidate IFRS, auditate de BDO (bvb.ro, 26.03.2026), tot textul; raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 19.11.2026)",
+   "zi": "4.12.2026"
+  },
+  "24": {
+   "valoare": 100,
+   "cifra": "toate creditele companiei sunt în euro (Citibank, EURIBOR 1M + 1,1%; 30,46 din cele 32,76 mil. ale grupului la 31.12.2025), fără instrumente de acoperire: 100% din credite. Acoperirea e „naturală”: numerarul în euro, 149,9 mil. la 30.09.2026, întrece de multe ori creditele, iar 69% din venituri sunt în valută; +1% la euro = +1,26 mil. la profit. Regula neschimbată (precedentele M, PE, H2O)",
+   "sursa": "raportul anual 2025, situațiile financiare consolidate IFRS, auditate de BDO (bvb.ro, 26.03.2026), p. 283 și 344; raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 19.11.2026)",
+   "zi": "31.12.2025"
+  },
+  "25": {
+   "sursa": "bvb.ro (niciun dividend plătit)"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile acționarilor AROBS la 30.09.2026"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1, veniturile ca la rândul 2. Marja de acum un an e pe baza amestecată (9 luni 2024 neretratat); cu toată mutarea din 2024 retratată, marja de atunci ar fi 6,45% și diferența +1,91 puncte: tot sub 2"
+  },
+  "30": {
+   "cifra": "nimeni n-a cerut dividend: fără dividend în bani de la listare; profitul merge în rezultatul reportat și în rezerve, iar banii în cumpărări de firme, „decis împreună cu investitorii instituționali”; politica de dividend „se discută” (transcrierea conferinței pe 9 luni, p. 1–2). Voicu Oprean, fondatorul și directorul general, are 45,28%, sub jumătate (30.09.2026). Contractul de credit cu Citibank interzice dividende de peste 1 mil. euro pe an fără acordul băncii",
+   "bine": true,
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 19.11.2026), p. 22; hotărârile AGOA (pe 2025, AGOA din 27.04.2026, hotărârea nr. 3); transcrierea conferinței pe 9 luni (24.11.2026)",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 16.99,
+   "cifra": "16,99% (persoanele fizice, 30.09.2026, raportul firmei; pe bvb.ro, 17,45% la 30.06.2026)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile financiare consolidate interimare IFRS, neauditate (bvb.ro, 19.11.2026), p. 22; bvb.ro, fila „Emitent” (Depozitarul Central, 30.06.2026)",
+   "zi": "30.09.2026"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "10": "fără rating, deci fără prognoza unei agenții. Analiștii: rapoartele de inițiere legate de pe pagina firmei sunt din august 2023 (BRK Financial Group, 25.08.2023; Wood & Co, 16.08.2023, „Buy”, ținta 1,43 lei), cu prognoze pe 2023–2025, deci vechi; al treilea (Brokerul, „Initiation Summary”) n-a putut fi descărcat (eroarea 522, de două ori: 4.12.2026). Firma nu dă estimări noi („ar reprezenta o formă de ghidaj”, transcrierea pe 9 luni, p. 3)",
+  "12": "cel mai mare proiect din ultimii 10 ani, neales: candidații sunt (a) programul de cumpărări de firme (2022–2026; banii plătiți: 53,8 mil. în 2023, 20,5 în 2024, 51,6 în 2025, ai companiei; 74,5 pe 9 luni 2026, ai grupului; fondul comercial, 202,3 mil.), (b) contractele publice ale diviziei de sisteme integrate (80,9 mil. semnate și neîncepute, APIA 59,3; T3 2026, p. 4–6) și (c) unificarea grupului („One AROBS”: cinci filiale fuzionate în companie din 1.04.2026). Niciunul n-are un plan scris cu cost și termen de comparat cu realizarea",
+  "26": "fără dividend: AROBS n-a plătit dividend în bani de la listare (înainte, în 2021, 34,26 mil.); regula măsoară din ce bani se plătește dividendul, deci n-are ce măsura (ca la M). Ca informație, numerarul liber al companiei singure (numerarul din exploatare − investițiile − banii puși în filiale): 2023, −9,40 (51,19 − 7,58 − 53,01); 2024, +47,83 (73,26 − 5,69 − 19,75); 2025, −18,22 (73,17 − 9,91 − 81,48); pe 3 ani, +20,21 mil. (raportul anual 2024, p. 167; raportul anual 2025, p. 315)",
+  "27": "fără dividend: nicio plată în „Info dividend” bvb.ro de la listare; profitul pe 2025 a mers în rezultatul reportat și în rezerve (AGOA din 27.04.2026, hotărârea nr. 3); acționarii primesc acțiuni gratuite (1:1 în 2022)"
+ }
+}

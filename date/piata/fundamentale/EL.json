@@ -1,0 +1,332 @@
+{
+ "simbol": "EL",
+ "despre": "Cifrele scorului fundamental pe EL (Electrica), transcrise din rapoartele firmei; regulile sunt în fundamental_scor.py, aceleași pe orice firmă. Sumele în lei la „perioade”, în mil. lei în rest. Fișa BET-NG de după H2O (planul fișelor pe firme, ordinea autorului), scrisă pe 21.11.2026; cifrele, cu paginile, în un document de lucru privat Paginile sunt ale fișierelor PDF. Raportul anual 2025 are trei seturi de situații: individuale, consolidate OMFP 2844 și consolidate IFRS-UE; aici, IFRS-UE, ca rapoartele pe trimestre (IAS 34). Electrica SA e un holding (distribuția, furnizarea și producția sunt în filiale): profitul companiei singure (93,1 mil. pe 2025) e aproape numai dividendele filialelor, deci istoricul, dividendele și numerarul liber se iau pe grup, nu din formularele MF ale companiei.",
+ "nume_in_stiri": [
+  "electrica",
+  "el"
+ ],
+ "vecini": [
+  "TEL",
+  "TGN"
+ ],
+ "baza": {
+  "11": "filiala de distribuție (DEER), ca operator reglementat de ANRE",
+  "14": "grupul (Electrica SA e un holding)",
+  "15": "grupul (Electrica SA e un holding)",
+  "26": "grupul (Electrica SA e un holding: banii companiei din exploatare sunt negativi, iar dividendele filialelor intră la investiții)",
+  "30": "grupul (Electrica SA e un holding, ca la rândul 26)"
+ },
+ "perioade": {
+  "despre": "grupul, situațiile consolidate IFRS-UE, profitul atribuibil acționarilor Electrica (interesele fără control: −0,03 mil. pe 2024 și −0,29 pe 9 luni 2024, zero de atunci); veniturile = „Venituri” (fără „Alte venituri din exploatare”), după retratarea din raportul pe trimestrul III 2026 (nota 5: veniturile și costurile din construcția rețelelor finanțate din fonduri nerambursabile și din taxele de racordare, +288,0 mil. pe 9 luni 2025, +492,9 pe 2025, +258,1 pe 2024; profitul nu se schimbă); 9 luni 2024, fără retratare (firma n-o dă pe perioada asta), deci veniturile pe 12 luni la 30.09.2025 sunt cu cel mult 258,1 mil. prea mari, iar creșterea, prea mică; profitul din exploatare = „Profit din exploatare”",
+  "2024-09-30": {
+   "luni": 9,
+   "profit": 302659000,
+   "venit": 6427190000,
+   "exploatare": 623747000
+  },
+  "2024-12-31": {
+   "luni": 12,
+   "profit": 470260000,
+   "venit": 9237553000,
+   "exploatare": 852717000
+  },
+  "2025-09-30": {
+   "luni": 9,
+   "profit": 839771000,
+   "venit": 8020991000,
+   "exploatare": 1287223000
+  },
+  "2025-12-31": {
+   "luni": 12,
+   "profit": 1218868000,
+   "venit": 11403201000,
+   "exploatare": 1782524000
+  },
+  "2026-09-30": {
+   "luni": 9,
+   "profit": 801283000,
+   "venit": 8997596000,
+   "exploatare": 1228405000
+  }
+ },
+ "capitaluri": {
+  "zi": "2026-09-30",
+  "lei": 7638456000,
+  "active": 18019789000,
+  "active_sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS (bvb.ro, 16.11.2026), p. 88, „Total active”, coloana 30 septembrie 2026, mii lei"
+ },
+ "sursa_perioade": "grupul: raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE (bvb.ro, 16.11.2026), p. 88 și 90 (cu 9 luni 2025, retratat), nota 5, p. 109–110 (ajustarea veniturilor pe 2025 și 2024); raportul pe trimestrul III 2025 (bvb.ro, 28.11.2025), p. 83 (9 luni 2024); raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 27.03.2026), p. 730 (2025 și 2024, retratat: profitul pe 2024, +80,7 mil., nota 5, p. 749–750)",
+ "pe_trimestre": {
+  "despre": "Rezultatele pe trimestre (propunerea 1 a „cifrelor firmei”, 22.11.2026): perioadele cumulate de la începutul anului (3, 6, 9, 12 luni), în lei, pe aceeași bază ca P/E-ul, grupul (situațiile consolidate IFRS-UE, în mii lei). Veniturile = „Venituri” (fără „Alte venituri din exploatare”), după retratarea din rapoartele pe semestrul I și trimestrul III 2026 (nota 5: veniturile și costurile din construcția rețelelor, IFRIC 12); amortizarea = „Amortizarea imobilizarilor corporale si necorporale”; rezultatul din exploatare = „Profit din exploatare”; profitul = partea acționarilor Societății; EBITDA = rezultatul din exploatare + amortizarea. Trimestrul = perioada − perioada de dinainte din același an (`trimestre.py`). Perioadele de 3 luni (2025 și 2026), din raportul pe semestrul I 2026: 6 luni − coloana „trei luni la 30 iunie” (p. 107 și 108), pentru că raportul pe trimestrul I 2026 (p. 70) nu e retratat: veniturile pe 3 luni 2026 acolo 3.094,1 mil., retratat 3.219,9; pe 3 luni 2025, 2.519,3, retratat 2.590,9; rezultatul din exploatare, amortizarea și profitul, aceleași la leu. Anii 2024 și 2025, din raportul anual 2025 (p. 730), cu veniturile din construcția rețelelor adăugate după nota 5 a raportului pe trimestrul III 2026 (p. 110: +258,1 mil. pe 2024, +492,9 pe 2025), ca în `perioade`. 9 luni 2024, din raportul pe trimestrul III 2025, fără nicio retratare (firma n-o dă). Paginile sunt ale fișierelor PDF.",
+  "baza": "grupul",
+  "pe_pagina": "Trimestrul IV 2024 iese mai mare decât a fost: anul 2024 e corectat de firmă de două ori pe tot anul (construcția rețelelor la venituri, +258,1 mil.; o corectură a sprijinului de plafonare, rezultatul din exploatare +88,7 mil., profitul +80,7, veniturile −15,8), iar primele 9 luni din 2024 nu sunt corectate (firma nu le dă). Tot ce s-a corectat pe an cade, la socoteală, pe trimestrul IV: veniturile lui sunt cu cel mult 242,4 mil. prea mari, rezultatul din exploatare cu cel mult 88,7, profitul cu cel mult 80,7. Trimestrele din 2025 și 2026 sunt pe aceeași bază.",
+  "cumulate": {
+   "2024-09-30": {
+    "luni": 9,
+    "venit": 6427190000,
+    "exploatare": 623747000,
+    "amortizare": 438193000,
+    "profit": 302659000,
+    "sursa": "raportul pe trimestrul III 2025, situațiile consolidate (bvb.ro, 28.11.2025), p. 83, coloana 9 luni 2024",
+    "pdf": "https://bvb.ro/infocont/infocont25/EL_20251128161922_T3-2025-Sumar-rezultate-situatii-financiare-raport-administr.pdf"
+   },
+   "2024-12-31": {
+    "luni": 12,
+    "venit": 9237553000,
+    "exploatare": 852717000,
+    "amortizare": 598162000,
+    "profit": 470260000,
+    "sursa": "raportul anual 2025, situațiile consolidate (bvb.ro, 27.03.2026), p. 730, coloana 2024 (retratat), cu +258.114 mii la venituri din raportul pe trimestrul III 2026, nota 5, p. 110",
+    "pdf": "https://bvb.ro/infocont/infocont26/EL_20260327183637_ELSA-RO-2025-Raport-Anual-Art65-1-L24-2017.pdf"
+   },
+   "2025-03-31": {
+    "luni": 3,
+    "venit": 2590922000,
+    "exploatare": 313388000,
+    "amortizare": 145664000,
+    "profit": 195668000,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 31.08.2026), p. 107, coloana 6 luni 2025 (retratat) − coloana trei luni la 30 iunie 2025 de la p. 108",
+    "pdf": "https://bvb.ro/infocont/infocont26/EL_20260831180959_20260831-ELSA-RO-Results-S1-2026-Raport-IFRS-vf.pdf"
+   },
+   "2025-06-30": {
+    "luni": 6,
+    "venit": 4878145000,
+    "exploatare": 706463000,
+    "amortizare": 296000000,
+    "profit": 421449000,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 31.08.2026), p. 107, coloana 6 luni 2025 (retratat)",
+    "pdf": "https://bvb.ro/infocont/infocont26/EL_20260831180959_20260831-ELSA-RO-Results-S1-2026-Raport-IFRS-vf.pdf"
+   },
+   "2025-09-30": {
+    "luni": 9,
+    "venit": 8020991000,
+    "exploatare": 1287223000,
+    "amortizare": 445089000,
+    "profit": 839771000,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 16.11.2026), p. 90, coloana 9 luni 2025 (retratat)",
+    "pdf": "https://bvb.ro/infocont/infocont26/EL_20261116130551_20261116-ELSA-RO-T3-26-Report-IFRS-complet.pdf"
+   },
+   "2025-12-31": {
+    "luni": 12,
+    "venit": 11403201000,
+    "exploatare": 1782524000,
+    "amortizare": 600809000,
+    "profit": 1218868000,
+    "sursa": "raportul anual 2025, situațiile consolidate (bvb.ro, 27.03.2026), p. 730, coloana 2025, cu +492.947 mii la venituri din raportul pe trimestrul III 2026, nota 5, p. 110",
+    "pdf": "https://bvb.ro/infocont/infocont26/EL_20260327183637_ELSA-RO-2025-Raport-Anual-Art65-1-L24-2017.pdf"
+   },
+   "2026-03-31": {
+    "luni": 3,
+    "venit": 3219870000,
+    "exploatare": 427097000,
+    "amortizare": 150415000,
+    "profit": 309644000,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 31.08.2026), p. 107, coloana 6 luni 2026 − coloana trei luni la 30 iunie 2026 de la p. 108",
+    "pdf": "https://bvb.ro/infocont/infocont26/EL_20260831180959_20260831-ELSA-RO-Results-S1-2026-Raport-IFRS-vf.pdf"
+   },
+   "2026-06-30": {
+    "luni": 6,
+    "venit": 6036449000,
+    "exploatare": 773056000,
+    "amortizare": 306584000,
+    "profit": 457515000,
+    "sursa": "raportul pe semestrul I 2026, situațiile consolidate (bvb.ro, 31.08.2026), p. 107, coloana 6 luni 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/EL_20260831180959_20260831-ELSA-RO-Results-S1-2026-Raport-IFRS-vf.pdf"
+   },
+   "2026-09-30": {
+    "luni": 9,
+    "venit": 8997596000,
+    "exploatare": 1228405000,
+    "amortizare": 459592000,
+    "profit": 801283000,
+    "sursa": "raportul pe trimestrul III 2026, situațiile consolidate (bvb.ro, 16.11.2026), p. 90, coloana 9 luni 2026",
+    "pdf": "https://bvb.ro/infocont/infocont26/EL_20261116130551_20261116-ELSA-RO-T3-26-Report-IFRS-complet.pdf"
+   }
+  }
+ },
+ "actiuni": {
+  "bucati": 339553004,
+  "sursa": "raportul pe trimestrul III 2026, p. 8 și p. 51 (structura acționariatului la 30.09.2026, Depozitarul Central)"
+ },
+ "istoric": {
+  "despre": "profitul atribuibil acționarilor și capitalurile atribuibile, pe ani, mil. lei, grupul (situațiile consolidate IFRS-UE, fiecare an din cel mai nou raport anual care îl arată): 2017, raportul anual 2018 (bvb.ro, 27.04.2019), p. 144 și 146; 2018–2019, raportul anual 2019 (bvb.ro, 30.04.2020), p. 210 și 212; 2020–2021, raportul anual 2021 (bvb.ro, 21.04.2022), p. 289 și 292; 2022, raportul anual 2023 (bvb.ro, 29.04.2024), p. 534 și 536 (retratat); 2023–2025, raportul anual 2025, p. 728 și 730 (2023 și 2024, retratate). Numai 2017–2025, 9 ani: raportul anual 2017, singurul cu anul 2016, are textul PDF stricat (fonturi necitibile). Formularele MF ale companiei singure nu se folosesc: holdingul are profitul din dividendele filialelor (2025: 93,1 mil., față de 1.218,9 ale grupului)",
+  "ani": {
+   "2017": {
+    "profit": 127.7,
+    "capitaluri": 5655.6
+   },
+   "2018": {
+    "profit": 230.4,
+    "capitaluri": 5628.4
+   },
+   "2019": {
+    "profit": 206.7,
+    "capitaluri": 5589.5
+   },
+   "2020": {
+    "profit": 387.5,
+    "capitaluri": 5760.3
+   },
+   "2021": {
+    "profit": -552.9,
+    "capitaluri": 4953.6
+   },
+   "2022": {
+    "profit": -240.4,
+    "capitaluri": 4568.5
+   },
+   "2023": {
+    "profit": 772.2,
+    "capitaluri": 5360.4
+   },
+   "2024": {
+    "profit": 470.3,
+    "capitaluri": 5781.7
+   },
+   "2025": {
+    "profit": 1218.9,
+    "capitaluri": 6937.1
+   }
+  }
+ },
+ "randuri": {
+  "2": {
+   "sursa": "„Venituri”, aceleași situații ca la rândul 1, după retratarea din raportul pe trimestrul III 2026 (nota 5, p. 109–110); inflația: Eurostat, HICP, media anuală. Cu veniturile pe 2024 fără ajustarea de 258,1 mil., creșterea ar fi +17,1% în loc de +14,3%: punctul rămâne același"
+  },
+  "3": {
+   "fara_bani": 0,
+   "inainte_de_impozit": 1435.2,
+   "ce": "profitul înainte de impozit minus banii generați din exploatare (înainte de dobânzi și impozit), 2025: 1.435,2 − 2.128,9 (retratat; 2.075,3 în raportul anual) = −693,7, deci zero",
+   "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 27.03.2026), p. 730; banii din exploatare, retratați, raportul pe trimestrul III 2026, nota 5, p. 110",
+   "zi": "2025"
+  },
+  "7": {
+   "cifra": "Deloitte Audit, opinie fără rezerve pe 2025 (situațiile consolidate IFRS-UE); pe 2024, opinie cu rezerve (creanțele nefacturate de 979,5 mil., fără probe de audit); situații retratate de două ori: profitul pe 2024 (+80,7 mil., subvențiile schemei de plafonare, în raportul anual 2025) și veniturile, bilanțul și numerarul pe 2024–2025 (erori găsite în 2026, în raportul pe trimestrul III 2026)",
+   "bine": false,
+   "sursa": "raportul anual 2025, raportul auditorului, p. 814, și nota 5, p. 749–750; raportul anual 2024 (bvb.ro, 30.04.2025), raportul auditorului pe situațiile consolidate, p. 650; raportul pe trimestrul III 2026, nota 5, p. 107–110",
+   "zi": "2025"
+  },
+  "11": {
+   "crestere": 0,
+   "ce": "tarifele de distribuție DEER aprobate de ANRE pe 2026, față de 2025 (Ordinul 77/2025: ajustarea medie 0%; înaltă tensiune −6%, medie +3%, joasă +2%)",
+   "dupa": "tarifele pe 2027, la ANRE în decembrie",
+   "sursa": "raportul anual 2025, p. 46, p. 263 și p. 738; tabelul, raportul pe trimestrul III 2026, p. 71",
+   "zi": "01.01.2026"
+  },
+  "13": {
+   "sursa": "P/E din raportul pe trimestrul III 2026"
+  },
+  "14": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul firmei (2017–2025, grupul)"
+  },
+  "15": {
+   "baza": "grupul (situațiile consolidate)",
+   "sursa": "istoricul din fișierul firmei (2017–2025, grupul)"
+  },
+  "16": {
+   "datorii_nete": 3135.0,
+   "minoritari": 0,
+   "ebitda_12": 2339.0,
+   "sursa": "datoriile nete la 30.09.2026 = creditele bancare pe termen lung (2.405,9 + 262,9) + obligațiunile verzi (2.620,4 + 18,3) + leasingul (38,9 + 11,6) + descoperirile de cont și creditele pe termen scurt (1.998,2) − numerarul (2.230,3) − titlurile de stat și depozitele (1.990,8) = 3.135,0; subvențiile de primit de la stat (2.503,8) nu se scad; EBITDA pe 12 luni = profitul din exploatare 1.723,7 (1.782,5 − 1.287,2 + 1.228,4) + amortizarea 615,3 (600,8 − 445,1 + 459,6); raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE (bvb.ro, 16.11.2026), p. 88–90, și raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 27.03.2026), p. 730"
+  },
+  "17": {
+   "sursa": "vecinii: operatorii de rețele de pe BVB, transportul energiei electrice (TEL) și al gazelor (TGN): profitul Electrica vine mai ales din distribuție, reglementată ca rețelele lor; aceiași vecini pe care TEL îi are pe EL"
+  },
+  "18": {
+   "sursa": "aceleași cifre ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "19": {
+   "valoare": 4.03,
+   "ce": "pe 12 luni la 30.09.2026: 1.723,7 profitul din exploatare / 427,3 dobânzi plătite (330,7 − 256,3 + 352,9)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE (bvb.ro, 16.11.2026), p. 90 și 96; raportul anual 2025, situațiile consolidate IFRS-UE (bvb.ro, 27.03.2026), p. 730 și 734",
+   "zi": "30.09.2026"
+  },
+  "20": {
+   "valoare": 1.36,
+   "ce": "grupul, 30.09.2026: 10.381,3 / 7.638,5; din ele, credite, obligațiuni și leasing 7.356,2",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE (bvb.ro, 16.11.2026), p. 88–89",
+   "zi": "30.09.2026"
+  },
+  "21": {
+   "valoare": 1.98,
+   "ce": "30.09.2026: 9.574,9 / 4.834,5",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE (bvb.ro, 16.11.2026), p. 88–89",
+   "zi": "30.09.2026"
+  },
+  "22": {
+   "valoare": 3.77,
+   "ce": "30.09.2026: 6,56 × 0,263 + 3,26 × 0,193 + 6,72 × 0,096 + 1,05 × 0,736 (capitalul de lucru 4.740,3, rezultatul reportat 3.475,8 și profitul din exploatare pe 12 luni 1.723,7, la activele totale 18.019,8; capitalurile la datoriile totale)",
+   "sursa": "raportul pe trimestrul III 2026, situațiile consolidate IFRS-UE (bvb.ro, 16.11.2026), p. 88–89; profitul din exploatare pe 12 luni, ca la rândul 16",
+   "zi": "30.09.2026"
+  },
+  "23": {
+   "cifra": "Fitch, BBB-, perspectivă stabilă, reconfirmat pe 03.03.2026 și pe 15.09.2026; perspectiva urcase la stabilă pe 28.03.2025, de peste un an",
+   "bine": null,
+   "sursa": "raportul pe trimestrul III 2026, p. 10 și 18; raportul anual 2025, p. 32 și 45",
+   "zi": "15.09.2026"
+  },
+  "24": {
+   "valoare": 61.7,
+   "cifra": "61,7% în euro la 31.12.2025 (obligațiunile verzi, 500 mil. euro, 2.601,5 mil. lei; creditele pe termen lung, 2.191,7; cele pe termen scurt, 217,0; din 8.120,4 credite și obligațiuni), fără acoperire („nu utilizează instrumente derivate sau de hedging”); depozitele și titlurile în euro (1.240,2) o acoperă în parte: expunerea netă, 3.819,8, adică 47,0%, tot peste 40%",
+   "sursa": "raportul anual 2025, situațiile consolidate IFRS-UE, riscul valutar, p. 805; creditele, p. 729",
+   "zi": "31.12.2025"
+  },
+  "25": {
+   "sursa": "bvb.ro"
+  },
+  "26": {
+   "al": "al grupului",
+   "numerar_liber": {
+    "2023": -708.8,
+    "2024": -485.0,
+    "2025": 671.7
+   },
+   "filiale": {
+    "2023": 10.46,
+    "2024": 15.82,
+    "2025": 0
+   },
+   "dividende_platite": 140.0,
+   "sursa": "grupul: numerarul net din exploatare − plățile pentru imobilizări corporale, pentru construcția rețelelor (concesiunea) și pentru alte imobilizări necorporale (2025: 1.650,9 − 72,6 − 887,4 − 19,1 și 2024: 766,4 − 149,2 − 1.085,7 − 16,5, cu numerarul din exploatare retratat, raportul pe trimestrul III 2026, nota 5, p. 110, și raportul anual 2025, p. 735; 2023: 168,3 − 10,4 − 845,3 − 21,3, raportul anual 2024, p. 666–667); filialele și asociații: 2023, 6,3 + 4,1, și 2024, 8,5 + 7,4 (filiale cumpărate, asociați și interesele fără control răscumpărate; p. 667); dividendele plătite: 40,1 (2023) + 40,0 (2024) + 59,9 (2025), p. 667 și p. 735. Compania singură, ca informație: numerarul din exploatare −129,0 (2025) și −91,0 (2024), cu dividendele încasate de la filiale (100,0 și 60,0) la investiții (raportul anual 2025, p. 572–573). Subvențiile datorate de stat din schema de plafonare (2.503,8 la 30.09.2026) au ținut numerarul jos în 2022–2024",
+   "zi": "2025"
+  },
+  "28": {
+   "sursa": "profitul pe 12 luni, ca la rândul 1; capitalurile la 30.09.2026"
+  },
+  "29": {
+   "sursa": "aceleași situații ca la rândul 1, veniturile ca la rândul 2"
+  },
+  "30": {
+   "cifra": "statul (49,785%, prin Ministerul Energiei, cel mai mare acționar): dividendul pe 2023, 40,0 mil. (plătit în 2024), și pe 2024, 60,0 mil. (plătit în 2025)",
+   "al": "al grupului",
+   "numerar_liber": {
+    "2024": -485.0,
+    "2025": 671.7
+   },
+   "filiale": {
+    "2024": 15.82,
+    "2025": 0
+   },
+   "sursa": "numerarul liber și filialele, ca la rândul 26; acționarii, raportul pe trimestrul III 2026, p. 51; dividendul, „Info dividend” bvb.ro și situația modificărilor capitalurilor, raportul anual 2025, p. 732–733",
+   "zi": "2025"
+  },
+  "31": {
+   "valoare": 4.0,
+   "cifra": "4,00% (persoanele fizice, 13.580.709 acțiuni; 30.09.2026)",
+   "sursa": "raportul pe trimestrul III 2026, p. 51",
+   "zi": "30.09.2026"
+  }
+ },
+ "de_refacut": {},
+ "necitite": {
+  "4": "banii din exploatare / profitul, citit pe toți cei 5 ani, dar regula nu e definită pe anii cu pierdere: 2021: −194,4 / −552,9; 2022: −1.180,6 / −240,4; 2023: 168,3 / 772,1 = 0,22; 2024: 766,4 / 470,2 = 1,63 (retratat); 2025: 1.650,9 / 1.218,9 = 1,35. Citit ca „banii cel puțin cât profitul”: 3 ani da (2021, 2024, 2025), 2 nu (2022, 2023), deci 0, ca necitit (rapoartele anuale 2021, p. 297; 2023, p. 540; 2024, p. 666; trimestrul III 2026, p. 110)",
+  "5": "Piotroski cere situațiile pe 2 ani, criteriu cu criteriu; nefăcut încă",
+  "6": "Beneish cere opt rapoarte pe 2 ani; nefăcut încă",
+  "8": "bugetul pe 2026 e în agregatorul brokerului (281,1 mil. profit, `bugete-2026.csv`), dar bugetul pe 2025, cu aceeași bază (compania sau grupul), necitit",
+  "9": "bugetele și realizatul pe 2021–2025, necitite",
+  "10": "Fitch nu publică prognoza în raportul firmei; analiștii, necitiți",
+  "12": "cel mai mare proiect din ultimii 10 ani, neales: investițiile anuale în rețea (plățile pentru construcția rețelelor, 845,3, 1.085,7 și 887,4 mil. în 2023–2025, rapoartele anuale 2024, p. 667, și 2025, p. 735) nu sunt un singur proiect cu plan și termen"
+ }
+}
