@@ -85,6 +85,17 @@ class Obicei(unittest.TestCase):
         ap = [u.Aprobat("TLV", date(2026, 12, 20), None, Decimal("0.7"), 2025)]
         self.assertEqual([x.data for x in u.dupa_obicei(self.PLATI, AZI, ap)], [date(2027, 6, 15)])
 
+    def test_dividendul_deja_dat_mai_devreme_nu_reapare(self):
+        # anul trecut pe 24.11, anul acesta pe 12.11: pe 16.11 plata e dată, nu mai urmează una pe 24.11
+        p = self.PLATI + [Plata("TLV", date(2026, 11, 12), Decimal("0.7"), 2025)]
+        self.assertEqual([x.data for x in u.dupa_obicei(p, date(2026, 11, 16))], [date(2027, 6, 15), date(2027, 11, 12)])
+
+    def test_a_doua_plata_apropiata_ramane_estimata(self):
+        # două plăți la 39 de zile: cea de anul acesta o înlocuiește numai pe cea mai apropiată de ea
+        p = [Plata("A", date(2025, 11, 1), Decimal(1), 2024), Plata("A", date(2025, 12, 10), Decimal(2), 2024),
+             Plata("A", date(2026, 11, 3), Decimal(3), 2025)]
+        self.assertEqual([x.data for x in u.dupa_obicei(p, date(2026, 11, 20))], [date(2026, 12, 10), date(2027, 11, 3)])
+
     def test_anii_dinaintea_istoricului_nu_se_socotesc(self):
         e = u.dupa_obicei(self.PLATI, AZI, de_la=date(2024, 6, 1))
         self.assertEqual([(x.ani_cu_plata, x.ani_posibili) for x in e], [(1, 2), (2, 2)])
@@ -178,6 +189,16 @@ class Cont(unittest.TestCase):
                             '{"symbol": "TVBETETF", "quantity": 30, "type": "ASSET"},'
                             '{"symbol": "SNP", "quantity": 1000, "type": "ASSET"}]}', encoding="utf-8")
             self.assertEqual(u.din_cont(cale), {"TVBETETF": 30, "SNP": 1000})
+
+
+class Istoric(unittest.TestCase):
+    def test_doua_plati_noi_cu_aceeasi_data_ex_intra_amandoua(self):
+        veche = Plata("CBC", date(2013, 5, 6), Decimal("0.4"), 2012)
+        noi = [Plata("CBC", date(2014, 5, 5), Decimal("0.3"), 2013), Plata("CBC", date(2014, 5, 5), Decimal("0.2"), 2012)]
+        istoric = {"CBC": [veche]}
+        u.completeaza(istoric, [veche] + noi + [Plata("NOU", date(2014, 6, 2), Decimal(1), 2013)])
+        self.assertEqual(istoric["CBC"], [veche] + noi)
+        self.assertEqual(len(istoric["NOU"]), 1)
 
 
 class Rulare(unittest.TestCase):

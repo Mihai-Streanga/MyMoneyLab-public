@@ -96,7 +96,8 @@ class PaginaCompaniei(unittest.TestCase):
         self.assertNotIn(pagina.titlu_coloana("LAST BID"), self.h)
         self.assertEqual(len(nume), len(set(nume)))                  # o singură cifră pe indicator (16.11.2026)
         self.assertFalse([x for x in nume if "bvb.ro" in x])
-        self.assertEqual(dict((x.nume, x.valoare) for x in ll)["MIN 52S"], "60,90")      # zecimalele de prisos, scoase (21.11.2026)
+        # zecimalele de prisos, scoase (21.11.2026); minimul însuși se mută cu bursa, deci se cere numai forma
+        self.assertRegex(dict((x.nume, x.valoare) for x in ll)["MIN 52S"], r"^\d+,\d\d$")
         # grupele, în ordinea sintezei, fiecare coloană într-una
         grupe = [x.grup for x in ll]
         self.assertEqual(sorted(set(grupe), key=grupe.index), list(pagina.GRUPE_LINIE))
@@ -372,7 +373,8 @@ class TestForecasturileInLinie(unittest.TestCase):
         self.assertEqual(v["Total"].sens, (n > 0) - (n < 0))
         self.assertIn("F3", v["Total"].regula)                         # TEL: F3 1,07 față de 0,48, verde
         self.assertEqual(v["F3"].sens, 1)
-        self.assertEqual(v["P/E FWD"].sens, -1)                        # 35,76 față de 9,06: bugetul prudent
+        # 35,76 față de 9,06: bugetul prudent; de la 1 ianuarie până la bugetul anului nou, „—”, fără culoare
+        self.assertEqual(v["P/E FWD"].sens, 0 if v["P/E FWD"].valoare == "—" else -1)
 
 
 class TestSensulLiniei(unittest.TestCase):

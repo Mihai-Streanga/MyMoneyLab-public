@@ -13,7 +13,9 @@ să decidă dacă vinde acum sau așteaptă dividendul). Descriptiv: data și su
      Multe companii plătesc de două ori pe an (TLV, SNP, H2O, SFG, FP), deci se mută toate, nu numai ultima. Lângă
      fiecare: în câți din ultimii 3 ani a fost o plată la cel mult `ABATERE` zile de data aceea (ani socotiți numai de
      când titlul are istoric de prețuri). O estimare la cel mult `ACOPERIT` zile de un dividend aprobat nu se mai
-     arată: aprobatul o înlocuiește.
+     arată: aprobatul o înlocuiește. La fel când dividendul de anul acesta s-a dat deja, mai devreme decât anul trecut
+     (SFG: 24.11.2025, apoi 12.11.2026): plata nouă înlocuiește estimarea cea mai apropiată de ea, la cel mult
+     `ACOPERIT` zile, și numai pe aceea, ca la două plăți pe an a doua să rămână.
 
 **Ziua ex în anii trecuți** (`ziua_ex`): pe ultimele `ULTIMELE` date ex din istoricul prețurilor, dividendul brut ca
 procent din închiderea neajustată din ziua de bursă dinainte, și cât s-a mișcat prețul în prima zi de bursă de la data
@@ -153,15 +155,24 @@ def _plus_ani(d: date, ani: int) -> date:
         return d.replace(year=d.year + ani, day=28)
 
 
+def _inlocuita(data_ex: date, date_ex: list[date]) -> date | None:
+    """Data ex de anul trecut pe care o înlocuiește plata din `data_ex`: cea care, mutată cu un an, e cel mai aproape
+    de ea, la cel mult ACOPERIT zile."""
+    departe = lambda d: abs((_plus_ani(d, 1) - data_ex).days)
+    veche = min((d for d in date_ex if d < data_ex), key=departe, default=None)
+    return veche if veche is not None and departe(veche) <= ACOPERIT else None
+
+
 def dupa_obicei(plati: list, azi: date, aprobate: list[Aprobat] = (), de_la: date | None = None) -> list[Estimat]:
     """Plățile cu data ex în ultimele 12 luni (de la azi − 1 an, inclusiv, până ieri), mutate cu un an.
     `de_la`: prima zi din istoricul prețurilor; anii dinainte nu se socotesc posibili."""
-    rez = []
+    rez, date_ex = [], sorted({p.data_ex for p in plati})
+    date_deja = {_inlocuita(d, date_ex) for d in date_ex if d < azi}
     for p in sorted(plati, key=lambda p: p.data_ex):
         if not _plus_ani(azi, -1) <= p.data_ex < azi:
             continue
         estimat = _plus_ani(p.data_ex, 1)
-        if any(abs((a.data_ex - estimat).days) <= ACOPERIT for a in aprobate):
+        if p.data_ex in date_deja or any(abs((a.data_ex - estimat).days) <= ACOPERIT for a in aprobate):
             continue
         cu, posibili = 0, 0
         for k in (1, 2, 3):
@@ -172,6 +183,15 @@ def dupa_obicei(plati: list, azi: date, aprobate: list[Aprobat] = (), de_la: dat
             cu += any(abs((q.data_ex - atunci).days) <= ABATERE for q in plati)
         rez.append(Estimat(estimat, p.dividend, p.data_ex, cu, posibili))
     return rez
+
+
+def completeaza(istoric: dict, plati: list) -> None:
+    """Adaugă în istoric plățile din pagină cu o dată ex pe care titlul nu o are. Datele ex se rețin înainte: două
+    plăți noi cu aceeași dată ex intră amândouă (`ziua_ex` le adună)."""
+    avute = {(s, q.data_ex) for s, vechi in istoric.items() for q in vechi}
+    for p in plati:
+        if (p.simbol, p.data_ex) not in avute:
+            istoric.setdefault(p.simbol, []).append(p)
 
 
 def ziua_ex(zile: list, plati: list, ultimele: int = ULTIMELE) -> tuple[list[ZiEx], list[str]]:
@@ -307,9 +327,7 @@ def main(argv, deschide=dividende_bvb._descarca, azi: date | None = None, pauza:
     pagina = deschide(dividende_bvb.ADRESA)
     aprobate = citeste_aprobate(pagina, azi)
     istoric = dividende_bvb.incarca()
-    for p in dividende_bvb.citeste_pagina(pagina)[0]:
-        if all(q.data_ex != p.data_ex for q in istoric.get(p.simbol, [])):
-            istoric.setdefault(p.simbol, []).append(p)
+    completeaza(istoric, dividende_bvb.citeste_pagina(pagina)[0])
     print(f"Următorul dividend, {_zi(azi)}. Surse: {dividende_bvb.ADRESA} (citit acum), istoricul din "
           f"{dividende_bvb.FISIER.name}, paginile titlurilor ({ADRESA_TITLU.format(s='…')}).")
     if not cont:

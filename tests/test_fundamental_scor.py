@@ -1836,8 +1836,16 @@ class FilialeleSiAsociatii(unittest.TestCase):
     def test_pe_cele_patru_firme(self):
         # punctul rândului 30 și scorul: TGN −1 (−13; −10 până la raportul pe trimestrul III), SNG −1 (−5; −4 până la fișa SNP, care i-a mutat rândul 17), TEL 0 (+13; +11 până la rândul 26, datoria 32), SNN −1 (+5); cu rândurile 8–9 (datoria 33, bugetul inițial):
         # SNG −10, TEL +15 (rândul 9 necitit), SNN +9
-        for s, p30, total in (("TGN", -1, -13), ("SNG", -1, -10), ("TEL", 0, 15), ("SNN", -1, 9)):
-            rr = fs.randuri(s)
+        # Intrările din 14.12.2026, scrise aici: cu ale zilei, totalul se mută cu bursa (SNG, rândul 13, la P/E 25).
+        def intrari(pe, pbv, dy, vecini, cap):
+            return fs.Intrari("2026-12-14", pe, pbv, "proba", dy, "bvb.ro", 6.60, "R2811A", 6.8, 2025, pe, vecini, "proba",
+                              cap, "bvb.ro")
+        for s, p30, total, i in (
+                ("TGN", -1, -13, intrari(36.0618, 3.2589, 2.58, (("SNG", 22.8054), ("TEL", 9.2645)), 15560.31)),
+                ("SNG", -1, -10, intrari(22.8054, 3.8360, 0.85, (("SNP", 22.4733),), 71071.89)),
+                ("TEL", 0, 15, intrari(9.2645, 1.1107, 0.47, (("TGN", 36.0618), ("EL", 14.9585)), 7447.60)),
+                ("SNN", -1, 9, intrari(9.3839, 1.0780, 6.93, (("H2O", 20.6999), ("EL", 14.9585)), 17012.72))):
+            rr = fs.randuri(s, i)
             r30 = next(r for r in rr if r.nr == 30)
             self.assertEqual((r30.punct, r30.baza), (p30, fs.COMPANIA), s)
             self.assertIn("după filiale și asociați", r30.cifra, s)

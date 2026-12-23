@@ -4,10 +4,11 @@ acum. Nu acoperă: dacă explicația în cuvinte e înțeleasă — o judecă au
 import html
 import re
 import unittest
+from datetime import date
 from pathlib import Path
 from unittest import mock
 
-from mymoneylab import manual, pagina, portofoliu, raport
+from mymoneylab import istoric_actiuni, manual, pagina, portofoliu, raport
 
 # Forecastul citește portofoliul autorului; testele pornesc fără el (numai primele 10 după randament).
 FARA_PORTOFOLIU = mock.patch.object(portofoliu, "FISIER", Path("tmp-nu-exista-portofoliu.json"))
@@ -95,7 +96,17 @@ class Paginile(unittest.TestCase):
             self.assertIn("/manual?c=f_f", pagina.MAN_CITIRE[k])
         self.assertIn('href="/manual?c=f_f6"', pagina.html_forecast_grupuri(componenta={"indici": {}}))
         m = model_f6.citeste()
-        loc, din, nota, ll = model_f6.loc_pe_univers("TLV", pagina.date.today())
+        # „azi” e ultima zi cu preț: pe date oprite (copia publică), după 10 zile F6 nu mai are cifre, cum și spune pagina
+        ultima = istoric_actiuni.citeste("TLV")[-1].data
+
+        class Ziua(date):
+            @classmethod
+            def today(cls):
+                return ultima
+        ceas = mock.patch.object(pagina, "date", Ziua)
+        ceas.start()
+        self.addCleanup(ceas.stop)
+        loc, din, nota, ll = model_f6.loc_pe_univers("TLV", ultima)
         w = [m["interceptul"]] + [m["ponderi"][k] for k in model_f6.INTRARI]
         self.assertAlmostEqual(nota, model_f6.nota(w, ll))
         text = html.unescape(re.sub(r"<[^>]+>", "", pagina.raspuns_manual("c=f_f6&simbol=TLV")[1]))

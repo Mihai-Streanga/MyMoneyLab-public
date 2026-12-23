@@ -260,7 +260,7 @@ votează, el apare pe „Info dividend” și trece în rândul „aprobat”.
 capital (FP) și acțiunile gratuite; „1 din 1” înseamnă că titlul are istoric de prețuri de numai un an sau doi. O
 estimare din zilele următoare care nu e aprobată (SNP, ~10.11.2026) e puțin probabilă la data aceea: dividendul se
 aprobă cu săptămâni înainte de data ex (SNP: adunarea pe 28.04.2026, data ex pe 14.05.2026). *(Pentru verificare: `src/mymoneylab/dividend_urmator.py`,
-`tests/test_dividend_urmator.py`, 21 de teste; `py -m mymoneylab.dividend_urmator [--portofoliu CALE]`, care citește
+`tests/test_dividend_urmator.py`, 24 de teste; `py -m mymoneylab.dividend_urmator [--portofoliu CALE]`, care citește
 la fiecare rulare „Info dividend” și paginile titlurilor; istoricul din `date/piata/bvb/dividende.json`, prețurile din
 `date/piata/bvb/actiuni/`. Lăsat deoparte la TLV: 3.08.2017, acțiuni gratuite chiar în ziua ex. Acțiunile din contul
 tău: aceeași rulare, cu portofoliul; neprobată de agent, care nu citește datele personale.)*

@@ -244,9 +244,11 @@ class Pagina(unittest.TestCase):
         self.assertEqual(cod, 200)
         self.assertRegex(nume, r"^Istoric-\d\d\.\d\d\.\d{4}_\d\d\.\d\d\.xlsx$")
         from mymoneylab import export
-        _, rr = pagina.foaie_istoric(*pagina.istoricul_contului())
+        i, copiat = pagina.istoricul_contului()
+        _, rr = pagina.foaie_istoric(i, copiat)
         grup = [r for r in rr if r.fel == "grup"]
-        self.assertEqual(len(grup), 2)                                         # titlurile și operațiile
+        # titlurile și operațiile; al treilea, cupoanele, apare singur după prima dată de cupon a titlului
+        self.assertEqual(len(grup), 2 + bool(i.cupoane))
         cap = rr[rr.index(grup[1]) + 1]
         self.assertEqual(cap.celule[-2:], ("profit operațional", "(lei)"))
         self.assertTrue(export.xlsx("istoric", rr).startswith(b"PK"))
